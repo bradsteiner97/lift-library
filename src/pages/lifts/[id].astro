@@ -23,8 +23,9 @@ const moves = Boolean(d.drawing.finish);
     <a class="icon" id="back" href={`/?group=${d.group}`} aria-label={`Back to ${d.group.toLowerCase()} lifts`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7" /></svg></a>
     <a class="name" href="/">Lifts</a>
     <span class="icon"></span>
-  </header><div class="in"><h1>{d.name}</h1></div></div>
-  <main>
+  </header></div>
+  <main class="lift-page">
+    <h1 class="in">{d.name}</h1>
     <div class="lift">
       <div>
         <div class="tile" id="stage" set:html={motionFigure(d)} />

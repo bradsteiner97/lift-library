@@ -3,6 +3,8 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
+- The navy bar at the top is now one thin row.
+- The see-through start figure no longer shows a pale red muscle, so the only red is the bold one.
 - The site is now called Lifts (it was Lift Library), on every page and on the Home Screen.
 - New look: light pages with navy as the main colour, a bold red accent, a new typeface and larger pictures.
 - Redrawn lifter in every lift: an athletic shape with muscles in their real outlines, and no heavy lines.

@@ -15,7 +15,7 @@ export const figureCss = (c: Palette) => `
 .bar{fill:none;stroke:${c.bar};stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.fat{stroke-width:4}.slim{stroke-width:2}
 .cab{stroke:${c.bar};stroke-width:.9}.rope{stroke:${c.bar};stroke-width:2.8;stroke-linecap:round}.ring{fill:none;stroke:${c.bar};stroke-width:2}
 .band{stroke:${c.band};stroke-width:2.2;stroke-linecap:round}.gym-ball{fill:${c.pad}}
-.pul{fill:${c.tile};stroke:${c.frame};stroke-width:2}.plate{fill:${c.steel}}.ghost{opacity:${c.ghost}}
+.pul{fill:${c.tile};stroke:${c.frame};stroke-width:2}.plate{fill:${c.steel}}.ghost{opacity:${c.ghost}}.ghost .m{fill:none}
 .way{fill:none;stroke:${c.path};stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.halo{stroke:${c.tile};stroke-width:3.6}
 `.replace(/\n/g, '');
 

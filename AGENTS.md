@@ -16,7 +16,7 @@ A public, read-only reference library of gym lifts. Read `docs/PRD.md` first, th
 - Reference only: no logging, workouts, favorites or accounts.
 - Only the owner adds or edits lifts, by asking Claude. A web form is a possible later step.
 - Installable from the browser (Add to Home Screen), not an App Store app.
-- This repository is public, because Vercel's free plan only publishes a private repository's changes when the account owner wrote them. The site's name, Brad Lifts, is the owner's choice. Keep all other personal details about the owner out of every file and commit message.
+- This repository is public, because Vercel's free plan only publishes a private repository's changes when the account owner wrote them. The site is called Lifts. Keep personal details about the owner out of every file and commit message.
 - Budget: $0 a month. Ask the owner before adding anything that costs money.
 
 ## Adding or changing a lift

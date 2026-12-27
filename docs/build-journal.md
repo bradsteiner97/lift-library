@@ -1,6 +1,6 @@
 # Build Journal
 
-The story of how the Lift Library was built, one step at a time.
+The story of how Lifts was built, one step at a time.
 
 | Step | Date | What was done | Artifact |
 | --- | --- | --- | --- |

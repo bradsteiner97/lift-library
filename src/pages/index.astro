@@ -9,10 +9,10 @@ const lifts = (await getCollection('lifts')).sort((a, b) =>
 const words = (d: (typeof lifts)[number]['data']) =>
   [d.name, ...(d.aka ?? []), d.group, d.equipment, d.setup, ...d.alsoWorks, ...(d.variations ?? [])].join(' ').toLowerCase();
 ---
-<Base title="Brad Lifts" description={`How to do ${lifts.length} gym lifts, with a drawing of each one. Filter by muscle group and equipment.`}>
+<Base title="Lifts" description={`How to do ${lifts.length} gym lifts, with a drawing of each one. Filter by muscle group and equipment.`}>
   <div class="hero">
   <header class="top in">
-    <a class="name" href="/">Brad Lifts</a>
+    <a class="name" href="/">Lifts</a>
     <div class="tools">
       <label class="icon" title="Equipment">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M19 8h1M4 16h1M11 16h9" /><circle cx="16" cy="8" r="2.6" /><circle cx="8" cy="16" r="2.6" /></svg>

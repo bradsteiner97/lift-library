@@ -1,5 +1,5 @@
 {
-  "name": "Brad Lifts", "short_name": "Brad Lifts", "start_url": "/", "scope": "/", "display": "standalone",
+  "name": "Lifts", "short_name": "Lifts", "start_url": "/", "scope": "/", "display": "standalone",
   "background_color": "#ffffff", "theme_color": "#0b1b3f",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },

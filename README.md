@@ -1,5 +1,7 @@
 # Lift Library
 
+**Live site:** https://lift-library-eight.vercel.app
+
 A free, phone-first website that shows how to do gym lifts, with a drawing of each one. Pick a muscle group, filter by equipment or search, then open a lift to play the rep and read the steps.
 
 - **Add a lift:** ask Claude for example "add the Pendlay row". See [docs/adding-a-lift.md](docs/adding-a-lift.md).

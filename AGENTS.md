@@ -27,7 +27,7 @@ Astro 7 (static output), TypeScript, Vitest. No UI framework. `src/figure/` runs
 ## Rules
 - Plain, short instructions. No jargon, no medical claims.
 - No secrets are needed. Never commit any.
-- `npm run check`, `npm test` and `npm run build` must pass before a push to main, which is what publishes the site once Vercel is connected.
+- `npm run check`, `npm test` and `npm run build` must pass before a push to main, which is what publishes the site.
 - If you rename a lift, its web address changes. Avoid it.
 
 ## Keeping the record

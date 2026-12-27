@@ -2,7 +2,7 @@
 
 | # | To-do | Owner | Status |
 | --- | --- | --- | --- |
-| 1 | Make this repository public and connect it to Vercel | Owner | Done (Dec 27): https://lift-library-eight.vercel.app |
+| 1 | Make this repository public and connect it to Vercel | Owner | Done (Dec 27): https://bradlifts.vercel.app |
 | 2 | Try the live site on an iPhone and add it to the Home Screen | Owner | Next |
 | 3 | Report drawings or instructions that look wrong, and lifts that are missing | Owner | Next |
 | 4 | Add lifts from the website itself, behind an owner-only sign-in | Claude | Later, only if still wanted |

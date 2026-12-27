@@ -5,7 +5,7 @@ const eq = document.querySelector<HTMLSelectElement>('#eq')!;
 const count = document.querySelector<HTMLElement>('#count')!;
 const title = document.querySelector<HTMLElement>('#title')!;
 const find = document.querySelector<HTMLButtonElement>('#find')!;
-const clear = document.querySelector<HTMLButtonElement>('#clear')!;
+const eqName = document.querySelector<HTMLElement>('#eq-name')!;
 const chips = [...document.querySelectorAll<HTMLButtonElement>('.tabs button')];
 const cards = [...document.querySelectorAll<HTMLElement>('.grid li')];
 let group = '';
@@ -20,8 +20,8 @@ function apply(save = true) {
   }
   for (const b of chips) b.setAttribute('aria-pressed', String(b.dataset.group === group));
   title.textContent = group || 'All lifts';
-  clear.hidden = !f.eq && !f.q;
-  clear.textContent = `Clear ${[f.eq, f.q && `“${f.q}”`].filter(Boolean).join(' and ')}`;
+  eqName.textContent = f.eq || 'Equipment';
+  eqName.parentElement!.classList.toggle('on', Boolean(f.eq));
   count.textContent = shown ? `${shown} ${shown === 1 ? 'lift' : 'lifts'}` : 'No match';
   if (!save) return;
   // Kept in the address so the Back button and shared links return to the same list.
@@ -46,18 +46,17 @@ function showSearch(open: boolean) {
   find.setAttribute('aria-expanded', String(open));
 }
 
-for (const b of chips) b.addEventListener('click', () => {
-  group = b.dataset.group!;
+// The filters stay at the top while scrolling, so a new choice starts from its first lift.
+function choose() {
   apply();
-  // The tabs stay at the top while scrolling, so a new group starts from its first lift.
   const list = document.querySelector('.tabs')!.nextElementSibling!.getBoundingClientRect().top + scrollY - 60;
   if (scrollY > list) scrollTo(0, list);
-});
+}
+for (const b of chips) b.addEventListener('click', () => { group = b.dataset.group!; choose(); });
 find.addEventListener('click', () => {
   showSearch(q.hidden);
   if (!q.hidden) { scrollTo(0, 0); q.focus(); } else if (q.value) { q.value = ''; apply(); }
 });
-clear.addEventListener('click', () => { q.value = ''; eq.value = ''; showSearch(false); apply(); });
 q.addEventListener('input', () => apply());
-eq.addEventListener('change', () => apply());
+eq.addEventListener('change', choose);
 restore();

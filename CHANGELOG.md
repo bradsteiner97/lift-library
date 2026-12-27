@@ -3,7 +3,9 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
+- New address: https://bradlifts.vercel.app. The old one forwards to it.
 - The navy bar at the top is now one thin row.
+- Equipment is now a dropdown in the same row as the muscle groups, and it stays in reach while scrolling.
 - The see-through start figure no longer shows a pale red muscle, so the only red is the bold one.
 - The site is now called Lifts (it was Lift Library), on every page and on the Home Screen.
 - New look: light pages with navy as the main colour, a bold red accent, a new typeface and larger pictures.

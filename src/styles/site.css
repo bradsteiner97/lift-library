@@ -50,3 +50,6 @@ ol, .plain { margin: 0; padding-left: 22px; } li { margin-bottom: 7px; }
 .grid li { margin: 0; }
 footer { border-top: 1.5px solid var(--rule); color: var(--soft); font-size: 14px; padding-block: 18px calc(24px + env(safe-area-inset-bottom)); }
 footer p { margin: 0; max-width: 70ch; }
+
+/* Keeps the list where it was after Back, when the filters hide cards above it. */
+html { overflow-anchor: none; }

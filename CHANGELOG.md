@@ -3,7 +3,7 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
-- Stronger red: pure and fully saturated, without the pink tint of the last one.
+- Deeper red: pure and dark, without the pink tint of the last one.
 - New address: https://bradlifts.vercel.app. The old one forwards to it.
 - The navy bar at the top is now one thin row.
 - Equipment is now a dropdown in the same row as the muscle groups, and it stays in reach while scrolling.

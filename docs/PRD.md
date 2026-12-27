@@ -1,4 +1,4 @@
-# Lift Library: Product Requirements Document (PRD)
+# Brad Lifts: Product Requirements Document (PRD)
 
 Dec 27, 2026. Approved by the owner the same day.
 

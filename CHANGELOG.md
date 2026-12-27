@@ -3,6 +3,7 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
+- The site is now called Brad Lifts (it was Lift Library), on every page and on the Home Screen.
 - New look: light pages with navy as the main colour, a bold red accent, a new typeface and larger pictures.
 - Redrawn lifter in every lift: an athletic shape with muscles in their real outlines, and no heavy lines.
 - Search and the equipment filter are now icons at the top. The muscle groups stay on screen while scrolling.

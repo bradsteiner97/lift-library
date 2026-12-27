@@ -1,4 +1,4 @@
-# Lift Library
+# Brad Lifts
 
 **Live site:** https://lift-library-eight.vercel.app
 

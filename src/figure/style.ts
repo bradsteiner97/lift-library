@@ -1,5 +1,6 @@
+/** Colours of the drawings. Kept in one place because each card image carries its own copy. */
 export interface Palette {
-  tile: string; light: string; shade: string; far: string; short: string; short2: string; muscle: string;
+  tile: string; light: string; shade: string; far: string; short: string; short2: string; muscle: string; path: string;
   steel: string; steelFar: string; ring: string; frame: string; pad: string; floor: string; bar: string; band: string; ghost: number;
 }
 export const figureCss = (c: Palette) => `
@@ -15,7 +16,15 @@ export const figureCss = (c: Palette) => `
 .cab{stroke:${c.bar};stroke-width:.9}.rope{stroke:${c.bar};stroke-width:2.8;stroke-linecap:round}.ring{fill:none;stroke:${c.bar};stroke-width:2}
 .band{stroke:${c.band};stroke-width:2.2;stroke-linecap:round}.gym-ball{fill:${c.pad}}
 .pul{fill:${c.tile};stroke:${c.frame};stroke-width:2}.plate{fill:${c.steel}}.ghost{opacity:${c.ghost}}
-.way{fill:none;stroke:${c.muscle};stroke-width:1.3;stroke-linecap:round}.tip{fill:none;stroke:${c.muscle};stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.way{fill:none;stroke:${c.path};stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.halo{stroke:${c.tile};stroke-width:3.6}
 `.replace(/\n/g, '');
-export const NOIR: Palette = { tile: '#0c0c0d', light: '#f3efe9', shade: '#a9a39b', far: '#6d6963', short: '#4a4744', short2: '#33312f', muscle: '#e4572e', steel: '#7b7a78', steelFar: '#4e4d4c', ring: '#a5a4a1', frame: '#3e3d3c', pad: '#2f2e2d', floor: '#2c2b2a', bar: '#c9c6c1', band: '#d9a441', ghost: 0.28 };
-export const FIGURE_CSS = figureCss(NOIR);
+
+/** The one accent on the site: `fill` for muscles and the chosen tab, `on` for text over it. */
+const TEST = { volt: '#d4f53a', gold: '#dcb36a', ice: '#6fd3f5' };
+export const ACCENT = { fill: TEST[(process.env.ACC ?? 'volt') as keyof typeof TEST], on: '#0b1b3f' };
+export const NAVY = '#0b1b3f';
+const LIGHT: Palette = {
+  tile: '#eceff4', light: '#1c356f', shade: '#0a1735', far: '#8e9bb8', short: '#5d6f98', short2: '#a9b4cb', muscle: ACCENT.fill, path: NAVY,
+  steel: '#9aa6bf', steelFar: '#bcc5d6', ring: '#cfd6e3', frame: '#b3bdd0', pad: '#c5cddc', floor: '#c0c9d9', bar: '#43547c', band: '#c98a1b', ghost: 0.2,
+};
+export const FIGURE_CSS = figureCss(LIGHT);

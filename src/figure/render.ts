@@ -34,7 +34,9 @@ export function motionPath({ drawing: d }: Subject): string {
     off = [v[0] * side, v[1] * side];
   }
   const q = pts.map((p) => add(p, off, 1)), end = q[24], u = unit(q[21], end), v: Pt = [-u[1], u[0]];
-  return `<path class="way" d="M${q.map(P).join('L')}"/><path class="tip" d="M${P(add(end, u, -4.5, v, 4))}L${P(end)}L${P(add(end, u, -4.5, v, -4))}"/>`;
+  const line = `M${q.map(P).join('L')}M${P(add(end, u, -4.5, v, 4))}L${P(end)}L${P(add(end, u, -4.5, v, -4))}`;
+  // A wider line in the background colour first, so the arrow stays readable where it crosses the figure.
+  return `<path class="way halo" d="${line}"/><path class="way" d="${line}"/>`;
 }
 
 const escape = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);

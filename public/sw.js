@@ -1,6 +1,6 @@
 // Lets pages already visited open without signal.
 // Pages and drawings: newest from the network, saved copy if offline. Built files under /_astro/ never change, so the saved copy is used first.
-const CACHE = 'lifts-v1';
+const CACHE = 'lifts-v2';
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.add('/')).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));

@@ -19,9 +19,12 @@ const moves = Boolean(d.drawing.finish);
 ---
 <Base title={`${d.name} | Lift Library`} description={`How to do the ${d.name.toLowerCase()}: ${d.steps[0]}`}>
   <style is:global is:inline set:html={FIGURE_CSS}></style>
-  <header class="slim"><div class="in"><p><a href="/">Lift Library</a></p></div></header>
-  <main class="in">
-    <a class="back" id="back" href={`/?group=${d.group}`}>All {d.group.toLowerCase()} lifts</a>
+  <div class="hero"><header class="top in">
+    <a class="icon" id="back" href={`/?group=${d.group}`} aria-label={`Back to ${d.group.toLowerCase()} lifts`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7" /></svg></a>
+    <a class="name" href="/">Lift Library</a>
+    <span class="icon"></span>
+  </header><div class="in"><h1>{d.name}</h1></div></div>
+  <main>
     <div class="lift">
       <div>
         <div class="tile" id="stage" set:html={motionFigure(d)} />
@@ -31,29 +34,28 @@ const moves = Boolean(d.drawing.finish);
             <input id="scrub" type="range" min="0" max="100" value="100" aria-label="Move through the rep" />
           </div>
           <div class="pair">
-            <figure><div class="tile" set:html={frame(d, 0)} />Start</figure>
-            <figure><div class="tile" set:html={frame(d, 1)} />Finish</figure>
+            <figure><div class="tile" set:html={frame(d, 0)} /><figcaption>Start</figcaption></figure>
+            <figure><div class="tile" set:html={frame(d, 1)} /><figcaption>Finish</figcaption></figure>
           </div>
         )}
       </div>
-      <div>
-        <h1>{d.name}</h1>
+      <div class="about">
         <dl>
-          <dt>Works</dt><dd>{d.group}</dd>
-          {d.alsoWorks.length > 0 && <Fragment><dt>Also works</dt><dd>{d.alsoWorks.join(', ')}</dd></Fragment>}
-          <dt>Equipment</dt><dd>{d.equipment}</dd>
-          <dt>Setup</dt><dd>{d.setup}</dd>
-          {d.aka && <Fragment><dt>Also called</dt><dd>{d.aka.join(', ')}</dd></Fragment>}
+          <div><dt>Works</dt><dd>{d.group}</dd></div>
+          <div><dt>Equipment</dt><dd>{d.equipment}</dd></div>
+          {d.alsoWorks.length > 0 && <div><dt>Also works</dt><dd>{d.alsoWorks.join(', ')}</dd></div>}
+          <div><dt>Setup</dt><dd>{d.setup}</dd></div>
+          {d.aka && <div><dt>Also called</dt><dd>{d.aka.join(', ')}</dd></div>}
         </dl>
         <h2>How to do it</h2>
         <ol>{d.steps.map((s) => <li>{s}</li>)}</ol>
         <h2>Watch for</h2>
-        <p style="margin:0">{d.cue}</p>
+        <p>{d.cue}</p>
         {d.variations && <Fragment><h2>Variations</h2><ul class="plain">{d.variations.map((v) => <li>{v}</li>)}</ul></Fragment>}
       </div>
     </div>
     <section class="more">
-      <h2>More {d.group.toLowerCase()} lifts</h2>
+      <h2 class="in">More {d.group.toLowerCase()} lifts</h2>
       <ul class="grid">{more.map((l) => <li><Card lift={l} /></li>)}</ul>
     </section>
   </main>

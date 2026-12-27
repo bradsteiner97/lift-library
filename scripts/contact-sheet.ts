@@ -19,5 +19,5 @@ const cells = lifts.map((l) => {
 });
 mkdirSync(new URL('../.sheet/', import.meta.url), { recursive: true });
 writeFileSync(new URL('../.sheet/index.html', import.meta.url),
-  `<!doctype html><meta charset="utf-8"><style>${FIGURE_CSS}body{margin:0;display:grid;grid-template-columns:repeat(5,1fr);font:600 14px sans-serif;background:#0c0c0d;color:#fff}figure{margin:0;border:1px solid #222}figure div{display:grid;grid-template-columns:1fr 1fr}figcaption{padding:2px 8px 6px}</style>${cells.join('')}`);
+  `<!doctype html><meta charset="utf-8"><style>${FIGURE_CSS}body{margin:0;display:grid;grid-template-columns:repeat(5,1fr);font:600 14px sans-serif;background:#eceff4}figure{margin:0;border:1px solid #fff}figure div{display:grid;grid-template-columns:1fr 1fr}figcaption{padding:2px 8px 6px}</style>${cells.join('')}`);
 console.log(`${lifts.length} lifts drawn in .sheet/index.html`);

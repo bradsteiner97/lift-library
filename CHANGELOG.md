@@ -3,6 +3,7 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
+- The navy bar now stays at the top while scrolling, so iPhones colour the area around the clock navy instead of a washed-out white.
 - Deeper red: pure and dark, without the pink tint of the last one.
 - New address: https://bradlifts.vercel.app. The old one forwards to it.
 - The navy bar at the top is now one thin row.

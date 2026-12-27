@@ -49,14 +49,15 @@ function showSearch(open: boolean) {
 // The filters stay at the top while scrolling, so a new choice starts from its first lift.
 function choose() {
   apply();
-  const list = document.querySelector('.tabs')!.nextElementSibling!.getBoundingClientRect().top + scrollY - 60;
+  const height = (s: string) => document.querySelector<HTMLElement>(s)!.offsetHeight;
+  const list = document.querySelector('.grid')!.getBoundingClientRect().top + scrollY - height('.hero') - height('.tabs') - 10;
   if (scrollY > list) scrollTo(0, list);
 }
 for (const b of chips) b.addEventListener('click', () => { group = b.dataset.group!; choose(); });
 find.addEventListener('click', () => {
   showSearch(q.hidden);
-  if (!q.hidden) { scrollTo(0, 0); q.focus(); } else if (q.value) { q.value = ''; apply(); }
+  if (!q.hidden) q.focus(); else if (q.value) { q.value = ''; apply(); }
 });
-q.addEventListener('input', () => apply());
+q.addEventListener('input', choose);
 eq.addEventListener('change', choose);
 restore();

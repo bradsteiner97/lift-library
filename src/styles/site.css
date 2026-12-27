@@ -2,8 +2,12 @@
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; }
 /* Keeps the list where it was after Back, when the filters hide cards above it. */
-html { overflow-anchor: none; background: #fff; }
-body { margin: 0; color: var(--ink); font: 16px/1.5 'Hanken Grotesk Variable', system-ui, sans-serif; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+html { overflow-anchor: none; }
+/* iPhones fill the strip behind the clock with the page's own background and blur it into the header, so that background is navy and the content on top is white. */
+html, body { background: var(--navy); }
+main, footer { background: #fff; }
+main { flex: 1 0 auto; }
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0; color: var(--ink); font: 16px/1.5 'Hanken Grotesk Variable', system-ui, sans-serif; overflow-x: clip; -webkit-text-size-adjust: 100%; }
 h1, h2, p, dl, dd, ol, figure { margin: 0; }
 h1 { font-size: clamp(42px, 12vw, 76px); font-weight: 500; letter-spacing: -.04em; line-height: 1; overflow-wrap: break-word; }
 h2 { font-size: 22px; font-weight: 600; letter-spacing: -.025em; line-height: 1.2; }
@@ -13,7 +17,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .in { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: var(--edge); }
 
-.hero { background: var(--navy); color: #fff; }
+/* Pinned, because iPhones also take the colour behind the clock from a solid bar pinned at the top. They ignore theme-color. */
+.hero { position: sticky; top: 0; z-index: 3; background: var(--navy); color: #fff; }
 .hero :focus-visible { outline-color: #fff; }
 .top { display: flex; align-items: center; justify-content: space-between; padding-top: env(safe-area-inset-top); }
 .name { font-size: 18px; font-weight: 600; letter-spacing: -.02em; text-decoration: none; display: inline-flex; align-items: center; min-height: 48px; }
@@ -26,7 +31,9 @@ a.icon, span.icon { margin-inline: -12px; }
 #q { width: 100%; height: 46px; margin-bottom: 14px; padding: 0; border: 0; border-bottom: 1.5px solid #fff; border-radius: 0; background: none; font-size: 20px; letter-spacing: -.01em; -webkit-appearance: none; appearance: none; }
 #q:focus-visible { outline: none; border-bottom-width: 3px; }
 #q::placeholder { color: #aab6d3; opacity: 1; }
-.tabs { position: sticky; top: 0; z-index: 2; background: #fff; padding-block: env(safe-area-inset-top) 0; border-bottom: 1px solid var(--rule); }
+main { --bar: calc(48px + env(safe-area-inset-top)); }
+.hero:has(#q:not([hidden])) + main { --bar: calc(108px + env(safe-area-inset-top)); }
+.tabs { position: sticky; top: var(--bar); z-index: 2; background: #fff; border-bottom: 1px solid var(--rule); }
 .tabs .in { display: flex; }
 .groups { flex: 1; display: flex; gap: 24px; overflow-x: auto; scrollbar-width: none; margin-left: calc(-1 * var(--edge)); padding-inline: var(--edge) 16px; }
 .groups::-webkit-scrollbar { display: none; }

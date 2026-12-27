@@ -19,12 +19,11 @@ export const figureCss = (c: Palette) => `
 .way{fill:none;stroke:${c.path};stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.halo{stroke:${c.tile};stroke-width:3.6}
 `.replace(/\n/g, '');
 
-/** The one accent on the site: `fill` for muscles and the chosen tab, `on` for text over it. */
-const TEST = { volt: '#d4f53a', gold: '#dcb36a', ice: '#6fd3f5', red: '#d9706c' };
-export const ACCENT = { fill: TEST[(process.env.ACC ?? 'volt') as keyof typeof TEST], on: '#0b1b3f' };
+/** The one accent on the site, for working muscles and the chosen tab: the red of a 25 kg competition plate. */
+export const ACCENT = '#e2162c';
 export const NAVY = '#0b1b3f';
 const LIGHT: Palette = {
-  tile: '#eceff4', light: '#1c356f', shade: '#0a1735', far: '#8e9bb8', short: '#5d6f98', short2: '#a9b4cb', muscle: ACCENT.fill, path: NAVY,
+  tile: '#eceff4', light: '#1c356f', shade: '#0a1735', far: '#8e9bb8', short: '#5d6f98', short2: '#a9b4cb', muscle: ACCENT, path: NAVY,
   steel: '#9aa6bf', steelFar: '#bcc5d6', ring: '#cfd6e3', frame: '#b3bdd0', pad: '#c5cddc', floor: '#c0c9d9', bar: '#43547c', band: '#c98a1b', ghost: 0.2,
 };
 export const FIGURE_CSS = figureCss(LIGHT);

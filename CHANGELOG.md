@@ -3,7 +3,7 @@
 Newest first. Dates are US Eastern.
 
 ## 2026-12-27
-- New look: light pages with navy as the main colour, one accent, a new typeface and larger pictures.
+- New look: light pages with navy as the main colour, a bold red accent, a new typeface and larger pictures.
 - Redrawn lifter in every lift: an athletic shape with muscles in their real outlines, and no heavy lines.
 - Search and the equipment filter are now icons at the top. The muscle groups stay on screen while scrolling.
 - "Lift Library" at the top of the home page is now a link too: it clears the search and filters and returns to the top.

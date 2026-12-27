@@ -8,6 +8,7 @@ The story of how the Lift Library was built, one step at a time.
 | 2 | Dec 27, 2026 | Chose files over a database, and code-made drawings over pictures | `docs/adr/` |
 | 3 | Dec 27, 2026 | Built the drawing kit, 208 lifts, the site and the checks | This repository |
 | 4 | Dec 27, 2026 | Researched about 25 sources and added 408 more lifts | `src/data/lifts/` |
+| 5 | Dec 27, 2026 | Redesigned the figure, type and colours from mockups the owner chose between | `src/figure/`, `src/styles/` |
 
 ## Step 1: Test the riskiest part first
 **What was done.** Seven lifts, one per muscle group, were drawn in two card styles and put in a tappable phone preview. The owner picked the motion path style.
@@ -30,3 +31,8 @@ The story of how the Lift Library was built, one step at a time.
 **Why it is best practice.** Names of exercises are free to use, but other sites' text and pictures are not. Writing and drawing everything here keeps the library free to share.
 
 **What was learned.** Most lifts are close relatives of another lift, so a new drawing often starts from an existing one. The middle of a rep needs its own look: a snatch can start and finish correctly and still swing the bar the wrong way in between.
+
+## Step 5: Show the look before building it
+**What was done.** The first design worked but looked like a standard app. Several rounds of mockups on real pages led to light pages, navy and a bold red. The lifter was redrawn with an athletic shape and real muscle outlines. Because drawings are made by code, one change updated all 616 lifts.
+
+**What was learned.** Changing colours alone did not fix a dated look. The figure, the typeface and the empty space mattered more.

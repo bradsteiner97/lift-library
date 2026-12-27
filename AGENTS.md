@@ -11,7 +11,8 @@ A public, read-only reference library of gym lifts. Read `docs/PRD.md` first, th
 ## Decisions already made (do not reopen without a new ADR)
 - ADR 0001: no database. Each lift is a JSON file in `src/data/lifts/`; the site is static (plain files, no server) and is meant for Vercel's free plan.
 - ADR 0002: drawings are made by code from two poses. No image files, photos or AI-generated pictures.
-- Cards show the motion path (start faded, finish solid, dotted path). The owner chose this over side-by-side drawings.
+- Cards show the motion path (start faded, finish solid, an arrow along the path). The owner chose this over side-by-side drawings.
+- Look: light pages, navy as the main colour and one bold red accent (chosen by the owner from mockups). The colours live in `src/figure/style.ts`; `src/styles/site.css` holds the layout. Show mockups before changing the look.
 - Reference only: no logging, workouts, favorites or accounts.
 - Only the owner adds or edits lifts, by asking Claude. A web form is a possible later step.
 - Installable from the browser (Add to Home Screen), not an App Store app.

@@ -29,4 +29,4 @@ Bone lengths are fixed: upper arm 26, forearm 24, thigh 37, shin 37, torso 46. S
 
 `gear` lists the equipment. Every type and its fields are in `src/figure/types.ts`. Items attached to `hand`, `back`, `foot` and so on move with the lifter; `frame`, `pad` and `box` stay still.
 
-`track` is the point the dotted path follows, and `pathOffset` slides the path sideways so that it doesn't cover the figure. Leave out `finish` for a hold such as a plank.
+`track` is the point the arrow follows, and `pathOffset` slides the path sideways so that it doesn't cover the figure. Leave out `finish` for a hold such as a plank.

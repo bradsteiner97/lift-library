@@ -74,9 +74,9 @@ export interface Drawing {
   /** Left out for holds such as planks. */
   finish?: Pose;
   gear: Gear[];
-  /** Which point the dotted path follows. */
+  /** Which point the arrow follows. */
   track?: Attach;
-  /** Moves the dotted path so it does not cover the figure. Worked out automatically if left out. */
+  /** Moves the arrow so it does not cover the figure. Worked out automatically if left out. */
   pathOffset?: Pt;
   floor?: number;
   /** Front views only: highlight the muscle on the working side (right of the screen) and not the other. */

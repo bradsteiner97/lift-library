@@ -15,7 +15,7 @@ export function scene({ drawing, muscles }: Subject, t: number, ghost = false): 
 export const backdrop = ({ drawing: d }: Subject) =>
   `<path class="floor" d="M4 ${(d.floor ?? 180) + 1.5}H196"/>` + drawFixed(d);
 
-/** The dotted line showing where the weight (or the body) travels. */
+/** The arrow showing where the weight (or the body) travels. */
 export function motionPath({ drawing: d }: Subject): string {
   if (!d.finish) return '';
   const pts: Pt[] = [];
@@ -43,12 +43,12 @@ const escape = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};
 export const wrap = (inner: string, label: string, style = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 -8 200 202" role="img" aria-label="${escape(label)}">${style && `<style>${style}</style>`}<defs><linearGradient id="skin" gradientUnits="userSpaceOnUse" x1="70" y1="20" x2="110" y2="180"><stop class="s1"/><stop class="s2" offset="1"/></linearGradient></defs>${inner}</svg>`;
 
-/** Start faded, finish solid, dotted path between them. Used on the cards. */
+/** Start faded, finish solid, an arrow between them. Used on the cards. */
 export function motionFigure(l: Subject, style = ''): string {
   if (!l.drawing.finish) return wrap(backdrop(l) + scene(l, 0), `${l.name}: hold this position`, style);
   return wrap(
     `${backdrop(l)}<g class="ghost">${scene(l, 0, true)}</g>${scene(l, 1)}${motionPath(l)}`,
-    `${l.name}: start position faded, finish position solid, dotted path of the movement`, style,
+    `${l.name}: start position faded, finish position solid, arrow along the movement`, style,
   );
 }
 export const frame = (l: Subject, t: number, style = '') =>

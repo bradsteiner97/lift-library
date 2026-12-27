@@ -19,8 +19,8 @@ export const figureCss = (c: Palette) => `
 .way{fill:none;stroke:${c.path};stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.halo{stroke:${c.tile};stroke-width:3.6}
 `.replace(/\n/g, '');
 
-/** The one accent on the site, for working muscles and the chosen tab: the red of a 25 kg competition plate. */
-export const ACCENT = '#e2162c';
+/** The one accent on the site, for working muscles and the chosen tab: a pure, fully saturated red with no pink in it. */
+export const ACCENT = '#f40000';
 export const NAVY = '#0b1b3f';
 const LIGHT: Palette = {
   tile: '#eceff4', light: '#1c356f', shade: '#0a1735', far: '#8e9bb8', short: '#5d6f98', short2: '#a9b4cb', muscle: ACCENT, path: NAVY,

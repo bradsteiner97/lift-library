@@ -1,0 +1,59 @@
+{
+  "name": "Cable reverse crunch",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Low pulley with ankle straps, lying down",
+  "steps": [
+    "Lie on your back with your feet toward a low pulley and the straps on your ankles.",
+    "Pull your knees to your chest and curl your hips up.",
+    "Return slowly."
+  ],
+  "cue": "Use light weight. The curl of the hips is what counts.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": {
+        "to": [142, 150],
+        "mid": [122, 144]
+      },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [84, 157],
+      "lean": -108,
+      "look": 14,
+      "arm": { "swing": [12, 2] },
+      "leg": { "swing": [-132, -40] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [184, 180],
+          [184, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 184
+      },
+      {
+        "type": "cable",
+        "from": [172, 160],
+        "to": "foot",
+        "end": "cuff"
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [2, -16]
+  }
+}

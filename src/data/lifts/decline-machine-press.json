@@ -1,0 +1,83 @@
+{
+  "name": "Decline machine press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Seated decline press machine",
+  "steps": [
+    "Set the seat so the handles start beside your lower chest.",
+    "Keep your back on the pad and push down and forward until your arms are straight.",
+    "Return slowly until you feel a stretch."
+  ],
+  "cue": "Keep your shoulders down, away from your ears.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": {
+        "swing": [100, 20],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [110, 174] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": { "swing": [38, 36] },
+      "leg": { "to": [110, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [68, 144],
+        "to": [94, 144]
+      },
+      {
+        "type": "pad",
+        "from": [62, 132],
+        "to": [58, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [56, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [96, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 60],
+          [56, 30],
+          [128, 30]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [128, 30],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [2, -14]
+  }
+}

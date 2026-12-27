@@ -1,0 +1,48 @@
+{
+  "name": "Stability ball crunch",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "Lower back on a stability ball",
+  "steps": [
+    "Sit on the ball and walk your feet out until your lower back rests on it.",
+    "Let your upper back stretch over the ball.",
+    "Curl your ribs toward your hips, then lower."
+  ],
+  "cue": "The stretch at the bottom is what makes this better than a floor crunch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 134],
+      "lean": -94,
+      "bend": -16,
+      "arm": {
+        "swing": [-70, -200],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 174] }
+    },
+    "finish": {
+      "hip": [104, 134],
+      "lean": -84,
+      "bend": 34,
+      "arm": {
+        "swing": [-24, -160],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 174] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [88, 157],
+        "r": 23
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-14, -12]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Landmine curl",
+  "group": "Biceps",
+  "equipment": "Landmine",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Landmine bar, two hands",
+  "steps": [
+    "Stand facing the base and hold the end of the bar with both hands under it.",
+    "Curl it toward your chest with your elbows at your sides.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Move your elbows as little as you can.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 102],
+      "lean": 4,
+      "arm": { "swing": [82, 58] },
+      "leg": { "to": [60, 175] }
+    },
+    "finish": {
+      "hip": [60, 102],
+      "lean": 2,
+      "arm": { "swing": [82, -36] },
+      "leg": { "to": [60, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 176]
+      }
+    ],
+    "pathOffset": [14, -12]
+  }
+}

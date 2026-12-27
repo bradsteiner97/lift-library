@@ -1,0 +1,55 @@
+{
+  "name": "Single-arm overhead cable extension",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Pulley behind you, one handle",
+  "steps": [
+    "Face away from the pulley with the handle behind your head.",
+    "Straighten your arm up and forward.",
+    "Bend your elbow slowly to feel a stretch."
+  ],
+  "cue": "Hold your upper arm still with your other hand if it moves.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 104],
+      "lean": 28,
+      "arm": { "swing": [-42, -170] },
+      "leg": { "to": [124, 174] },
+      "leg2": { "to": [79, 173] },
+      "arm2": { "swing": [70, 40] }
+    },
+    "finish": {
+      "hip": [104, 104],
+      "lean": 28,
+      "arm": { "swing": [-42, -36] },
+      "leg": { "to": [124, 174] },
+      "leg2": { "to": [79, 173] },
+      "arm2": { "swing": [70, 40] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [30, 40],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [-4, -14]
+  }
+}

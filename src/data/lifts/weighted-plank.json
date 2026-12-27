@@ -1,0 +1,36 @@
+{
+  "name": "Weighted plank",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "Forearm plank with a plate on your back",
+  "steps": [
+    "Get into a forearm plank.",
+    "Have someone place a plate on your upper back.",
+    "Hold a straight line for the set time."
+  ],
+  "cue": "Add weight only when you can hold a normal plank for a minute.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 152],
+      "lean": 80,
+      "arm": { "swing": [88, 3] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "back",
+        "r": 9
+      }
+    ]
+  }
+}

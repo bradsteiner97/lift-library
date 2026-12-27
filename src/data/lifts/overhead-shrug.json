@@ -1,0 +1,43 @@
+{
+  "name": "Overhead shrug",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Upper back"
+  ],
+  "setup": "Light bar held overhead, seen from the front",
+  "steps": [
+    "Hold a light bar overhead with a wide grip and straight arms.",
+    "Push the bar toward the ceiling by lifting your shoulders.",
+    "Pause, then let them settle down."
+  ],
+  "cue": "Your elbows stay locked the whole time.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-56, -60] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-56, -60] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "pathOffset": [30, 0]
+  }
+}

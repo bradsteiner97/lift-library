@@ -1,0 +1,44 @@
+{
+  "name": "Plank shoulder tap",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Push-up position",
+  "steps": [
+    "Get into a push-up position with your feet wide.",
+    "Tap one shoulder with the opposite hand.",
+    "Put it down and switch sides."
+  ],
+  "cue": "Keep your hips still, as if a cup of water sat on your back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "to": [134, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80,
+      "arm2": { "to": [140, 176] }
+    },
+    "finish": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": {
+        "swing": [60, -20],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [26, 170] },
+      "toe": 80,
+      "arm2": { "to": [140, 176] }
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [14, -6]
+  }
+}

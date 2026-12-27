@@ -1,0 +1,56 @@
+{
+  "name": "Smith machine front squat",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Abs"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Rest the bar on the front of your shoulders and cross your arms.",
+    "Place your feet slightly forward.",
+    "Sit straight down, then push back up."
+  ],
+  "cue": "Keep your elbows high the whole time.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 102],
+      "lean": 1,
+      "leg": { "to": [98, 174] },
+      "arm": {
+        "swing": [12, 188],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [76, 142],
+      "lean": 20,
+      "leg": { "to": [98, 174] },
+      "arm": {
+        "swing": [8, 184],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [99, 180],
+          [99, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "front"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [34, 0]
+  }
+}

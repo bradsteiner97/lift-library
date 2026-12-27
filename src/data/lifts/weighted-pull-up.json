@@ -1,0 +1,64 @@
+{
+  "name": "Weighted pull-up",
+  "group": "Back",
+  "equipment": "Other",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar and a belt with a plate",
+  "steps": [
+    "Hang a plate from a belt around your waist.",
+    "Start from a still, full hang.",
+    "Pull until your chin is over the bar.",
+    "Lower under control."
+  ],
+  "cue": "Add weight once you can do about 10 clean reps without it.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 95],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      },
+      {
+        "type": "plate",
+        "at": "hip",
+        "r": 13
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

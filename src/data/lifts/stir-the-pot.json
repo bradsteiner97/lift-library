@@ -1,0 +1,51 @@
+{
+  "name": "Stir the pot",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Obliques"
+  ],
+  "setup": "Forearms on a stability ball",
+  "steps": [
+    "Get into a plank with your forearms on a stability ball.",
+    "Draw slow circles with your elbows.",
+    "Do the set in one direction, then the other."
+  ],
+  "cue": "Small circles are plenty. Your hips stay still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 138],
+      "lean": 62,
+      "arm": {
+        "to": [140, 128],
+        "mid": [122, 134]
+      },
+      "leg": { "to": [20, 170] },
+      "toe": 76
+    },
+    "finish": {
+      "hip": [86, 140],
+      "lean": 62,
+      "arm": {
+        "to": [152, 126],
+        "mid": [132, 134]
+      },
+      "leg": { "to": [20, 170] },
+      "toe": 76
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [134, 157],
+        "r": 23
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [4, -14]
+  }
+}

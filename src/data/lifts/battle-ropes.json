@@ -1,0 +1,52 @@
+{
+  "name": "Battle ropes",
+  "group": "Shoulders",
+  "equipment": "Other",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Forearms",
+    "Legs"
+  ],
+  "setup": "Heavy rope fixed to the floor",
+  "steps": [
+    "Hold an end of the rope in each hand and bend your knees slightly.",
+    "Whip one arm up as the other goes down to send waves along the rope.",
+    "Keep a fast, steady rhythm for the set time."
+  ],
+  "cue": "Stay low and keep your chest up.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 110],
+      "lean": 24,
+      "arm": { "swing": [30, -20] },
+      "arm2": { "swing": [74, 40] },
+      "leg": { "to": [70, 175] },
+      "leg2": { "to": [52, 175] }
+    },
+    "finish": {
+      "hip": [60, 110],
+      "lean": 24,
+      "arm": { "swing": [74, 40] },
+      "arm2": { "swing": [30, -20] },
+      "leg": { "to": [70, 175] },
+      "leg2": { "to": [52, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": [194, 176],
+        "to": "hand"
+      },
+      {
+        "type": "band",
+        "from": [194, 178],
+        "to": "hand2"
+      }
+    ],
+    "pathOffset": [10, 0]
+  }
+}

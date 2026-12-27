@@ -1,0 +1,44 @@
+{
+  "name": "Trap bar row",
+  "group": "Back",
+  "equipment": "Trap bar",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Trap bar, bent over",
+  "steps": [
+    "Stand inside the bar and hinge forward with your back flat.",
+    "Pull the handles to your sides.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "The neutral grip is easy on the shoulders and wrists.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [98, 96] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [196, 88],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

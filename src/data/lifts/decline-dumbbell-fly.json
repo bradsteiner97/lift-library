@@ -1,0 +1,85 @@
+{
+  "name": "Decline dumbbell fly",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Decline bench",
+  "steps": [
+    "Hook your legs under the pads and hold the dumbbells over your lower chest.",
+    "With a slight bend in your elbows, open your arms out to the sides.",
+    "Stop level with your chest, then bring the dumbbells back together."
+  ],
+  "cue": "Go lighter than on a flat bench. Your arms open toward and away from you in this drawing.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": {
+        "swing": [60, -20],
+        "scale": [0.5, 0.3]
+      }
+    },
+    "finish": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [85.2, 140.5],
+          [85.2, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 128.8],
+          [121.4, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 150],
+          [166, 130]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [127.7, 122.5],
+        "to": [57.3, 145.4]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 6]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

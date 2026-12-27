@@ -1,0 +1,43 @@
+{
+  "name": "Close-grip EZ bar curl",
+  "group": "Biceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Hold the bar on its inner grips with your hands close together.",
+    "Curl it up without moving your elbows forward.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your wrists in line with your forearms.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [94, 118],
+        "scale": [1, 0.9]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [88, -120] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [36, 0]
+  }
+}

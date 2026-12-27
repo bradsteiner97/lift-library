@@ -1,0 +1,76 @@
+{
+  "name": "Incline front raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "Lying back on an incline bench",
+  "steps": [
+    "Lie back on an incline bench with the dumbbells hanging beside your thighs.",
+    "Raise your arms in front of you until they are above eye level.",
+    "Lower slowly and stop before your arms touch the bench."
+  ],
+  "cue": "Go light. The bench gives your shoulder a longer stretch at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [82, 74] }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-42, -46] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

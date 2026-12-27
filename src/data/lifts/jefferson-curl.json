@@ -1,0 +1,52 @@
+{
+  "name": "Jefferson curl",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Standing on a box, very light weight",
+  "steps": [
+    "Stand on a box with a light bar and straight legs.",
+    "Tuck your chin and roll down one part of your back at a time.",
+    "Hang at the bottom for a second.",
+    "Roll back up in reverse."
+  ],
+  "cue": "This one rounds the back on purpose. Start with 5 to 10 pounds and move slowly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 81.8],
+      "lean": 0,
+      "arm": { "swing": [88, 90] },
+      "leg": { "to": [92, 155] }
+    },
+    "finish": {
+      "hip": [80, 82],
+      "lean": 90,
+      "bend": 55,
+      "look": 20,
+      "arm": { "swing": [92, 92] },
+      "leg": { "to": [92, 155] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 66,
+        "y": 159,
+        "w": 56,
+        "h": 21
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 10
+      }
+    ],
+    "pathOffset": [26, 0]
+  }
+}

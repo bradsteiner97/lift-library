@@ -1,0 +1,46 @@
+{
+  "name": "Kettlebell curl",
+  "group": "Biceps",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "One or two kettlebells",
+  "steps": [
+    "Hold a kettlebell in each hand with your palms forward.",
+    "Curl them up and let the bells rest against your forearms.",
+    "Lower slowly."
+  ],
+  "cue": "The weight hangs below your hand, so your grip works harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 80
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 80
+      }
+    ],
+    "pathOffset": [18, 0]
+  }
+}

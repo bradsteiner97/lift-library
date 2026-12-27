@@ -1,0 +1,45 @@
+{
+  "name": "Viking press",
+  "group": "Shoulders",
+  "equipment": "Landmine",
+  "muscles": [
+    "delts",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Upper chest",
+    "Abs"
+  ],
+  "setup": "Landmine with two handles, or a Viking press machine",
+  "steps": [
+    "Stand facing the base with a handle or the bar end in both hands at your shoulders.",
+    "Press up and slightly forward until your arms are straight.",
+    "Lower to your shoulders under control."
+  ],
+  "cue": "Lean forward a little so the path feels like a straight overhead press.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 103],
+      "lean": 5,
+      "arm": {
+        "swing": [66, -50],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [62, 175] }
+    },
+    "finish": {
+      "hip": [60, 103],
+      "lean": 8,
+      "arm": { "swing": [-50, -54] },
+      "leg": { "to": [62, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [194, 175]
+      }
+    ],
+    "pathOffset": [-16, -6]
+  }
+}

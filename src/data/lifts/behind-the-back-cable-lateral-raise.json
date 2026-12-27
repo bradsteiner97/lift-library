@@ -1,0 +1,50 @@
+{
+  "name": "Behind-the-back cable lateral raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, cable behind you, seen from behind",
+  "steps": [
+    "Stand sideways to a low pulley with the cable running behind your back.",
+    "Hold the handle in your far hand.",
+    "Raise your arm out to the side to shoulder height.",
+    "Lower slowly behind you."
+  ],
+  "cue": "Lean away slightly to feel more of a stretch at the bottom.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [96, 98] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [150, 125] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-3, 3] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [150, 125] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [26, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "oneSide": true
+  }
+}

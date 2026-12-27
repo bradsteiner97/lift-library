@@ -1,0 +1,64 @@
+{
+  "name": "Close-grip chin-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Pull-up bar, seen from behind",
+  "steps": [
+    "Hang with your palms facing you and your hands almost touching.",
+    "Pull until your chin is over the bar.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Lean back slightly and bring your chest toward the bar.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 100],
+      "lean": 0,
+      "arm": {
+        "to": [113, 5],
+        "flip": true
+      },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": {
+        "to": [113, 5],
+        "flip": true
+      },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

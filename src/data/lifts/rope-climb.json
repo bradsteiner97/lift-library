@@ -1,0 +1,56 @@
+{
+  "name": "Rope climb",
+  "group": "Back",
+  "equipment": "Other",
+  "muscles": [
+    "back",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Climbing rope",
+  "steps": [
+    "Hold the rope with one hand above the other.",
+    "Pull yourself up as you bring your knees toward your chest.",
+    "Clamp the rope between your feet and stand up on it.",
+    "Reach higher and repeat."
+  ],
+  "cue": "Climb down hand under hand. Never slide.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 130],
+      "lean": 4,
+      "arm": { "to": [98, 46] },
+      "arm2": { "to": [99, 36] },
+      "leg": {
+        "to": [98, 170],
+        "mid": [118, 144]
+      }
+    },
+    "finish": {
+      "hip": [86, 92],
+      "lean": 4,
+      "arm": { "to": [98, 46] },
+      "arm2": { "to": [99, 20] },
+      "leg": {
+        "to": [98, 140],
+        "mid": [118, 110]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [99, -2],
+          [99, 178]
+        ],
+        "thin": true
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-26, 0]
+  }
+}

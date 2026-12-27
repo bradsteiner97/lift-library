@@ -1,0 +1,64 @@
+{
+  "name": "Band fly",
+  "group": "Chest",
+  "equipment": "Bands",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Band fixed behind you, seen from the front",
+  "steps": [
+    "Fix a band behind you at chest height and hold an end in each hand.",
+    "Start with your arms open and your elbows slightly bent.",
+    "Bring your hands together in front of your chest.",
+    "Return slowly."
+  ],
+  "cue": "Step farther forward to make it harder.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [4, -4] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [40, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [192, 180],
+          [192, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [8, 180],
+          [8, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [188, 60],
+        "to": "hand"
+      },
+      {
+        "type": "band",
+        "from": [12, 60],
+        "to": "hand2"
+      }
+    ],
+    "pathOffset": [0, 16]
+  }
+}

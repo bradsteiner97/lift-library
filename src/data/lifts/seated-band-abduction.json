@@ -1,0 +1,73 @@
+{
+  "name": "Seated band abduction",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [],
+  "setup": "Sitting on a bench, seen from the front",
+  "steps": [
+    "Sit on a bench with a loop band just above your knees.",
+    "Push your knees apart as far as you can.",
+    "Return slowly."
+  ],
+  "cue": "Lean forward for one set and back for the next to work different parts of your glutes.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [70, 110],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [114, 174],
+        "mid": [114, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [70, 110],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [134, 141]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "band",
+        "from": "knee2",
+        "to": "knee"
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [8, -14]
+  }
+}

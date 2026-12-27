@@ -1,0 +1,41 @@
+{
+  "name": "21s curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Barbell or EZ bar, standing",
+  "steps": [
+    "Do 7 half reps from the bottom to the middle.",
+    "Do 7 half reps from the middle to the top.",
+    "Finish with 7 full reps without resting."
+  ],
+  "cue": "Use about half of the weight you normally curl for 10.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, 2] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

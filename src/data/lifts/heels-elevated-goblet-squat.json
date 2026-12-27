@@ -1,0 +1,63 @@
+{
+  "name": "Heels-elevated goblet squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Abs"
+  ],
+  "setup": "Heels on a wedge or small plates",
+  "steps": [
+    "Raise your heels 1 to 2 inches and hold a dumbbell at your chest.",
+    "Sit straight down and let your knees travel past your toes.",
+    "Go as deep as you can with control.",
+    "Stand back up."
+  ],
+  "cue": "Stay upright. The raised heels move the work to the front of your thighs.",
+  "aka": [
+    "Cyclist squat"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 171] },
+      "lean": 1,
+      "arm": {
+        "swing": [72, -48],
+        "scale": [0.9, 0.9]
+      },
+      "toe": 16
+    },
+    "finish": {
+      "hip": [78, 144],
+      "lean": 10,
+      "leg": { "to": [98, 171] },
+      "arm": {
+        "swing": [74, -38],
+        "scale": [0.9, 0.9]
+      },
+      "toe": 16
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      },
+      {
+        "type": "box",
+        "x": 84,
+        "y": 175,
+        "w": 16,
+        "h": 5
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

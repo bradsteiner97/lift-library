@@ -1,0 +1,49 @@
+{
+  "name": "Double kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Two kettlebells, seen from the front",
+  "steps": [
+    "Hold two kettlebells at your shoulders with the bells resting on your forearms.",
+    "Squeeze your glutes and press both overhead.",
+    "Pull them back down slowly to your shoulders."
+  ],
+  "cue": "Keep your wrists straight, not bent back.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [75, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-80, -88] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 20
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 160
+      }
+    ]
+  }
+}

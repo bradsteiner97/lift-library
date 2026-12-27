@@ -1,0 +1,43 @@
+{
+  "name": "Trap bar Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Trap bar",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Traps"
+  ],
+  "setup": "Trap bar",
+  "steps": [
+    "Stand up with the bar, then soften your knees.",
+    "Push your hips back and lower the bar to about mid shin.",
+    "Drive your hips forward to stand tall."
+  ],
+  "cue": "The bar sits around you, so your lower back works a little less.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [98, 105] },
+      "leg": { "to": [97, 175] }
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "swing": [104, 102] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [32, 0]
+  }
+}

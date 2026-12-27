@@ -1,0 +1,31 @@
+{
+  "name": "Reverse plank",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Shoulders"
+  ],
+  "setup": "Sitting with your hands behind you",
+  "steps": [
+    "Sit with your legs straight and your hands on the floor behind you.",
+    "Lift your hips until your body is straight.",
+    "Hold for the set time."
+  ],
+  "cue": "Push your chest toward the ceiling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 150],
+      "lean": -66,
+      "arm": { "to": [66, 177] },
+      "leg": { "to": [172, 172] },
+      "toe": -60
+    },
+    "gear": []
+  }
+}

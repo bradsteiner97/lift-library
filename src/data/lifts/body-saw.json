@@ -1,0 +1,45 @@
+{
+  "name": "Body saw",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "Forearm plank with feet on sliders",
+  "steps": [
+    "Get into a forearm plank with your feet on sliders or a towel.",
+    "Push your body back a few inches with your forearms.",
+    "Pull yourself forward again."
+  ],
+  "cue": "Your back stays flat. Shorten the slide if it sags.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 152],
+      "lean": 80,
+      "arm": {
+        "to": [156, 175],
+        "mid": [148, 170]
+      },
+      "leg": { "to": [34, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [92, 154],
+      "lean": 80,
+      "arm": {
+        "to": [156, 175],
+        "mid": [148, 174]
+      },
+      "leg": { "to": [22, 170] },
+      "toe": 80
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [0, -26]
+  }
+}

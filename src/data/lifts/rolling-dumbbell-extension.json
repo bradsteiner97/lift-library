@@ -1,0 +1,67 @@
+{
+  "name": "Rolling dumbbell extension",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Back"
+  ],
+  "setup": "Flat bench or floor",
+  "steps": [
+    "Hold the dumbbells over your chest with your palms facing in.",
+    "Bend your elbows and let them drift back past your head as the dumbbells lower.",
+    "Roll your elbows forward and straighten your arms."
+  ],
+  "cue": "The roll adds a stretch and lets you use more weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-146, -208] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-98, -92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [-15, -8]
+  }
+}

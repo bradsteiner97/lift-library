@@ -1,0 +1,55 @@
+{
+  "name": "Rope straight-arm pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "High pulley, rope",
+  "steps": [
+    "Stand back from a high pulley with a rope in both hands.",
+    "Keep your arms nearly straight and pull the rope to your hips.",
+    "Spread the ends apart at the bottom.",
+    "Return slowly."
+  ],
+  "cue": "The rope lets your hands travel past your hips for a longer pull.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 103],
+      "lean": 22,
+      "arm": { "swing": [-14, -20] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [70, 102],
+      "lean": 14,
+      "arm": { "swing": [98, 102] },
+      "leg": { "to": [80, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [170, 180],
+          [170, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 170
+      },
+      {
+        "type": "cable",
+        "from": [162, 14],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [14, 6]
+  }
+}

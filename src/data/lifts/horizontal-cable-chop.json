@@ -1,0 +1,64 @@
+{
+  "name": "Horizontal cable chop",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Pulley at chest height, seen from the front",
+  "steps": [
+    "Stand sideways to the pulley and hold the handle with both hands at chest height.",
+    "Turn your body away from the machine with straight arms.",
+    "Return slowly."
+  ],
+  "cue": "Turn your chest, not only your arms.",
+  "aka": [
+    "Cable twist"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [64, 66],
+        "mid": [92, 68]
+      },
+      "leg": { "to": [122, 174] },
+      "arm2": { "to": [58, 66] },
+      "leg2": { "to": [78, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "to": [144, 66] },
+      "leg": { "to": [122, 174] },
+      "arm2": {
+        "to": [138, 66],
+        "mid": [110, 70]
+      },
+      "leg2": { "to": [78, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [12, 180],
+          [12, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [20, 66],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, 32]
+  }
+}

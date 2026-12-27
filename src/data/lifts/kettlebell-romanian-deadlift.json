@@ -1,0 +1,43 @@
+{
+  "name": "Kettlebell Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Forearms"
+  ],
+  "setup": "One or two kettlebells",
+  "steps": [
+    "Hold the kettlebell in front of your thighs with soft knees.",
+    "Push your hips back and let it travel straight down.",
+    "Stop at mid shin, then drive your hips forward."
+  ],
+  "cue": "Your back stays flat and your shins stay upright.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "swing": [100, 97] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [26, 0]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Lateral step-up",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abductors"
+  ],
+  "setup": "Box at your side, seen from the front",
+  "steps": [
+    "Stand beside a box with one foot on it.",
+    "Push through that foot until your leg is straight.",
+    "Lower slowly to the floor."
+  ],
+  "cue": "Let your bottom leg hang. It should not help.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [88, 104],
+      "lean": 4,
+      "arm": { "swing": [86, 90] },
+      "arm2": { "swing": [94, 90] },
+      "leg": {
+        "to": [118, 150],
+        "mid": [122, 122]
+      },
+      "leg2": { "to": [72, 175] }
+    },
+    "finish": {
+      "hip": [108, 79],
+      "lean": 0,
+      "arm": { "swing": [86, 90] },
+      "arm2": { "swing": [94, 90] },
+      "leg": { "to": [118, 150] },
+      "leg2": { "to": [92, 146] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 100,
+        "y": 155,
+        "w": 56,
+        "h": 25
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-46, 0]
+  }
+}

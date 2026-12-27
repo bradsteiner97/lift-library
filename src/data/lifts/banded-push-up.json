@@ -1,0 +1,45 @@
+{
+  "name": "Banded push-up",
+  "group": "Chest",
+  "equipment": "Bands",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Band across your upper back",
+  "steps": [
+    "Loop a band across your upper back and hold an end under each hand.",
+    "Lower your chest toward the floor.",
+    "Push up against the band until your arms are straight."
+  ],
+  "cue": "The band makes the top of the push-up the hardest part.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "to": [136, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [98, 160],
+      "lean": 82,
+      "arm": { "to": [136, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "back",
+        "to": "hand"
+      }
+    ],
+    "track": "shoulder"
+  }
+}

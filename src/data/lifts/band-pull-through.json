@@ -1,0 +1,50 @@
+{
+  "name": "Band pull-through",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Band fixed low behind you",
+  "steps": [
+    "Fix a band low behind you and hold it between your legs.",
+    "Walk forward until it is tight.",
+    "Push your hips back, then drive them forward to stand tall."
+  ],
+  "cue": "Squeeze your glutes at the top without leaning back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 68,
+      "arm": { "swing": [132, 136] },
+      "leg": { "to": [112, 175] }
+    },
+    "finish": {
+      "hip": [116, 101.8],
+      "lean": -2,
+      "arm": { "to": [121, 104] },
+      "leg": { "to": [114, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [22, 166],
+        "to": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [12, 14]
+  }
+}

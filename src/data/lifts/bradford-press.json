@@ -1,0 +1,48 @@
+{
+  "name": "Bradford press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Light barbell, standing",
+  "steps": [
+    "Start with the bar on the front of your shoulders.",
+    "Press it just high enough to clear your head and lower it behind your neck.",
+    "Press again and bring it back to the front.",
+    "That is one rep."
+  ],
+  "cue": "Keep the bar moving and use a light weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [62, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [128, -86],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [0, -26]
+  }
+}

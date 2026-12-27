@@ -1,0 +1,53 @@
+{
+  "name": "Single-leg hip thrust",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Upper back on a bench",
+  "steps": [
+    "Rest your upper back on a bench with one foot planted and the other leg lifted.",
+    "Drive through your heel until your hips are level.",
+    "Squeeze, then lower."
+  ],
+  "cue": "Keep both hip bones level as you rise.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] },
+      "leg2": { "swing": [-20, -20] }
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] },
+      "leg2": { "swing": [-10, -12] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

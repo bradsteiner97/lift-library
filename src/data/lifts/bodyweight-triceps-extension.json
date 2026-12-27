@@ -1,0 +1,61 @@
+{
+  "name": "Bodyweight triceps extension",
+  "group": "Triceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Bar in a rack at waist height",
+  "steps": [
+    "Hold a fixed bar with your palms down and walk your feet back.",
+    "Bend only your elbows and lower your head under the bar.",
+    "Straighten your arms to push yourself back."
+  ],
+  "cue": "Raise the bar to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 112],
+      "lean": 38,
+      "arm": { "to": [152, 96] },
+      "leg": { "to": [44, 172] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [92, 122],
+      "lean": 58,
+      "arm": {
+        "to": [152, 96],
+        "mid": [150, 119]
+      },
+      "leg": { "to": [44, 172] },
+      "toe": 56
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [152, 98]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 98],
+          [154, 98]
+        ],
+        "thin": true
+      }
+    ],
+    "track": "head",
+    "pathOffset": [10, -6]
+  }
+}

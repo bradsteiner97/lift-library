@@ -1,0 +1,47 @@
+{
+  "name": "Plank pull-through",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "abs",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Push-up position with one kettlebell",
+  "steps": [
+    "Start in a push-up position with a kettlebell just outside one hand.",
+    "Reach under your body with the opposite hand and drag it across.",
+    "Put that hand down and repeat from the other side."
+  ],
+  "cue": "Set your feet wide to keep your hips level.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "swing": [84, 96] },
+      "leg": { "to": [26, 170] },
+      "toe": 80,
+      "arm2": { "to": [140, 176] }
+    },
+    "finish": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "swing": [120, 104] },
+      "leg": { "to": [26, 170] },
+      "toe": 80,
+      "arm2": { "to": [140, 176] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -90
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, -26]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Medicine ball push-up",
+  "group": "Chest",
+  "equipment": "Other",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Both hands on a ball",
+  "steps": [
+    "Place both hands on a medicine ball under your chest.",
+    "Lower your chest to the ball with your elbows close to your sides.",
+    "Push up until your arms are straight."
+  ],
+  "cue": "Squeeze the ball to keep it from rolling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 132],
+      "lean": 62,
+      "arm": { "to": [140, 160] },
+      "leg": { "to": [32, 168] },
+      "toe": 70
+    },
+    "finish": {
+      "hip": [97, 146],
+      "lean": 74,
+      "arm": { "to": [140, 160] },
+      "leg": { "to": [32, 168] },
+      "toe": 76
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [140, 170],
+        "r": 10
+      }
+    ],
+    "track": "shoulder"
+  }
+}

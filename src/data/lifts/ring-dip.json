@@ -1,0 +1,53 @@
+{
+  "name": "Ring dip",
+  "group": "Chest",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Gymnastic rings",
+  "steps": [
+    "Hold yourself up on the rings with straight arms and the rings close to your sides.",
+    "Bend your elbows and lower until your shoulders are level with them.",
+    "Push back up and turn your palms slightly forward at the top."
+  ],
+  "cue": "Hold the top position for 30 seconds without shaking before you try full reps.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101],
+      "lean": 3,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [86, 135] }
+    },
+    "finish": {
+      "hip": [88, 122],
+      "lean": 8,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [86, 135] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [60, -2],
+          [136, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [98, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [24, 0]
+  }
+}

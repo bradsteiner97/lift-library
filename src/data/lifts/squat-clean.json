@@ -1,0 +1,52 @@
+{
+  "name": "Squat clean",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Traps",
+    "Calves"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Lift the bar from the floor with a flat back.",
+    "Once it passes your knees, jump and shrug hard.",
+    "Drop into a full front squat and catch it on your shoulders.",
+    "Stand up tall."
+  ],
+  "cue": "Learn the front squat and the power clean first.",
+  "aka": [
+    "Full clean"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [72, 142],
+      "lean": 22,
+      "arm": {
+        "swing": [6, 182],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [98, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

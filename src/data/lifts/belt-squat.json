@@ -1,0 +1,59 @@
+{
+  "name": "Belt squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Adductors"
+  ],
+  "setup": "Belt squat machine or a belt with weight",
+  "steps": [
+    "Put the belt around your hips and stand on the platform.",
+    "Release the safety and stand tall.",
+    "Squat until your thighs are level with the platform.",
+    "Push back up."
+  ],
+  "cue": "The weight hangs from your hips, so your back gets a rest.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 94],
+      "lean": 4,
+      "arm": { "swing": [24, -4] },
+      "leg": { "to": [98, 167] }
+    },
+    "finish": {
+      "hip": [70, 134],
+      "lean": 28,
+      "arm": { "swing": [-10, -6] },
+      "leg": { "to": [98, 167] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 60,
+        "y": 171,
+        "w": 70,
+        "h": 9
+      },
+      {
+        "type": "lever",
+        "pivot": [176, 150],
+        "to": "hip"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [156, 180],
+          [156, 66],
+          [136, 66]
+        ]
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-30, 0]
+  }
+}

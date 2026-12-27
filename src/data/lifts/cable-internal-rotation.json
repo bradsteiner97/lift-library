@@ -1,0 +1,60 @@
+{
+  "name": "Cable internal rotation",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Rotator cuff"
+  ],
+  "setup": "Pulley at elbow height, seen from the front",
+  "steps": [
+    "Stand sideways to the pulley and hold the handle in your near hand.",
+    "Bend your elbow 90 degrees and tuck it at your side.",
+    "Turn your forearm in toward your stomach.",
+    "Return slowly."
+  ],
+  "cue": "Keep your elbow glued to your side.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, -4] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [84, 168],
+        "scale": [1, 0.8]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [184, 180],
+          [184, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 184
+      },
+      {
+        "type": "cable",
+        "from": [174, 82],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [0, 20]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Smith machine calf raise",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Smith machine and a step",
+  "steps": [
+    "Stand with the balls of your feet on a step and the bar on your upper back.",
+    "Lower your heels until you feel a stretch.",
+    "Rise as high as you can."
+  ],
+  "cue": "Pause for a second at the top and at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 95],
+      "lean": 0,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [90, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [92, 83],
+      "lean": 0,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [93, 156] },
+      "toe": 44
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [84, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 34,
+        "h": 13
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-24, 0]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Sphinx push-up",
+  "group": "Triceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Chest"
+  ],
+  "setup": "On the floor, from your forearms",
+  "steps": [
+    "Start in a plank on your forearms.",
+    "Press your palms into the floor and straighten your arms.",
+    "Lower until your forearms touch the floor again."
+  ],
+  "cue": "Set your hands a little in front of your shoulders.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [93, 155],
+      "lean": 80,
+      "arm": {
+        "to": [152, 177],
+        "mid": [128, 174]
+      },
+      "leg": { "to": [24, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [93, 146],
+      "lean": 68,
+      "arm": { "to": [152, 177] },
+      "leg": { "to": [24, 170] },
+      "toe": 80
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-6, -16]
+  }
+}

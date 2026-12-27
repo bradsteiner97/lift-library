@@ -1,0 +1,53 @@
+{
+  "name": "Cable front raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "Low pulley between your legs or behind you",
+  "steps": [
+    "Face away from a low pulley and hold the handle or rope between your legs.",
+    "Raise your arms straight in front to shoulder height.",
+    "Lower slowly and keep the cable tight."
+  ],
+  "cue": "The cable stays tight at the bottom, where a dumbbell gets easy.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "lean": 3,
+      "arm": { "swing": [82, 80] },
+      "leg": { "to": [100, 175] }
+    },
+    "finish": {
+      "hip": [100, 102],
+      "lean": 3,
+      "arm": { "swing": [2, -4] },
+      "leg": { "to": [100, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [28, 168],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [10, -8]
+  }
+}

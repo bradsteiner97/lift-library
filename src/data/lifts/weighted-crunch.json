@@ -1,0 +1,47 @@
+{
+  "name": "Weighted crunch",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "Weight plate on your chest",
+  "steps": [
+    "Lie on your back with your knees bent and hold a plate on your chest.",
+    "Curl your shoulders off the floor.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Hold the plate higher on your chest to make it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": {
+        "swing": [-40, -140],
+        "scale": [0.6, 0.6]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -88,
+      "bend": 38,
+      "arm": {
+        "swing": [0, -100],
+        "scale": [0.6, 0.6]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "chest",
+        "r": 10
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-14, -12]
+  }
+}

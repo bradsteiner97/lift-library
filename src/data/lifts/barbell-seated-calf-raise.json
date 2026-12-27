@@ -1,0 +1,68 @@
+{
+  "name": "Barbell seated calf raise",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Sitting on a bench, bar on your thighs",
+  "steps": [
+    "Sit on a bench with your toes on a step and a padded bar across your lower thighs.",
+    "Lower your heels for a stretch.",
+    "Push up onto your toes."
+  ],
+  "cue": "Hold the bar steady with both hands.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 4,
+      "arm": { "to": [98, 122] },
+      "leg": { "to": [106, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 4,
+      "arm": { "to": [98, 114] },
+      "leg": { "to": [107, 158] },
+      "toe": 40
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [52, 144],
+        "to": [82, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [66, 148],
+          [66, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [48, 180],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "box",
+        "x": 110,
+        "y": 167,
+        "w": 30,
+        "h": 13
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 15
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [8, -20]
+  }
+}

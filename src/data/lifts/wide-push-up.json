@@ -1,0 +1,48 @@
+{
+  "name": "Wide push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "On the floor, seen from the front",
+  "steps": [
+    "Set your hands about twice as wide as your shoulders.",
+    "Lower your chest until your elbows are bent to about 90 degrees.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "Do not let your shoulders creep up toward your ears.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 166],
+      "lean": 0,
+      "torso": 0.8,
+      "arm": { "to": [140, 175] },
+      "leg": {
+        "to": [110, 176],
+        "mid": [108, 170]
+      }
+    },
+    "finish": {
+      "hip": [100, 174],
+      "lean": 0,
+      "torso": 0.6,
+      "arm": {
+        "to": [145, 176],
+        "mid": [139, 149]
+      },
+      "leg": {
+        "to": [110, 176],
+        "mid": [108, 174]
+      }
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [34, 0]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Kneeling oblique cable crunch",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "High pulley, rope",
+  "steps": [
+    "Kneel facing a high pulley with the rope beside your head.",
+    "Curl down and bring one elbow toward the opposite knee.",
+    "Rise slowly and switch sides."
+  ],
+  "cue": "Curl first, then turn.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 138],
+      "lean": 8,
+      "arm": {
+        "swing": [10, -130],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [40, 172],
+        "mid": [76, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [74, 138],
+      "lean": 26,
+      "bend": 48,
+      "arm": {
+        "swing": [84, -46],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [40, 172],
+        "mid": [76, 173]
+      },
+      "toe": 90,
+      "arm2": {
+        "swing": [120, -10],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [150, 14],
+        "to": "hand",
+        "end": "rope"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 8],
+          [144, 8]
+        ]
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -6]
+  }
+}

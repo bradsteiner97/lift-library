@@ -1,0 +1,75 @@
+{
+  "name": "Pullover machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Abs"
+  ],
+  "setup": "Seated pullover machine",
+  "steps": [
+    "Sit with your elbows on the pads and hold the bar above your head.",
+    "Drive your elbows down in an arc until the bar reaches your stomach.",
+    "Return slowly until you feel a stretch."
+  ],
+  "cue": "Push with your elbows, not your hands.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 131],
+      "lean": -6,
+      "arm": { "swing": [-110, -60] },
+      "leg": { "to": [118, 174] }
+    },
+    "finish": {
+      "hip": [84, 131],
+      "lean": -6,
+      "arm": { "swing": [70, 20] },
+      "leg": { "to": [118, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [70, 144],
+        "to": [100, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 148],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [66, 180],
+          [102, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [68, 132],
+        "to": [62, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 180],
+          [54, 40]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [79, 86],
+        "to": "elbow",
+        "pad": true
+      }
+    ],
+    "track": "elbow",
+    "pathOffset": [12, -10]
+  }
+}

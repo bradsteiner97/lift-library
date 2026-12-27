@@ -1,0 +1,68 @@
+{
+  "name": "Lying cable pullover",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Triceps"
+  ],
+  "setup": "Flat bench, low pulley behind your head",
+  "steps": [
+    "Lie on a bench with your head toward a low pulley and hold the bar over your chest.",
+    "Keep your arms nearly straight and let the bar travel back past your head.",
+    "Pull it back over your chest."
+  ],
+  "cue": "The cable keeps pulling at the top, where a dumbbell gets easy.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-86, -98] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-168, -182] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [8, 180],
+          [8, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "cable",
+        "from": [14, 150],
+        "to": "hand",
+        "end": "bar"
+      }
+    ]
+  }
+}

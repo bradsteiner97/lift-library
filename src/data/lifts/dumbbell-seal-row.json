@@ -1,0 +1,74 @@
+{
+  "name": "Dumbbell seal row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Lying face down on a raised flat bench",
+  "steps": [
+    "Lie face down on a raised bench with a dumbbell in each hand.",
+    "Pull the dumbbells up beside the bench.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your legs relaxed and your forehead on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 90,
+      "arm": { "to": [146, 151] },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [98, 102],
+      "lean": 90,
+      "arm": {
+        "swing": [182, 92],
+        "scale": [0.9, 1]
+      },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [42, 116],
+        "to": [158, 116],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 120],
+          [54, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [124, 120],
+          [124, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [30, 0]
+  }
+}

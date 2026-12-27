@@ -1,0 +1,80 @@
+{
+  "name": "Cable preacher curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Preacher bench in front of a low pulley",
+  "steps": [
+    "Set a preacher bench facing a low pulley.",
+    "Rest your upper arms on the pad and hold the bar.",
+    "Curl up, squeeze, then lower slowly."
+  ],
+  "cue": "The cable keeps your biceps working at the top.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [172, 170],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [17, -4]
+  }
+}

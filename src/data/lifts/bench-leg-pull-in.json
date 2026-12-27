@@ -1,0 +1,51 @@
+{
+  "name": "Bench leg pull-in",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Sitting on the edge of a bench",
+  "steps": [
+    "Sit on the edge of a bench, hold it behind you and lean back.",
+    "Stretch your legs out in front.",
+    "Pull your knees to your chest as you lean forward.",
+    "Stretch back out."
+  ],
+  "cue": "Move your chest and knees toward each other at the same time.",
+  "aka": [
+    "Seated knee tuck"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 132],
+      "lean": -24,
+      "arm": { "to": [76, 136] },
+      "leg": { "swing": [8, 8] },
+      "toe": -50
+    },
+    "finish": {
+      "hip": [90, 132],
+      "lean": -10,
+      "bend": 14,
+      "arm": { "to": [76, 136] },
+      "leg": { "swing": [-56, 64] },
+      "toe": 0
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 28,
+        "y": 142,
+        "w": 72,
+        "h": 38
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [6, -18]
+  }
+}

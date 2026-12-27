@@ -1,0 +1,40 @@
+{
+  "name": "Hollow rock",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Get into a hollow hold with your arms overhead and your legs off the floor.",
+    "Rock forward and back like the bottom of a boat.",
+    "Keep your shape the same the whole time."
+  ],
+  "cue": "If your lower back flattens out and slaps the floor, go back to the hollow hold.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 168],
+      "lean": -96,
+      "bend": 18,
+      "arm": { "swing": [-172, -172] },
+      "leg": { "swing": [-24, -24] },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [112, 168],
+      "lean": -78,
+      "bend": 18,
+      "arm": { "swing": [-146, -146] },
+      "leg": { "swing": [-6, -6] },
+      "toe": -40
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [-4, -12]
+  }
+}

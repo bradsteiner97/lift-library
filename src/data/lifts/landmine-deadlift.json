@@ -1,0 +1,44 @@
+{
+  "name": "Landmine deadlift",
+  "group": "Back",
+  "equipment": "Landmine",
+  "muscles": [
+    "glutes",
+    "hams",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Forearms"
+  ],
+  "setup": "Landmine bar in front of you",
+  "steps": [
+    "Stand facing the loaded end of the bar and hold it with both hands.",
+    "Start with your hips back and your back flat.",
+    "Stand up tall.",
+    "Lower the bar back down in front of you."
+  ],
+  "cue": "The arc of the bar leans you back slightly, which is easy on the lower back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 122],
+      "lean": 60,
+      "arm": { "to": [104, 150] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [86, 101.8],
+      "lean": 0,
+      "arm": { "to": [94, 104] },
+      "leg": { "to": [86, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [192, 176]
+      }
+    ],
+    "pathOffset": [-14, -18]
+  }
+}

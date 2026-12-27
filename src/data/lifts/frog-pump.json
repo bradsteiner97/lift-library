@@ -1,0 +1,45 @@
+{
+  "name": "Frog pump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Adductors"
+  ],
+  "setup": "Lying on the floor, soles together",
+  "steps": [
+    "Lie on your back with the soles of your feet together and your knees out.",
+    "Push the sides of your feet into the floor and lift your hips.",
+    "Squeeze hard, then lower."
+  ],
+  "cue": "Do high reps, 20 to 50, and keep your ribs down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 168],
+      "lean": -90,
+      "arm": { "swing": [6, 4] },
+      "leg": {
+        "to": [134, 172],
+        "mid": [122, 152]
+      },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [100, 150],
+      "lean": -114,
+      "look": 22,
+      "arm": { "swing": [12, 2] },
+      "leg": {
+        "to": [134, 172],
+        "mid": [126, 148]
+      },
+      "toe": -40
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -22]
+  }
+}

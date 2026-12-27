@@ -1,0 +1,54 @@
+{
+  "name": "Reverse-grip pushdown",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "High pulley, palms up",
+  "steps": [
+    "Hold a bar with your palms facing up and your elbows at your sides.",
+    "Push down until your arms are straight.",
+    "Return slowly."
+  ],
+  "cue": "Your grip gives out first, so keep the weight light.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [86, -28] },
+      "leg": { "to": [82, 175] }
+    },
+    "finish": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [88, 86] },
+      "leg": { "to": [82, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 8],
+          [122, 8]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 168
+      },
+      {
+        "type": "cable",
+        "from": [126, 13],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 4]
+  }
+}

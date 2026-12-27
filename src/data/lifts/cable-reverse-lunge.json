@@ -1,0 +1,58 @@
+{
+  "name": "Cable reverse lunge",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Low pulley in front of you",
+  "steps": [
+    "Hold the handle of a low pulley and stand a few steps back.",
+    "Step one foot back into a lunge.",
+    "Drive through your front foot to stand."
+  ],
+  "cue": "The cable helps you keep your weight on your front foot.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 102],
+      "lean": 0,
+      "arm": { "swing": [60, 40] },
+      "leg": { "to": [84, 175] },
+      "leg2": { "to": [88, 174] }
+    },
+    "finish": {
+      "hip": [62, 132],
+      "lean": 12,
+      "arm": { "swing": [40, 26] },
+      "leg": { "to": [86, 175] },
+      "leg2": { "to": [18, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 180
+      },
+      {
+        "type": "cable",
+        "from": [170, 150],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-28, 0]
+  }
+}

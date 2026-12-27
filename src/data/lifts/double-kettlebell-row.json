@@ -1,0 +1,48 @@
+{
+  "name": "Double kettlebell row",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Two kettlebells, bent over",
+  "steps": [
+    "Hold two kettlebells and push your hips back until your torso is close to level.",
+    "Pull both to the sides of your stomach.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "If your lower back tires first, support your chest on a bench.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [94, 92] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [196, 92],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2"
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

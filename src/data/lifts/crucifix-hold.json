@@ -1,0 +1,43 @@
+{
+  "name": "Crucifix hold",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Standing, light dumbbells, seen from the front",
+  "steps": [
+    "Hold a light dumbbell in each hand.",
+    "Raise your arms straight out to the sides at shoulder height.",
+    "Hold for the set time without letting them drop."
+  ],
+  "cue": "Pull your shoulders down and breathe steadily.",
+  "aka": [
+    "Iron cross hold"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [0, 0] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Cable side bend",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Low pulley, one handle, seen from the front",
+  "steps": [
+    "Stand sideways to a low pulley and hold the handle in the near hand.",
+    "Bend sideways toward the machine.",
+    "Pull yourself upright, then finish the set and switch sides."
+  ],
+  "cue": "Bend straight to the side without leaning forward.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 16,
+      "arm": { "swing": [82, 86] },
+      "leg": { "to": [113, 175] },
+      "bend": 10,
+      "arm2": {
+        "swing": [205, -20],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": -3,
+      "arm": { "swing": [80, 86] },
+      "leg": { "to": [113, 175] },
+      "arm2": {
+        "swing": [190, -38],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [186, 180],
+          [186, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [180, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [16, -8],
+    "oneSide": true
+  }
+}

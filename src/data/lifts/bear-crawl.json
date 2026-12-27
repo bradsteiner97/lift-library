@@ -1,0 +1,57 @@
+{
+  "name": "Bear crawl",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Quads"
+  ],
+  "setup": "Hands and feet, knees off the floor",
+  "steps": [
+    "Get on your hands and knees and lift your knees an inch off the floor.",
+    "Move one hand and the opposite foot forward.",
+    "Switch sides and keep your back flat."
+  ],
+  "cue": "Take small steps and keep your hips low.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 140],
+      "lean": 80,
+      "arm": { "to": [136, 176] },
+      "arm2": { "to": [114, 176] },
+      "leg": {
+        "to": [52, 170],
+        "mid": [84, 172]
+      },
+      "toe": 70,
+      "leg2": {
+        "to": [74, 170],
+        "mid": [104, 166]
+      },
+      "toe2": 70
+    },
+    "finish": {
+      "hip": [92, 140],
+      "lean": 80,
+      "arm": { "to": [128, 176] },
+      "arm2": { "to": [150, 176] },
+      "leg": {
+        "to": [88, 170],
+        "mid": [118, 166]
+      },
+      "toe": 70,
+      "leg2": {
+        "to": [66, 170],
+        "mid": [98, 172]
+      },
+      "toe2": 70
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [0, -24]
+  }
+}

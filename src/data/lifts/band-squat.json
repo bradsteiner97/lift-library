@@ -1,0 +1,49 @@
+{
+  "name": "Band squat",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing on a band",
+  "steps": [
+    "Stand on a band and hold the ends at your shoulders.",
+    "Sit down until your thighs are level with the floor.",
+    "Stand up against the pull."
+  ],
+  "cue": "The band is hardest at the top, so finish every rep.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": {
+        "swing": [78, -72],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [72, 142],
+      "lean": 26,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [70, -72],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "hand"
+      }
+    ],
+    "track": "front",
+    "pathOffset": [32, 0]
+  }
+}

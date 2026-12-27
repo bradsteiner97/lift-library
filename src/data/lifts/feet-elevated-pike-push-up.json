@@ -1,0 +1,48 @@
+{
+  "name": "Feet-elevated pike push-up",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "delts",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Upper chest",
+    "Abs"
+  ],
+  "setup": "Feet on a bench",
+  "steps": [
+    "Put your feet on a bench and your hands on the floor, with your hips high.",
+    "Lower the top of your head toward the floor.",
+    "Push back up."
+  ],
+  "cue": "Walk your hands closer to the bench so your body is more upright.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 88],
+      "lean": 146,
+      "arm": { "to": [126, 177] },
+      "leg": { "to": [42, 130] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [98, 100],
+      "lean": 154,
+      "arm": { "to": [126, 177] },
+      "leg": { "to": [42, 130] },
+      "toe": 50
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 14,
+        "y": 140,
+        "w": 40,
+        "h": 40
+      }
+    ],
+    "track": "head",
+    "pathOffset": [20, 0]
+  }
+}

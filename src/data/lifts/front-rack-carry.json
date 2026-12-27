@@ -1,0 +1,68 @@
+{
+  "name": "Front rack carry",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps",
+    "Legs"
+  ],
+  "setup": "Two kettlebells at your shoulders",
+  "steps": [
+    "Hold two kettlebells at your shoulders with your elbows close to your ribs.",
+    "Stand tall and walk with short steps.",
+    "Breathe behind a tight stomach."
+  ],
+  "cue": "Do not lean back to rest the weight on your chest.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 103],
+      "lean": 2,
+      "leg": { "to": [114, 174] },
+      "leg2": { "to": [74, 170] },
+      "toe2": 35,
+      "arm": {
+        "swing": [74, -74],
+        "scale": [0.9, 0.9]
+      },
+      "arm2": {
+        "swing": [74, -74],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 103],
+      "lean": 2,
+      "leg": { "to": [78, 170] },
+      "toe": 35,
+      "leg2": { "to": [120, 174] },
+      "toe2": 0,
+      "arm": {
+        "swing": [74, -74],
+        "scale": [0.9, 0.9]
+      },
+      "arm2": {
+        "swing": [74, -74],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 10
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 10
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -22]
+  }
+}

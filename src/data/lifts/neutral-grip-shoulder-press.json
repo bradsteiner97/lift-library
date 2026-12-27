@@ -1,0 +1,55 @@
+{
+  "name": "Neutral-grip shoulder press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper chest"
+  ],
+  "setup": "Standing or seated, palms facing in",
+  "steps": [
+    "Hold the dumbbells in front of your shoulders with your palms facing each other.",
+    "Press up until your arms are straight.",
+    "Lower slowly to your shoulders."
+  ],
+  "cue": "Easier on the shoulders than pressing with your palms forward.",
+  "aka": [
+    "Hammer shoulder press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [58, -72],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-86, -90] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

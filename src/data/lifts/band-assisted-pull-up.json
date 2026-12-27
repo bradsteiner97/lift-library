@@ -1,0 +1,67 @@
+{
+  "name": "Band-assisted pull-up",
+  "group": "Back",
+  "equipment": "Bands",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar with a loop band, seen from behind",
+  "steps": [
+    "Loop a band over the bar and put one foot or knee in it.",
+    "Hang with straight arms.",
+    "Pull until your chin is over the bar.",
+    "Lower slowly."
+  ],
+  "cue": "A thicker band helps more. Move to a thinner one as you get stronger.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 95],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [94, 96] },
+      "leg2": { "swing": [94, 68] }
+    },
+    "finish": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [94, 96] },
+      "leg2": { "swing": [94, 68] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [100, 4],
+        "to": "foot",
+        "layer": "back"
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

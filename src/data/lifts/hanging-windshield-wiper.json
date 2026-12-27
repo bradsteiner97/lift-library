@@ -1,0 +1,74 @@
+{
+  "name": "Hanging windshield wiper",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Forearms",
+    "Back",
+    "Hip flexors"
+  ],
+  "setup": "Pull-up bar, seen from the front",
+  "steps": [
+    "Hang and lift your legs until they point up toward the bar.",
+    "Rotate your legs to one side.",
+    "Bring them over the top to the other side."
+  ],
+  "cue": "Bend your knees or lie on the floor to learn it.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 92],
+      "lean": 0,
+      "arm": { "to": [126, 5] },
+      "leg": {
+        "swing": [-30, -30],
+        "scale": [0.9, 0.9]
+      },
+      "leg2": {
+        "swing": [-34, -34],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 92],
+      "lean": 0,
+      "arm": { "to": [126, 5] },
+      "leg": {
+        "swing": [-146, -146],
+        "scale": [0.9, 0.9]
+      },
+      "leg2": {
+        "swing": [-150, -150],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [10, 3],
+        "to": [190, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 190],
+          [10, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [190, 190],
+          [190, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "foot",
+    "pathOffset": [0, 0]
+  }
+}

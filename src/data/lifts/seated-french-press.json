@@ -1,0 +1,63 @@
+{
+  "name": "Seated French press",
+  "group": "Triceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Upright bench, EZ bar",
+  "steps": [
+    "Sit tall and hold the bar overhead with straight arms.",
+    "Bend your elbows to lower it behind your head.",
+    "Straighten your arms."
+  ],
+  "cue": "Use a bench with a short back so the bar has room.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 131],
+      "lean": 0,
+      "arm": { "swing": [-80, 122] },
+      "leg": { "to": [118, 174] }
+    },
+    "finish": {
+      "hip": [84, 131],
+      "lean": 0,
+      "arm": { "swing": [-84, -92] },
+      "leg": { "to": [118, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [70, 144],
+        "to": [100, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 148],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [66, 180],
+          [102, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [70, 132],
+        "to": [69, 92]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "pathOffset": [-20, 0]
+  }
+}

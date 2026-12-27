@@ -1,0 +1,58 @@
+{
+  "name": "Leaning cable lateral raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, leaning away, seen from the front",
+  "steps": [
+    "Hold the machine with one hand and lean away from it.",
+    "Hold the low handle in your far hand.",
+    "Raise it out to the side until your arm is level with the floor.",
+    "Lower slowly."
+  ],
+  "cue": "Keep the lean the same through the whole set.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 104],
+      "lean": 17,
+      "arm": { "swing": [98, 104] },
+      "arm2": {
+        "to": [46, 60],
+        "mid": [68, 64]
+      },
+      "leg": { "to": [66, 175] },
+      "leg2": { "to": [66, 174] }
+    },
+    "finish": {
+      "hip": [92, 104],
+      "lean": 17,
+      "arm": { "swing": [-6, 0] },
+      "arm2": {
+        "to": [46, 60],
+        "mid": [68, 64]
+      },
+      "leg": { "to": [66, 175] },
+      "leg2": { "to": [66, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [42, 180],
+          [42, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [48, 170],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "oneSide": true
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Dead-stop dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Flat bench, one dumbbell on the floor",
+  "steps": [
+    "Set up as for a single-arm row with the dumbbell on the floor.",
+    "Pull it fast to your hip.",
+    "Lower it to the floor and let it stop completely.",
+    "Reset your back before the next rep."
+  ],
+  "cue": "The stop removes all swing, so expect to use less weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 117],
+      "lean": 88,
+      "arm": { "to": [113, 166] },
+      "arm2": { "to": [136, 139] },
+      "leg": {
+        "to": [74, 175],
+        "mid": [84, 142]
+      },
+      "leg2": {
+        "to": [36, 140],
+        "mid": [72, 142]
+      },
+      "toe2": 180
+    },
+    "finish": {
+      "hip": [70, 108],
+      "lean": 74,
+      "arm": {
+        "swing": [200, 90],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [136, 139] },
+      "leg": {
+        "to": [74, 175],
+        "mid": [84, 142]
+      },
+      "leg2": {
+        "to": [36, 140],
+        "mid": [72, 142]
+      },
+      "toe2": 180
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [40, 150],
+        "to": [146, 150]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [52, 154],
+          [52, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [134, 154],
+          [134, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

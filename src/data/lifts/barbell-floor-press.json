@@ -1,0 +1,50 @@
+{
+  "name": "Barbell floor press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Lying on the floor in a rack",
+  "steps": [
+    "Lie on the floor with your knees bent and the bar over your chest.",
+    "Lower it until the backs of your upper arms touch the floor.",
+    "Pause for a second, then press up."
+  ],
+  "cue": "A good choice if the bottom of a bench press bothers your shoulders.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": {
+        "swing": [12, -90],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 20
+      }
+    ]
+  }
+}

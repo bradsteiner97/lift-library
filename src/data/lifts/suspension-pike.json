@@ -1,0 +1,53 @@
+{
+  "name": "Suspension pike",
+  "group": "Abs",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Hip flexors"
+  ],
+  "setup": "Feet in the straps",
+  "steps": [
+    "Get into a push-up position with your feet in the straps.",
+    "Keep your legs straight and lift your hips high.",
+    "Lower slowly to the start."
+  ],
+  "cue": "Push the floor away with your hands.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 142],
+      "lean": 74,
+      "arm": { "to": [136, 177] },
+      "leg": { "to": [17, 140] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [96, 96],
+      "lean": 130,
+      "arm": { "to": [136, 177] },
+      "leg": { "to": [54, 152] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [10, 0],
+          [110, 0]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [56, 4],
+        "to": "foot",
+        "end": "ring"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, 0]
+  }
+}

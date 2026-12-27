@@ -1,0 +1,78 @@
+{
+  "name": "Single-leg lying leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Lying leg curl machine, one leg",
+  "steps": [
+    "Lie face down with one heel under the roller.",
+    "Curl your heel toward your glutes.",
+    "Lower slowly until your leg is nearly straight."
+  ],
+  "cue": "Keep your hips flat on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 122],
+      "lean": 90,
+      "arm": {
+        "swing": [78, -20],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [178, 176] },
+      "toe": 100,
+      "leg2": { "swing": [178, 176] },
+      "toe2": 100
+    },
+    "finish": {
+      "hip": [104, 122],
+      "lean": 90,
+      "arm": {
+        "swing": [78, -20],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [178, -72] },
+      "toe": -160,
+      "leg2": { "swing": [178, 176] },
+      "toe2": 100
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [74, 136],
+        "to": [166, 136]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 140],
+          [90, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [148, 140],
+          [148, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [67, 124],
+        "to": "shin"
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-4, -6]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-12, -8]
+  }
+}

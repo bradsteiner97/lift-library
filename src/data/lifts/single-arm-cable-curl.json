@@ -1,0 +1,55 @@
+{
+  "name": "Single-arm cable curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Low pulley, one handle",
+  "steps": [
+    "Stand facing a low pulley with the handle in one hand.",
+    "Curl it to your shoulder with your elbow at your side.",
+    "Lower slowly until your arm is straight."
+  ],
+  "cue": "Start with your weaker arm and match the reps.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [76, 62] },
+      "leg": { "to": [80, 175] },
+      "arm2": { "swing": [98, 92] }
+    },
+    "finish": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [82, -48] },
+      "leg": { "to": [80, 175] },
+      "arm2": { "swing": [98, 92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [152, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

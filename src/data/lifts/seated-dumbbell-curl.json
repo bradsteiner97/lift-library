@@ -1,0 +1,70 @@
+{
+  "name": "Seated dumbbell curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Upright bench",
+  "steps": [
+    "Sit tall with your arms hanging straight and your palms forward.",
+    "Curl the dumbbells up without moving your upper arms.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Sitting keeps your hips out of it, so use a little less weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [86, 84] },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [84, -46] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [66, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [62, 180],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [66, 132],
+        "to": [65, 78]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

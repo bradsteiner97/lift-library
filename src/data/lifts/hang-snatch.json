@@ -1,0 +1,50 @@
+{
+  "name": "Hang snatch",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Traps",
+    "Quads",
+    "Upper back"
+  ],
+  "setup": "Barbell, wide grip, from mid thigh",
+  "steps": [
+    "Stand with the bar in a wide grip and slide it to just above your knees.",
+    "Jump and shrug hard.",
+    "Drop into a squat and catch the bar overhead.",
+    "Stand up tall."
+  ],
+  "cue": "Keep the bar close enough to brush your shirt.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 110],
+      "lean": 50,
+      "arm": { "swing": [97, 83] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [72, 140],
+      "lean": 28,
+      "arm": {
+        "swing": [-88, -90],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [98, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

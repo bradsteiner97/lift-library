@@ -1,0 +1,45 @@
+{
+  "name": "Hindu push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Lower back"
+  ],
+  "setup": "On the floor",
+  "steps": [
+    "Start with your hips high and your arms straight, like an upside-down V.",
+    "Swoop your chest down between your hands.",
+    "Finish with your hips low and your chest up.",
+    "Push your hips back up to the start."
+  ],
+  "cue": "Move in one smooth wave.",
+  "aka": [
+    "Dive bomber push-up"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 104],
+      "lean": 127,
+      "arm": { "to": [142, 177] },
+      "leg": { "to": [50, 169] },
+      "toe": 60
+    },
+    "finish": {
+      "hip": [121, 163],
+      "lean": 42,
+      "arm": { "to": [142, 177] },
+      "leg": { "to": [50, 171] },
+      "toe": 90,
+      "look": -30
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-14, 0]
+  }
+}

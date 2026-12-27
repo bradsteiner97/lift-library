@@ -1,0 +1,71 @@
+{
+  "name": "Reverse preacher curl",
+  "group": "Biceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "forearms",
+    "biceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Preacher bench, palms down",
+  "steps": [
+    "Rest your upper arms on the pad and hold the bar with your palms down.",
+    "Curl it up while you keep your wrists straight.",
+    "Lower slowly."
+  ],
+  "cue": "Expect to use less than half of your normal preacher weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 9
+      }
+    ],
+    "pathOffset": [17, -4]
+  }
+}

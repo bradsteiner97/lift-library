@@ -1,0 +1,58 @@
+{
+  "name": "Monster walk",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Quads"
+  ],
+  "setup": "Loop band around your ankles, seen from the front",
+  "steps": [
+    "Put a loop band around your ankles and bend your knees slightly.",
+    "Step forward and out with one foot.",
+    "Follow with the other foot and keep the band tight.",
+    "Walk 10 steps, then walk back."
+  ],
+  "cue": "Your feet never come together.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [90, 112],
+      "lean": 0,
+      "arm": {
+        "swing": [60, 170],
+        "scale": [0.7, 0.8]
+      },
+      "leg": { "to": [108, 174] },
+      "leg2": { "to": [72, 174] }
+    },
+    "finish": {
+      "hip": [100, 116],
+      "lean": 0,
+      "arm": {
+        "swing": [60, 170],
+        "scale": [0.7, 0.8]
+      },
+      "leg": {
+        "to": [132, 178],
+        "mid": [134, 146]
+      },
+      "leg2": {
+        "to": [66, 170],
+        "mid": [70, 142]
+      }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "shin2",
+        "to": "shin"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [4, -26]
+  }
+}

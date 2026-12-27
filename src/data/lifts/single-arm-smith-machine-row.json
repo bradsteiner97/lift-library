@@ -1,0 +1,52 @@
+{
+  "name": "Single-arm Smith machine row",
+  "group": "Back",
+  "equipment": "Smith machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Smith machine, standing side-on",
+  "steps": [
+    "Stand beside the bar, turned sideways to it, and hold the middle with one hand.",
+    "Hinge slightly and let your arm stretch down.",
+    "Pull your elbow up and back past your side.",
+    "Lower slowly."
+  ],
+  "cue": "Hold the machine with your free hand for balance.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "to": [102, 142] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [116, 122] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "to": [102, 112] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [116, 122] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [102, 180],
+          [102, 8]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

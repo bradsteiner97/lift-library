@@ -1,0 +1,79 @@
+{
+  "name": "Wide-grip seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back",
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Traps"
+  ],
+  "setup": "Low row station, wide bar",
+  "steps": [
+    "Hold a wide bar with your palms down and sit tall.",
+    "Pull it to your lower chest with your elbows out to the sides.",
+    "Squeeze your shoulder blades, then return."
+  ],
+  "cue": "A wider grip moves the work up to the middle of your back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 141],
+      "lean": 6,
+      "arm": { "swing": [18, 12] },
+      "leg": { "to": [132, 156] },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [70, 141],
+      "lean": -6,
+      "arm": {
+        "swing": [160, 14],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [132, 156] },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "pad",
+        "from": [52, 154],
+        "to": [86, 154]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [68, 158],
+          [68, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [134, 180],
+          [142, 132]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [166, 106],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [0, -14]
+  }
+}

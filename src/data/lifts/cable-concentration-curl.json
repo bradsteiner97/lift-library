@@ -1,0 +1,63 @@
+{
+  "name": "Cable concentration curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Seated in front of a low pulley",
+  "steps": [
+    "Sit facing a low pulley and rest the back of your upper arm against your inner thigh.",
+    "Curl the handle toward your shoulder.",
+    "Lower slowly until your arm is straight."
+  ],
+  "cue": "Lean forward and keep your shoulder still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 42,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [82, 88] },
+      "arm2": { "to": [118, 126] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 42,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [82, -62] },
+      "arm2": { "to": [118, 126] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [182, 180],
+          [182, 6]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [174, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [17, 0]
+  }
+}

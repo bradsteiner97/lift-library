@@ -1,0 +1,51 @@
+{
+  "name": "Barbell rollout",
+  "group": "Abs",
+  "equipment": "Barbell",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Back"
+  ],
+  "setup": "On your knees, bar with round plates",
+  "steps": [
+    "Kneel and hold a bar loaded with small round plates.",
+    "Roll it forward slowly with a tight stomach.",
+    "Stop before your lower back drops, then pull it back."
+  ],
+  "cue": "Stop your rollout at a wall while you build strength.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 142],
+      "lean": 58,
+      "arm": { "to": [110, 165] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [86, 152],
+      "lean": 80,
+      "arm": { "to": [178, 167] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, -22]
+  }
+}

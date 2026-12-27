@@ -1,0 +1,48 @@
+{
+  "name": "Snatch-grip deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "back",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Hamstrings",
+    "Forearms"
+  ],
+  "setup": "Barbell, very wide grip, seen from the front",
+  "steps": [
+    "Hold the bar with your hands about twice as wide as your shoulders.",
+    "Sit your hips lower than for a normal deadlift and flatten your back.",
+    "Push the floor away until you stand tall."
+  ],
+  "cue": "Straps help, because a wide grip is hard to hold.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 138],
+      "torso": 0.6,
+      "lean": 0,
+      "arm": { "to": [136, 157] },
+      "leg": {
+        "to": [114, 174],
+        "mid": [128, 150]
+      }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "to": [134, 96] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [36, 0]
+  }
+}

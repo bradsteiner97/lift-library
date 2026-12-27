@@ -1,0 +1,69 @@
+{
+  "name": "Dumbbell leg curl",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Lying face down on a bench",
+  "steps": [
+    "Lie face down with a dumbbell held between your feet.",
+    "Curl your heels toward your glutes.",
+    "Lower slowly until your legs are almost straight."
+  ],
+  "cue": "Have someone place the dumbbell, and squeeze it tightly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 122],
+      "lean": 90,
+      "arm": {
+        "swing": [78, -20],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [178, 176] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [104, 122],
+      "lean": 90,
+      "arm": {
+        "swing": [78, -20],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [178, -72] },
+      "toe": -160
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [74, 136],
+        "to": [166, 136]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 140],
+          [90, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [148, 140],
+          [148, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "sole",
+        "view": "end"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-12, -8]
+  }
+}

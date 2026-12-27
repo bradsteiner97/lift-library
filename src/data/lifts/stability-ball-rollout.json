@@ -1,0 +1,57 @@
+{
+  "name": "Stability ball rollout",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Back"
+  ],
+  "setup": "On your knees, forearms on the ball",
+  "steps": [
+    "Kneel with your forearms on a stability ball.",
+    "Roll the ball forward by reaching your arms out.",
+    "Pull it back with your stomach."
+  ],
+  "cue": "Easier than a wheel, so it is a good place to start.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 140],
+      "lean": 42,
+      "arm": {
+        "to": [116, 124],
+        "mid": [106, 130]
+      },
+      "leg": {
+        "to": [24, 172],
+        "mid": [60, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [76, 146],
+      "lean": 62,
+      "arm": {
+        "to": [154, 122],
+        "mid": [134, 136]
+      },
+      "leg": {
+        "to": [24, 172],
+        "mid": [60, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [124, 155],
+        "r": 25
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [0, -24]
+  }
+}

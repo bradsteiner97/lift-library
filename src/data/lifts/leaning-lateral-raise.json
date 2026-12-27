@@ -1,0 +1,58 @@
+{
+  "name": "Leaning lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "One dumbbell, holding a post, seen from the front",
+  "steps": [
+    "Hold a post with one hand and lean away from it with your feet close together.",
+    "Raise the dumbbell out to the side until your arm is level with your shoulder.",
+    "Lower slowly."
+  ],
+  "cue": "The lean makes the bottom half easier and the top half harder.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 104],
+      "lean": 17,
+      "arm": { "swing": [86, 90] },
+      "arm2": {
+        "to": [46, 60],
+        "mid": [68, 64]
+      },
+      "leg": { "to": [66, 175] },
+      "leg2": { "to": [66, 174] }
+    },
+    "finish": {
+      "hip": [92, 104],
+      "lean": 17,
+      "arm": { "swing": [-6, 0] },
+      "arm2": {
+        "to": [46, 60],
+        "mid": [68, 64]
+      },
+      "leg": { "to": [66, 175] },
+      "leg2": { "to": [66, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [42, 180],
+          [42, 6]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      }
+    ],
+    "oneSide": true
+  }
+}

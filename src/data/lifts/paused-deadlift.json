@@ -1,0 +1,44 @@
+{
+  "name": "Paused deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Forearms"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Lift the bar until it is just below your knees.",
+    "Hold it still there for two seconds.",
+    "Finish the lift by driving your hips forward.",
+    "Lower under control."
+  ],
+  "cue": "Use about three quarters of your normal weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [72, 118],
+      "lean": 58,
+      "arm": { "to": [104, 140] },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

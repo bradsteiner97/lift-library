@@ -1,0 +1,47 @@
+{
+  "name": "Single-leg landmine deadlift",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "Landmine bar, one leg",
+  "steps": [
+    "Stand on one leg and hold the end of the bar in the opposite hand.",
+    "Tip forward as your free leg goes back.",
+    "Stop when your body is close to level.",
+    "Stand back up."
+  ],
+  "cue": "The bar works like a handrail, so it is easier to balance than with a dumbbell.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 102],
+      "lean": 0,
+      "arm": { "to": [94, 104] },
+      "leg": { "to": [82, 175] },
+      "leg2": { "to": [76, 170] }
+    },
+    "finish": {
+      "hip": [76, 104],
+      "lean": 66,
+      "arm": { "to": [114, 136] },
+      "leg": { "to": [84, 175] },
+      "leg2": { "swing": [160, 164] },
+      "toe2": 96
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [192, 176]
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, -12]
+  }
+}

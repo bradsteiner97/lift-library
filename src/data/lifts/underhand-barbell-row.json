@@ -1,0 +1,50 @@
+{
+  "name": "Underhand barbell row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "back",
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Rear shoulders",
+    "Lower back"
+  ],
+  "setup": "Barbell, palms facing forward",
+  "steps": [
+    "Hold the bar at shoulder width with your palms facing forward.",
+    "Hinge until your torso is about 45 degrees to the floor.",
+    "Pull the bar to your belly button.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your elbows close to your sides.",
+  "aka": [
+    "Yates row",
+    "Reverse-grip row"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 108],
+      "lean": 48,
+      "arm": { "swing": [98, 96] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [74, 108],
+      "lean": 48,
+      "arm": {
+        "swing": [158, 86],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

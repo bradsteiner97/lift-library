@@ -1,0 +1,48 @@
+{
+  "name": "Kettlebell windmill",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Hamstrings",
+    "Glutes"
+  ],
+  "setup": "One kettlebell overhead, seen from the front",
+  "steps": [
+    "Hold a kettlebell overhead with a straight arm and turn your feet slightly away from it.",
+    "Push your hip out and slide your free hand down your front leg.",
+    "Stop when you feel a stretch, then stand up."
+  ],
+  "cue": "Watch the kettlebell the whole time.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 103],
+      "lean": 0,
+      "arm": { "swing": [-86, -90] },
+      "arm2": { "swing": [98, 95] },
+      "leg": { "to": [122, 174] },
+      "leg2": { "to": [76, 174] }
+    },
+    "finish": {
+      "hip": [116, 106],
+      "lean": -66,
+      "arm": { "swing": [-90, -90] },
+      "arm2": { "to": [64, 146] },
+      "leg": { "to": [122, 174] },
+      "leg2": { "to": [76, 174] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 20
+      }
+    ],
+    "track": "head",
+    "pathOffset": [-10, -12]
+  }
+}

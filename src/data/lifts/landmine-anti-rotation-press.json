@@ -1,0 +1,51 @@
+{
+  "name": "Landmine anti-rotation press",
+  "group": "Abs",
+  "equipment": "Landmine",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Landmine bar, seen from the front",
+  "steps": [
+    "Hold the end of the bar at your chest with both hands.",
+    "Press it up and away until your arms are straight.",
+    "Hold for two seconds without letting it pull you sideways.",
+    "Bring it back."
+  ],
+  "cue": "Move your feet closer together to make it harder.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [103, 72],
+        "mid": [131, 76]
+      },
+      "leg": { "to": [124, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [103, 42],
+        "mid": [118, 50]
+      },
+      "leg": { "to": [124, 174] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [100, 178],
+        "plates": -20,
+        "layer": "front"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [40, 0]
+  }
+}

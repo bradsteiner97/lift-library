@@ -1,0 +1,60 @@
+{
+  "name": "Weighted bench dip",
+  "group": "Triceps",
+  "equipment": "Other",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Front shoulders"
+  ],
+  "setup": "Between two benches, plate on your lap",
+  "steps": [
+    "Put your hands on one bench and your heels on another.",
+    "Have someone place a plate on your thighs.",
+    "Lower until your elbows are at 90 degrees.",
+    "Push back up."
+  ],
+  "cue": "Stop if you feel it in the front of your shoulders.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 140],
+      "lean": 2,
+      "arm": { "to": [74, 142] },
+      "leg": { "to": [156, 142] },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [88, 160],
+      "lean": 2,
+      "arm": { "to": [74, 142] },
+      "leg": { "to": [156, 142] },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 24,
+        "y": 146,
+        "w": 54,
+        "h": 34
+      },
+      {
+        "type": "box",
+        "x": 142,
+        "y": 148,
+        "w": 46,
+        "h": 32
+      },
+      {
+        "type": "plate",
+        "at": "hips",
+        "r": 10
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [26, 0]
+  }
+}

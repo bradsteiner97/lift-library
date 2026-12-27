@@ -1,0 +1,57 @@
+{
+  "name": "Band leg curl",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Band fixed low, lying face down",
+  "steps": [
+    "Lie face down with a band around your ankles, fixed low behind you.",
+    "Curl your heels toward your glutes.",
+    "Lower slowly against the pull."
+  ],
+  "cue": "Move farther away to make it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [110, 169],
+      "lean": 92,
+      "arm": {
+        "swing": [-10, 190],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [110, 169],
+      "lean": 92,
+      "arm": {
+        "swing": [-10, 190],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "swing": [178, -84] },
+      "toe": -160
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [10, 160],
+        "to": "foot"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-6, -12]
+  }
+}

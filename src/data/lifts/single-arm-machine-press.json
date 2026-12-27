@@ -1,0 +1,89 @@
+{
+  "name": "Single-arm machine press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Press machine with separate arms",
+  "steps": [
+    "Sit as you would for a normal machine press and hold one handle.",
+    "Push it forward until your arm is straight.",
+    "Return slowly, finish the set and switch sides."
+  ],
+  "cue": "Hold the seat with your free hand so your body does not turn.",
+  "aka": [
+    "Iso-lateral chest press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": {
+        "swing": [88, -4],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [110, 174] },
+      "arm2": { "swing": [88, 60] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [110, 174] },
+      "arm2": { "swing": [88, 60] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [68, 144],
+        "to": [94, 144]
+      },
+      {
+        "type": "pad",
+        "from": [62, 132],
+        "to": [58, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [56, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [96, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 60],
+          [56, 30],
+          [128, 30]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [128, 30],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -14]
+  }
+}

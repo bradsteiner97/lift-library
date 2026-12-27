@@ -1,0 +1,82 @@
+{
+  "name": "Wide-grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Rear shoulders",
+    "Biceps"
+  ],
+  "setup": "Pulldown station, long bar",
+  "steps": [
+    "Grip the ends of the bar and set the knee pad snug.",
+    "Pull the bar to the top of your chest with your elbows pointing down and out.",
+    "Let the bar rise slowly until your arms are straight."
+  ],
+  "cue": "Stop at your collarbones. Pulling lower rolls your shoulders forward.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "to": [137, 42] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [52, -62] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [78, 180],
+          [122, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [60, 4],
+          [140, 4]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [100, 8],
+        "to": "head",
+        "end": "none",
+        "layer": "back"
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 0
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Dumbbell skull crusher",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Flat bench, palms facing in",
+  "steps": [
+    "Lie on a bench with the dumbbells over your chest and your palms facing each other.",
+    "Bend only your elbows and lower the dumbbells beside your ears.",
+    "Straighten your arms."
+  ],
+  "cue": "Keep your elbows pointing at the ceiling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-100, -192] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-98, -92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [-15, -8]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Dumbbell upright row",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Hold the dumbbells in front of your thighs.",
+    "Pull your elbows up and out until they reach shoulder height.",
+    "Lower slowly."
+  ],
+  "cue": "Each hand can move freely, which is kinder to the shoulders than a bar.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [86, 92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [-4, 118],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

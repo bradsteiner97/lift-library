@@ -1,0 +1,65 @@
+{
+  "name": "High cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back",
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "High pulley, on your knees or seated",
+  "steps": [
+    "Kneel facing a high pulley and hold a rope or bar with straight arms.",
+    "Pull down and back toward your lower chest.",
+    "Squeeze your shoulder blades, then return slowly."
+  ],
+  "cue": "Lean back a little so the cable lines up with your forearms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 138],
+      "lean": -6,
+      "arm": { "swing": [-30, -32] },
+      "leg": {
+        "to": [36, 172],
+        "mid": [72, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [70, 138],
+      "lean": -10,
+      "arm": {
+        "swing": [132, -28],
+        "scale": [0.9, 1]
+      },
+      "leg": {
+        "to": [36, 172],
+        "mid": [72, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "cable",
+        "from": [170, 24],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [10, -14]
+  }
+}

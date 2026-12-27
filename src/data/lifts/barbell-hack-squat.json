@@ -1,0 +1,44 @@
+{
+  "name": "Barbell hack squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Forearms"
+  ],
+  "setup": "Bar on the floor behind you",
+  "steps": [
+    "Stand with the bar on the floor behind your heels.",
+    "Squat down and grip it with straight arms.",
+    "Push through your feet and stand up with the bar behind your legs.",
+    "Lower it the same way."
+  ],
+  "cue": "Raise your heels on small plates if you cannot reach the bar.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 138],
+      "lean": 24,
+      "arm": { "to": [74, 140] },
+      "leg": { "to": [100, 174] },
+      "toe": 0
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "arm": { "to": [84, 104] },
+      "leg": { "to": [98, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [-34, 0]
+  }
+}

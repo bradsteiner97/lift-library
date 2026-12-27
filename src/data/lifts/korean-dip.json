@@ -1,0 +1,59 @@
+{
+  "name": "Korean dip",
+  "group": "Triceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "triceps",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Back"
+  ],
+  "setup": "Single bar behind you",
+  "steps": [
+    "Sit up on a bar with your hands behind your hips.",
+    "Lower yourself with the bar behind your back.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "Very hard on the shoulders. Only try it once normal dips are easy.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 100],
+      "lean": 8,
+      "arm": { "to": [94, 102] },
+      "leg": { "swing": [76, 155] }
+    },
+    "finish": {
+      "hip": [110, 122],
+      "lean": 18,
+      "arm": { "to": [94, 102] },
+      "leg": { "swing": [70, 155] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [94, 105]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [94, 105],
+          [50, 105],
+          [50, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [30, 190],
+          [70, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [24, 0]
+  }
+}

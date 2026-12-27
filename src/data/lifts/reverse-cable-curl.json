@@ -1,0 +1,52 @@
+{
+  "name": "Reverse cable curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "forearms",
+    "biceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, palms down",
+  "steps": [
+    "Hold a bar on a low pulley with your palms facing down.",
+    "Curl it up with your elbows at your sides.",
+    "Lower slowly."
+  ],
+  "cue": "An EZ bar handle is easier on the wrists.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [76, 62] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -34] },
+      "leg": { "to": [80, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [152, 168],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

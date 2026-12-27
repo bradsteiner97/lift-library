@@ -1,0 +1,59 @@
+{
+  "name": "Cable wrist curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, forearms on your thighs",
+  "steps": [
+    "Sit facing a low pulley and rest your forearms on your thighs with your palms up.",
+    "Let the bar pull your hands down.",
+    "Curl your wrists up as far as you can."
+  ],
+  "cue": "The cable pulls evenly, so you can go slowly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 30] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 4] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [92, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [172, 170],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 2]
+  }
+}

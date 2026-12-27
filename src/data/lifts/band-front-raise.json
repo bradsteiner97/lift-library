@@ -1,0 +1,40 @@
+{
+  "name": "Band front raise",
+  "group": "Shoulders",
+  "equipment": "Bands",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "Standing on a band",
+  "steps": [
+    "Stand on a band and hold an end in each hand in front of your thighs.",
+    "Raise your arms straight in front to shoulder height.",
+    "Lower slowly."
+  ],
+  "cue": "Lift with your shoulders, not by leaning back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [80, 78] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [2, -4] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "hand"
+      }
+    ]
+  }
+}

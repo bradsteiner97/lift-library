@@ -1,0 +1,74 @@
+{
+  "name": "Commando pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms",
+    "Abs"
+  ],
+  "setup": "Pull-up bar, standing sideways to it",
+  "steps": [
+    "Stand sideways under the bar and grip it with one hand in front of the other.",
+    "Pull up and bring one shoulder to the bar.",
+    "Lower, then pull to the other side."
+  ],
+  "cue": "Swap which hand is in front halfway through.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101],
+      "lean": 0,
+      "arm": {
+        "to": [107, 6],
+        "mid": [122, 30]
+      },
+      "arm2": {
+        "to": [93, 6],
+        "mid": [78, 30]
+      },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [104, 74],
+      "lean": 0,
+      "arm": {
+        "to": [107, 6],
+        "mid": [130, 22]
+      },
+      "arm2": {
+        "to": [93, 6],
+        "mid": [72, 22]
+      },
+      "leg": { "swing": [86, 112] },
+      "leg2": { "swing": [94, 68] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [50, -6]
+  }
+}

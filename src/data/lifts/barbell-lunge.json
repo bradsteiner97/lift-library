@@ -1,0 +1,53 @@
+{
+  "name": "Barbell lunge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Bar on your upper back",
+  "steps": [
+    "Stand tall with the bar on your upper back.",
+    "Step forward and lower until your back knee is just above the floor.",
+    "Push off your front foot to return."
+  ],
+  "cue": "Take a slightly wider step so you do not wobble.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 0,
+      "leg": { "to": [86, 175] },
+      "leg2": { "to": [90, 174] },
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [92, 132],
+      "lean": 4,
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55,
+      "arm": {
+        "swing": [110, -84],
+        "scale": [1, 1]
+      }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-30, -6]
+  }
+}

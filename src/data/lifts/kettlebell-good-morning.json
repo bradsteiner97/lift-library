@@ -1,0 +1,50 @@
+{
+  "name": "Kettlebell good morning",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "lower-back",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Abs"
+  ],
+  "setup": "One kettlebell held at your chest",
+  "steps": [
+    "Hold a kettlebell against your chest with both hands.",
+    "Push your hips back and lower your chest with a flat back.",
+    "Drive your hips forward to stand up."
+  ],
+  "cue": "Keep the kettlebell touching your chest.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 4,
+      "arm": {
+        "swing": [72, -50],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [70, 110],
+      "lean": 70,
+      "arm": {
+        "swing": [140, 20],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -90
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [22, -20]
+  }
+}

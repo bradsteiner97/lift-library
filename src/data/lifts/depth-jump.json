@@ -1,0 +1,48 @@
+{
+  "name": "Depth jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "calves"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "setup": "Low box",
+  "steps": [
+    "Stand on a box 12 to 18 inches high and step off.",
+    "Land on both feet.",
+    "Jump straight up right away, as high as you can.",
+    "Rest fully between reps."
+  ],
+  "cue": "Spend as little time on the floor as you can.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [58, 72],
+      "lean": 4,
+      "arm": { "swing": [100, 80] },
+      "leg": { "to": [60, 145] }
+    },
+    "finish": {
+      "hip": [132, 84],
+      "lean": 0,
+      "arm": { "swing": [-34, -46] },
+      "leg": { "to": [132, 156] },
+      "toe": 55
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 30,
+        "y": 150,
+        "w": 54,
+        "h": 30
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, -32]
+  }
+}

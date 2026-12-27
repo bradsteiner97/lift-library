@@ -1,0 +1,69 @@
+{
+  "name": "Clamshell",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [],
+  "setup": "Lying on your side, band above your knees",
+  "steps": [
+    "Lie on your side with your knees bent and your feet together.",
+    "Keep your feet touching and lift your top knee.",
+    "Lower slowly."
+  ],
+  "cue": "Do not let your hips roll back.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 160],
+      "lean": 80,
+      "arm": {
+        "swing": [0, -20],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [100, 170],
+        "scale": [0.7, 0.7]
+      },
+      "leg": {
+        "to": [44, 172],
+        "mid": [70, 174]
+      },
+      "leg2": {
+        "to": [44, 166],
+        "mid": [62, 158]
+      }
+    },
+    "finish": {
+      "hip": [92, 160],
+      "lean": 80,
+      "arm": {
+        "swing": [0, -20],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [100, 170],
+        "scale": [0.7, 0.7]
+      },
+      "leg": {
+        "to": [44, 172],
+        "mid": [70, 174]
+      },
+      "leg2": {
+        "to": [46, 166],
+        "mid": [66, 131]
+      }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "knee",
+        "to": "knee2"
+      }
+    ],
+    "track": "knee2",
+    "pathOffset": [-12, 0]
+  }
+}

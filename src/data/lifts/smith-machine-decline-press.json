@@ -1,0 +1,87 @@
+{
+  "name": "Smith machine decline press",
+  "group": "Chest",
+  "equipment": "Smith machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Decline bench in a Smith machine",
+  "steps": [
+    "Place the decline bench so the bar comes down to the bottom of your chest.",
+    "Hook your legs, unhook the bar and lower it slowly.",
+    "Press up until your arms are straight."
+  ],
+  "cue": "Set the safety stops before you lie down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": {
+        "swing": [84, -90],
+        "scale": [0.5, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [74, 180],
+          [74, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [85.2, 140.5],
+          [85.2, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 128.8],
+          [121.4, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 150],
+          [166, 130]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [127.7, 122.5],
+        "to": [57.3, 145.4]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 6]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ]
+  }
+}

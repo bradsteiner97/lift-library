@@ -1,0 +1,50 @@
+{
+  "name": "Power snatch",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Traps",
+    "Quads",
+    "Upper back"
+  ],
+  "setup": "Barbell, wide grip",
+  "steps": [
+    "Hold the bar wide and lift it from the floor with a flat back.",
+    "Jump and shrug when it reaches your hips.",
+    "Pull under it and catch it overhead with straight arms.",
+    "Stand tall."
+  ],
+  "cue": "The bar goes from the floor to overhead in one movement. Start with a broomstick.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 134],
+      "lean": 62,
+      "arm": { "swing": [97, 83] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [86, 112],
+      "lean": 6,
+      "arm": {
+        "swing": [-88, -90],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 20
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

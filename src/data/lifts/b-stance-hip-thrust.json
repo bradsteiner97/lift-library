@@ -1,0 +1,60 @@
+{
+  "name": "B-stance hip thrust",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "One foot forward, dumbbell on your hips",
+  "steps": [
+    "Set up for a hip thrust and slide one foot a little forward.",
+    "Rest a dumbbell on the hip of your working side.",
+    "Drive up mostly with the planted leg.",
+    "Lower slowly."
+  ],
+  "cue": "The front foot is only a helper. Keep it light on its heel.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] },
+      "leg2": { "to": [164, 174] },
+      "toe2": -25
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] },
+      "leg2": { "to": [164, 174] },
+      "toe2": -25
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      },
+      {
+        "type": "dumbbell",
+        "at": "hips",
+        "view": "end"
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

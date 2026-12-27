@@ -1,0 +1,72 @@
+{
+  "name": "Guillotine press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Flat bench, light bar",
+  "steps": [
+    "Take a wide grip and hold the bar over your upper chest.",
+    "Lower it slowly toward the base of your neck with your elbows wide.",
+    "Stop just above your body, then press up."
+  ],
+  "cue": "Use light weight and a spotter, because the bar comes close to your neck.",
+  "aka": [
+    "Neck press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [44, -104],
+        "scale": [0.6, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-92, -92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      }
+    ]
+  }
+}

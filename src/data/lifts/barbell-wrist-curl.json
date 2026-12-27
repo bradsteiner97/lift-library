@@ -1,0 +1,59 @@
+{
+  "name": "Barbell wrist curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Forearms on a bench, palms up",
+  "steps": [
+    "Kneel beside a bench and rest your forearms on it with your wrists past the edge.",
+    "Let the bar roll down toward your fingers.",
+    "Curl your wrists up as far as you can."
+  ],
+  "cue": "Only your hands move.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 138],
+      "lean": 28,
+      "arm": { "swing": [48, 30] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [60, 138],
+      "lean": 28,
+      "arm": { "swing": [48, 4] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [96, 128],
+        "to": [118, 128]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [106, 132],
+          [106, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [18, 0]
+  }
+}

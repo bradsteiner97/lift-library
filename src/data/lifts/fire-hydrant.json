@@ -1,0 +1,53 @@
+{
+  "name": "Fire hydrant",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "On your hands and knees, seen from behind",
+  "steps": [
+    "Get on your hands and knees with a flat back.",
+    "Keep one knee bent and lift it out to the side.",
+    "Stop at hip height, then lower slowly."
+  ],
+  "cue": "Keep your weight even on both hands.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 146],
+      "lean": 0,
+      "torso": 0.3,
+      "arm": { "to": [116, 176] },
+      "leg": {
+        "to": [110, 176],
+        "mid": [110, 176]
+      },
+      "leg2": {
+        "to": [90, 176],
+        "mid": [90, 176]
+      }
+    },
+    "finish": {
+      "hip": [100, 146],
+      "lean": 0,
+      "torso": 0.3,
+      "arm": { "to": [116, 176] },
+      "leg": {
+        "swing": [-4, 20],
+        "scale": [0.9, 0.7]
+      },
+      "leg2": {
+        "to": [90, 176],
+        "mid": [90, 176]
+      }
+    },
+    "gear": [],
+    "track": "knee",
+    "pathOffset": [8, -14]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Skater squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "One leg, back knee to a pad",
+  "steps": [
+    "Stand on one leg with your arms in front of you.",
+    "Bend your free leg behind you and lower that knee toward a pad on the floor.",
+    "Touch lightly, then stand up."
+  ],
+  "cue": "Stack two pads to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 102],
+      "lean": 4,
+      "arm": { "swing": [60, 40] },
+      "leg": { "to": [94, 175] },
+      "leg2": { "swing": [100, 150] },
+      "toe2": 100
+    },
+    "finish": {
+      "hip": [74, 136],
+      "lean": 40,
+      "arm": { "swing": [10, 0] },
+      "leg": { "to": [98, 175] },
+      "leg2": { "swing": [92, 176] },
+      "toe2": 100
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 180],
+        "to": [92, 180],
+        "thick": 5
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-26, 0]
+  }
+}

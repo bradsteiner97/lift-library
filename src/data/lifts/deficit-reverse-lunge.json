@@ -1,0 +1,60 @@
+{
+  "name": "Deficit reverse lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing on a low step",
+  "steps": [
+    "Stand on a step 3 to 6 inches high with a dumbbell in each hand.",
+    "Step back onto the floor and lower your knee below the level of the step.",
+    "Push through your front foot to return."
+  ],
+  "cue": "The extra depth works your glutes harder, so use less weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [116, 92],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 165] },
+      "leg2": { "to": [120, 164] }
+    },
+    "finish": {
+      "hip": [94, 132],
+      "lean": 10,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 165] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 98,
+        "y": 169,
+        "w": 48,
+        "h": 11
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [28, -6]
+  }
+}

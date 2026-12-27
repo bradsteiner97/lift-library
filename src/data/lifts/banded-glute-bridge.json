@@ -1,0 +1,46 @@
+{
+  "name": "Banded glute bridge",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "glutes",
+    "abductors"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Loop band above your knees",
+  "steps": [
+    "Lie on your back with a loop band just above your knees.",
+    "Push your knees out against the band.",
+    "Lift your hips and squeeze.",
+    "Lower with your knees still pushed out."
+  ],
+  "cue": "Never let the band pull your knees together.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 168],
+      "lean": -90,
+      "arm": { "swing": [6, 4] },
+      "leg": { "to": [136, 175] }
+    },
+    "finish": {
+      "hip": [99, 146],
+      "lean": -118,
+      "look": 26,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [136, 175] }
+    },
+    "gear": [
+      {
+        "type": "roller",
+        "at": "knee",
+        "offset": [-5, 3],
+        "r": 4
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, -24]
+  }
+}

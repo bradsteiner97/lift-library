@@ -1,0 +1,53 @@
+{
+  "name": "Dumbbell push press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Glutes"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold the dumbbells at your shoulders and dip your knees a few inches.",
+    "Drive up with your legs and press the dumbbells overhead.",
+    "Lower to your shoulders with soft knees."
+  ],
+  "cue": "Use it to handle a weight you cannot press strictly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 2,
+      "arm": {
+        "swing": [56, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Burpee",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "chest"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Open floor space",
+  "steps": [
+    "Squat down and put your hands on the floor.",
+    "Jump your feet back into a push-up position and lower your chest.",
+    "Push up and jump your feet back in.",
+    "Jump up with your arms overhead."
+  ],
+  "cue": "Step your feet back instead of jumping to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 158],
+      "lean": 80,
+      "arm": { "to": [126, 177] },
+      "leg": { "to": [18, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [118, 84],
+      "lean": 0,
+      "arm": { "swing": [-34, -46] },
+      "leg": { "to": [118, 156] },
+      "toe": 55
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-30, 0]
+  }
+}

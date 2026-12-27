@@ -1,0 +1,65 @@
+{
+  "name": "Side plank hip dip",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Shoulders"
+  ],
+  "setup": "On one forearm, seen from the front",
+  "steps": [
+    "Get into a side plank on your forearm.",
+    "Lower your hips until they almost touch the floor.",
+    "Lift them back up as high as you can."
+  ],
+  "cue": "Move only at your waist.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 150],
+      "lean": 64,
+      "arm": {
+        "swing": [90, 4],
+        "scale": [0.9, 1]
+      },
+      "arm2": {
+        "swing": [-150, 30],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [24, 176],
+        "mid": [58, 166]
+      },
+      "leg2": {
+        "to": [24, 166],
+        "mid": [56, 158]
+      }
+    },
+    "finish": {
+      "hip": [90, 161],
+      "lean": 74,
+      "arm": {
+        "swing": [98, 4],
+        "scale": [0.5, 1]
+      },
+      "arm2": {
+        "swing": [-150, 30],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [24, 176],
+        "mid": [58, 174]
+      },
+      "leg2": {
+        "to": [24, 166],
+        "mid": [56, 164]
+      }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -34]
+  }
+}

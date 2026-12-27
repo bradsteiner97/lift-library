@@ -1,0 +1,55 @@
+{
+  "name": "Half-kneeling landmine press",
+  "group": "Shoulders",
+  "equipment": "Landmine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "On one knee, barbell in a landmine base",
+  "steps": [
+    "Kneel on one knee and hold the end of the bar at the shoulder on that side.",
+    "Brace and press up and forward until your arm is straight.",
+    "Lower it back to your shoulder."
+  ],
+  "cue": "Squeeze the glute of the leg that is down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [46, 138],
+      "lean": 6,
+      "arm": {
+        "swing": [76, -10],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [82, 175] },
+      "leg2": {
+        "to": [12, 172],
+        "mid": [48, 173]
+      },
+      "toe2": 90
+    },
+    "finish": {
+      "hip": [48, 138],
+      "lean": 12,
+      "arm": { "swing": [-14, -20] },
+      "leg": { "to": [84, 175] },
+      "leg2": {
+        "to": [14, 172],
+        "mid": [50, 173]
+      },
+      "toe2": 90
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [192, 175]
+      }
+    ],
+    "pathOffset": [-2, -16]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Decline reverse crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Decline bench, head at the top",
+  "steps": [
+    "Lie with your head at the high end and hold the bench behind you.",
+    "Bring your knees toward your chest and curl your hips off the pad.",
+    "Lower slowly."
+  ],
+  "cue": "A steeper bench makes it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 148],
+      "lean": -66,
+      "arm": {
+        "swing": [-130, -100],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "swing": [-16, 24] }
+    },
+    "finish": {
+      "hip": [98, 140],
+      "lean": -80,
+      "arm": {
+        "swing": [-130, -100],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "swing": [-120, -30] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [124, 166],
+        "to": [44, 130]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [60, 140],
+          [60, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [116, 164],
+          [116, 180]
+        ]
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [4, -16]
+  }
+}

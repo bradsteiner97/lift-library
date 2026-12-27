@@ -1,0 +1,64 @@
+{
+  "name": "Seal row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Lying face down on a raised bench",
+  "steps": [
+    "Lie face down on a bench raised high enough for your arms to hang straight.",
+    "Pull the bar until it touches the underside of the bench.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Your chest stays on the bench, so your lower back can rest.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 90,
+      "arm": { "to": [146, 151] },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [98, 102],
+      "lean": 90,
+      "arm": { "to": [142, 126] },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      },
+      {
+        "type": "pad",
+        "from": [42, 116],
+        "to": [158, 116],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 120],
+          [54, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [124, 120],
+          [124, 180]
+        ]
+      }
+    ],
+    "pathOffset": [30, 0]
+  }
+}

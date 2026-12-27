@@ -1,0 +1,55 @@
+{
+  "name": "Double kettlebell front squat",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Two kettlebells at your shoulders",
+  "steps": [
+    "Clean two kettlebells to your shoulders and rest the bells on your forearms.",
+    "Sit down between your knees with your chest tall.",
+    "Stand up and keep your elbows close to your ribs."
+  ],
+  "cue": "Breathe in before you go down and hold it until you are past the hard part.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": {
+        "swing": [78, -72],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [72, 142],
+      "lean": 26,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [70, -72],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 10
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 10
+      }
+    ],
+    "track": "front",
+    "pathOffset": [32, 0]
+  }
+}

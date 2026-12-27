@@ -1,0 +1,42 @@
+{
+  "name": "Lying windshield wiper",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor, seen from your feet",
+  "steps": [
+    "Lie on your back with your arms out to the sides and your legs pointing up.",
+    "Lower both legs slowly to one side.",
+    "Bring them back up and lower to the other side."
+  ],
+  "cue": "Stop before your opposite shoulder lifts. Bend your knees to make it easier.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 166],
+      "lean": 0,
+      "torso": 0.3,
+      "arm": { "swing": [2, 2] },
+      "leg": { "swing": [-86, -88] },
+      "leg2": { "swing": [-94, -92] }
+    },
+    "finish": {
+      "hip": [100, 166],
+      "lean": 0,
+      "torso": 0.3,
+      "arm": { "swing": [2, 2] },
+      "arm2": { "swing": [178, 178] },
+      "leg": { "swing": [-24, -22] },
+      "leg2": { "swing": [-30, -28] }
+    },
+    "gear": [],
+    "track": "foot",
+    "pathOffset": [10, -4]
+  }
+}

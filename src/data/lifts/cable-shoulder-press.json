@@ -1,0 +1,62 @@
+{
+  "name": "Cable shoulder press",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Two low pulleys, seen from the front",
+  "steps": [
+    "Stand between two low pulleys and hold the handles at your shoulders.",
+    "Press up until your arms are straight.",
+    "Lower slowly and keep the cables tight."
+  ],
+  "cue": "The cables pull outward, so press up and slightly in.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [20, -92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-68, -98] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [184, 168],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [16, 168],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ]
+  }
+}

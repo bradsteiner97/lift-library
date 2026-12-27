@@ -1,0 +1,49 @@
+{
+  "name": "Full-range lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Standing, light dumbbells, seen from the front",
+  "steps": [
+    "Hold light dumbbells at your sides.",
+    "Raise your arms out to the sides and keep going until they are overhead.",
+    "Lower along the same path with control."
+  ],
+  "cue": "Turn your thumbs up as you pass shoulder height.",
+  "aka": [
+    "Lu raise"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [80, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-74, -84] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

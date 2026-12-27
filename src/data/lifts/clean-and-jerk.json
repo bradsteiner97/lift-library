@@ -1,0 +1,49 @@
+{
+  "name": "Clean and jerk",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Triceps",
+    "Upper back"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Clean the bar from the floor to your shoulders and stand up.",
+    "Dip your knees and drive the bar up.",
+    "Split or bend your legs to catch it overhead.",
+    "Stand tall with straight arms."
+  ],
+  "cue": "Two lifts in one. Get good at each half first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "swing": [97, 83] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [92, 122],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [52, 168] },
+      "toe2": 50
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [36, 0]
+  }
+}

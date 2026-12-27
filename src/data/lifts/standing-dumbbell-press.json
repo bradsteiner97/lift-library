@@ -1,0 +1,46 @@
+{
+  "name": "Standing dumbbell press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Stand tall with the dumbbells beside your ears.",
+    "Squeeze your glutes and press up until your arms are straight.",
+    "Lower until your upper arms are just below level."
+  ],
+  "cue": "If your back arches, the weight is too heavy.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [18, -92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-68, -98] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

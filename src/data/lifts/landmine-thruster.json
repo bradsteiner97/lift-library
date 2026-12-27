@@ -1,0 +1,48 @@
+{
+  "name": "Landmine thruster",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "quads",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Landmine bar, both hands",
+  "steps": [
+    "Hold the end of the bar at your chest and squat down.",
+    "Stand up hard.",
+    "Use that speed to press the bar up and forward.",
+    "Bring it back to your chest as you squat again."
+  ],
+  "cue": "One smooth movement from the bottom to the top.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [38, 140],
+      "lean": 26,
+      "arm": {
+        "swing": [66, -34],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [58, 175] }
+    },
+    "finish": {
+      "hip": [62, 102],
+      "lean": 10,
+      "arm": { "swing": [-24, -26] },
+      "leg": { "to": [58, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 176]
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [-14, -14]
+  }
+}

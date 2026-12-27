@@ -15,7 +15,7 @@ A free, phone-first website that shows how to do every common gym lift, one draw
 Workout logging, workout plans, favorites, viewer accounts, an App Store app.
 
 ## The lift list
-About 200 distinct lifts at launch. A change of grip or stance gets its own entry only when it changes the setup or the muscle worked; otherwise it is a variation on the main lift's page.
+208 lifts at launch, 616 after the first expansion. A version with its own commonly used name, equipment, grip or stance gets its own entry. Tiny changes, such as a different tempo or rep count, stay as a variation on the main lift's page.
 
 ## Risks
 - **Accuracy.** Instructions and poses are written by AI and checked by eye and by automatic tests, not by a certified coach. The owner reports anything that looks wrong.

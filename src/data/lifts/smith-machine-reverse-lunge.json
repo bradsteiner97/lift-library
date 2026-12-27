@@ -1,0 +1,61 @@
+{
+  "name": "Smith machine reverse lunge",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Stand with the bar on your upper back.",
+    "Step one foot straight back.",
+    "Lower until your back knee is just above the floor.",
+    "Push through your front foot to stand."
+  ],
+  "cue": "Finish one leg before you switch, so your setup stays the same.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 2,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [92, 175] },
+      "leg2": { "to": [96, 174] }
+    },
+    "finish": {
+      "hip": [84, 132],
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [108, 175] },
+      "leg2": { "to": [38, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [80, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-28, 0]
+  }
+}

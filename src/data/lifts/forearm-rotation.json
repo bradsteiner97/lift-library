@@ -1,0 +1,84 @@
+{
+  "name": "Forearm rotation",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated, light dumbbell held at one end, seen from the front",
+  "steps": [
+    "Rest your forearm on your thigh or a bench and hold a dumbbell by one end.",
+    "Turn your palm slowly up, then slowly down.",
+    "Finish the set and switch arms."
+  ],
+  "cue": "Go slowly. The uneven weight makes it harder than it looks.",
+  "aka": [
+    "Pronation and supination"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [78, 130],
+        "scale": [0.9, 0.5]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      },
+      "arm2": {
+        "swing": [98, 100],
+        "scale": [0.9, 0.6]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [78, 50],
+        "scale": [0.9, 0.5]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      },
+      "arm2": {
+        "swing": [98, 100],
+        "scale": [0.9, 0.6]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [16, 0]
+  }
+}

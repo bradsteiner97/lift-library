@@ -1,0 +1,78 @@
+{
+  "name": "Overhead triceps extension machine",
+  "group": "Triceps",
+  "equipment": "Machine",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated machine",
+  "steps": [
+    "Sit with your elbows on the pad and the handles behind your head.",
+    "Straighten your arms up and forward.",
+    "Return slowly until you feel a stretch."
+  ],
+  "cue": "Keep your elbows on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [-40, -160] },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [-40, -34] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [66, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [62, 180],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [66, 132],
+        "to": [65, 78]
+      },
+      {
+        "type": "pad",
+        "from": [88, 84],
+        "to": [108, 68],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [104, 76],
+          [150, 76],
+          [150, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [100, 69],
+        "to": "hand",
+        "layer": "front"
+      }
+    ],
+    "pathOffset": [-4, -14]
+  }
+}

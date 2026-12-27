@@ -1,0 +1,44 @@
+{
+  "name": "Standing concentration curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Bent over, one dumbbell",
+  "steps": [
+    "Bend forward and rest your free hand on your knee.",
+    "Let the dumbbell hang straight down.",
+    "Curl it toward your shoulder without moving your upper arm.",
+    "Lower slowly."
+  ],
+  "cue": "Your upper arm points straight at the floor the whole time.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [90, 88] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [108, 126] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [90, -34] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [108, 126] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [16, 2]
+  }
+}

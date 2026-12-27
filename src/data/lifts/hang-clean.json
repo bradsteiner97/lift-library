@@ -1,0 +1,49 @@
+{
+  "name": "Hang clean",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Upper back",
+    "Calves"
+  ],
+  "setup": "Barbell from mid thigh",
+  "steps": [
+    "Stand tall, then slide the bar down to just above your knees.",
+    "Jump and shrug hard.",
+    "Pull yourself under the bar and catch it on your shoulders in a squat.",
+    "Stand up tall."
+  ],
+  "cue": "Your elbows whip around fast to catch the bar.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 110],
+      "lean": 50,
+      "arm": { "to": [100, 130] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [76, 134],
+      "lean": 16,
+      "arm": {
+        "swing": [12, 188],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [98, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

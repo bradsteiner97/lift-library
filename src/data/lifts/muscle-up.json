@@ -1,0 +1,61 @@
+{
+  "name": "Muscle-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar and swing your legs slightly forward.",
+    "Pull hard and fast toward your lower chest.",
+    "Roll your chest over the bar as you reach the top.",
+    "Push up until your arms are straight."
+  ],
+  "cue": "Learn strong pull-ups and straight bar dips first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 148],
+      "lean": 2,
+      "arm": { "to": [98, 56] },
+      "leg": { "swing": [100, 172] }
+    },
+    "finish": {
+      "hip": [86, 72],
+      "lean": 10,
+      "arm": { "to": [98, 56] },
+      "leg": { "swing": [92, 104] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [98, 56]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 56],
+          [150, 56],
+          [150, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [128, 190],
+          [172, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [-26, 0]
+  }
+}

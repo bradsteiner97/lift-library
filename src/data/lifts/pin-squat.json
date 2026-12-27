@@ -1,0 +1,92 @@
+{
+  "name": "Pin squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "Power rack with safety pins",
+  "steps": [
+    "Set the pins so the bar rests at the bottom of your squat.",
+    "Get under the bar and tighten your whole body.",
+    "Stand up from a dead stop.",
+    "Lower the bar back to the pins and let it settle."
+  ],
+  "cue": "Do not relax on the pins. Stay tight for every rep.",
+  "aka": [
+    "Anderson squat",
+    "Dead squat"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 141],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 43,
+      "arm": {
+        "swing": [156, -47],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [30, 108],
+          [120, 108]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [30, 180],
+          [30, 60]
+        ]
+      }
+    ],
+    "track": "back",
+    "pathOffset": [31, 0]
+  }
+}

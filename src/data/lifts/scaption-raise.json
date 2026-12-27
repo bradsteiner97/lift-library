@@ -1,0 +1,51 @@
+{
+  "name": "Scaption raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Rotator cuff"
+  ],
+  "setup": "Standing, thumbs up, seen from the front",
+  "steps": [
+    "Hold the dumbbells at your sides with your thumbs pointing up.",
+    "Raise your arms halfway between straight ahead and out to the side.",
+    "Stop at shoulder height, then lower slowly."
+  ],
+  "cue": "This angle is usually the most comfortable one for sore shoulders.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [80, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [-12, -14],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 90
+      }
+    ]
+  }
+}

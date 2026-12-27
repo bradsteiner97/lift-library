@@ -1,0 +1,62 @@
+{
+  "name": "Rotational medicine ball throw",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Shoulders"
+  ],
+  "setup": "Medicine ball beside a wall, seen from the front",
+  "steps": [
+    "Stand sideways to a wall with the ball at your far hip.",
+    "Turn your hips and throw the ball hard at the wall.",
+    "Catch it, reset and repeat.",
+    "Switch sides after the set."
+  ],
+  "cue": "The throw starts from your back foot and hips.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [76, 96],
+        "mid": [98, 80]
+      },
+      "leg": { "to": [122, 174] },
+      "arm2": { "to": [72, 96] },
+      "leg2": { "to": [78, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 4,
+      "arm": { "to": [144, 78] },
+      "leg": { "to": [126, 174] },
+      "arm2": {
+        "to": [134, 80],
+        "mid": [108, 76]
+      },
+      "leg2": { "to": [78, 174] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 10
+      },
+      {
+        "type": "frame",
+        "points": [
+          [186, 180],
+          [186, 10]
+        ]
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [4, -20]
+  }
+}

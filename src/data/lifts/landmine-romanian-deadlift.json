@@ -1,0 +1,43 @@
+{
+  "name": "Landmine Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Landmine bar held in front of you",
+  "steps": [
+    "Stand tall with the end of the bar in both hands.",
+    "Push your hips back and lower the bar along its arc.",
+    "Stop when you feel a stretch in your hamstrings.",
+    "Drive your hips forward."
+  ],
+  "cue": "Stay close enough that the bar pulls you slightly forward.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 101.8],
+      "lean": -1,
+      "arm": { "to": [90, 104] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [52, 110],
+      "lean": 68,
+      "arm": { "to": [100, 142] },
+      "leg": { "to": [76, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [192, 176]
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [16, -14]
+  }
+}

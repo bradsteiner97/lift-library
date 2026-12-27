@@ -1,0 +1,61 @@
+{
+  "name": "L-sit pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Hip flexors"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar and lift your straight legs until they are level with the floor.",
+    "Hold them there as you pull your chin over the bar.",
+    "Lower without dropping your legs."
+  ],
+  "cue": "Bend your knees if you cannot keep your legs up.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [73, 101],
+      "lean": 2,
+      "arm": { "to": [75, 6] },
+      "leg": { "swing": [-2, 0] },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [62, 70],
+      "lean": 8,
+      "arm": { "to": [75, 6] },
+      "leg": { "swing": [-4, -2] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [75, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [75, 1],
+          [20, 1],
+          [20, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [6, 190],
+          [42, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [24, 0]
+  }
+}

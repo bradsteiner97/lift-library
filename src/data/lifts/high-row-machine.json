@@ -1,0 +1,83 @@
+{
+  "name": "High row machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Rear shoulders",
+    "Biceps"
+  ],
+  "setup": "Seated high row machine",
+  "steps": [
+    "Set the seat so you can just reach the handles with straight arms.",
+    "Pull down and back until your elbows pass your sides.",
+    "Return slowly until your arms are straight."
+  ],
+  "cue": "Lead with your elbows and keep your chest on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 131],
+      "lean": 4,
+      "arm": { "swing": [-36, -40] },
+      "leg": { "to": [106, 174] }
+    },
+    "finish": {
+      "hip": [72, 131],
+      "lean": 2,
+      "arm": {
+        "swing": [128, -24],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [106, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [58, 144],
+        "to": [88, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 180],
+          [90, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [92, 122],
+        "to": [92, 92]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [94, 108],
+          [160, 108]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [160, 180],
+          [160, 14]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [160, 18],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [8, -14]
+  }
+}

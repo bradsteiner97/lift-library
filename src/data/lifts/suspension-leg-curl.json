@@ -1,0 +1,55 @@
+{
+  "name": "Suspension leg curl",
+  "group": "Legs",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Heels in the straps",
+  "steps": [
+    "Lie on your back with your heels in the straps and lift your hips.",
+    "Pull your heels toward your glutes.",
+    "Straighten your legs slowly."
+  ],
+  "cue": "Do not let your hips drop as your legs straighten.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 150],
+      "lean": -116,
+      "look": 22,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [154, 136] },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [86, 140],
+      "lean": -126,
+      "look": 30,
+      "arm": { "swing": [14, 2] },
+      "leg": { "to": [122, 138] },
+      "toe": -30
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [80, 0],
+          [170, 0]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [136, 4],
+        "to": "foot",
+        "end": "ring"
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [4, -14]
+  }
+}

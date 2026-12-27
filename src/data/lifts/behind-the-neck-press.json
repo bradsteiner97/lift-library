@@ -1,0 +1,45 @@
+{
+  "name": "Behind-the-neck press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper back"
+  ],
+  "setup": "Barbell from a rack, seen from behind",
+  "steps": [
+    "Rest the bar on your upper back with a wide grip.",
+    "Press it overhead until your arms are straight.",
+    "Lower it slowly to the base of your neck."
+  ],
+  "cue": "Skip this one if you cannot reach the bottom without pain or pushing your head forward.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [56, -74],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-58, -70] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 20
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

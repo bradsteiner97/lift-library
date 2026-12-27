@@ -1,0 +1,70 @@
+{
+  "name": "Incline side-lying lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [],
+  "setup": "Lying on your side on an incline bench",
+  "steps": [
+    "Lie on your side on an incline bench with a dumbbell in your top hand.",
+    "Start with your arm along your thigh.",
+    "Raise it until it points at the ceiling at a slight angle.",
+    "Lower slowly."
+  ],
+  "cue": "Use a very light weight. The shoulder works from the first inch.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [84, 132],
+      "lean": 42,
+      "arm": {
+        "swing": [56, 76],
+        "scale": [0.8, 0.9]
+      },
+      "arm2": { "swing": [170, 150] },
+      "leg": { "to": [38, 172] },
+      "leg2": { "to": [46, 174] }
+    },
+    "finish": {
+      "hip": [84, 132],
+      "lean": 42,
+      "arm": {
+        "swing": [56, 76],
+        "scale": [0.8, 0.9]
+      },
+      "arm2": { "swing": [-112, -108] },
+      "leg": { "to": [38, 172] },
+      "leg2": { "to": [46, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [92, 146],
+        "to": [136, 98]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 126],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 180],
+          [132, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hand2",
+    "pathOffset": [-10, -10]
+  }
+}

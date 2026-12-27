@@ -1,0 +1,60 @@
+{
+  "name": "Standing abductor machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [],
+  "setup": "Multi-hip or standing abduction machine, seen from the front",
+  "steps": [
+    "Stand with the roller against the outside of one leg.",
+    "Push that leg out to the side.",
+    "Return slowly, then switch legs after the set."
+  ],
+  "cue": "Stand tall. Do not lean to swing the leg higher.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [40, 10],
+        "scale": [0.9, 0.8]
+      },
+      "arm2": { "swing": [94, 92] },
+      "leg": { "to": [102, 170] },
+      "leg2": { "to": [84, 175] }
+    },
+    "finish": {
+      "hip": [92, 102],
+      "lean": -3,
+      "arm": {
+        "swing": [40, 10],
+        "scale": [0.9, 0.8]
+      },
+      "arm2": { "swing": [94, 92] },
+      "leg": { "to": [142, 156] },
+      "leg2": { "to": [84, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [140, 180],
+          [140, 72]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [98, 104],
+        "to": "shin",
+        "pad": true
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [8, 8],
+    "oneSide": true
+  }
+}

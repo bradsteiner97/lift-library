@@ -1,0 +1,69 @@
+{
+  "name": "Kneeling cable crossover",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Two high pulleys, on your knees, seen from the front",
+  "steps": [
+    "Kneel between two high pulleys and hold a handle in each hand.",
+    "Lean forward slightly with your arms open.",
+    "Bring your hands down and together in front of your hips.",
+    "Return slowly to the stretch."
+  ],
+  "cue": "Kneeling stops you from using your legs to cheat.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 136],
+      "lean": 0,
+      "arm": { "swing": [-22, -34] },
+      "leg": {
+        "to": [114, 170],
+        "mid": [113, 170]
+      }
+    },
+    "finish": {
+      "hip": [100, 136],
+      "lean": 0,
+      "arm": { "swing": [62, 122] },
+      "leg": {
+        "to": [114, 170],
+        "mid": [113, 170]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [184, 16],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [16, 16],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

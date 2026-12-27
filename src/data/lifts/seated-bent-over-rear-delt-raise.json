@@ -1,0 +1,68 @@
+{
+  "name": "Seated bent-over rear delt raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Sitting on the end of a bench",
+  "steps": [
+    "Sit on the end of a bench and lean forward until your chest is near your thighs.",
+    "Let the dumbbells hang behind your calves.",
+    "Raise your arms out to the sides, then lower slowly."
+  ],
+  "cue": "In this side view your arms lift out toward you. Do not lift your chest to help.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 64,
+      "arm": { "swing": [86, 90] },
+      "leg": { "to": [100, 174] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 64,
+      "arm": {
+        "swing": [170, 150],
+        "scale": [0.6, 0.5]
+      },
+      "leg": { "to": [100, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [52, 144],
+        "to": [82, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [66, 148],
+          [66, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [48, 180],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [-14, 0]
+  }
+}

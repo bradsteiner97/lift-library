@@ -1,0 +1,57 @@
+{
+  "name": "Tibialis bar raise",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [
+    "Shins"
+  ],
+  "setup": "Tib bar or band on your feet, sitting on a bench",
+  "steps": [
+    "Sit on a high bench with your legs out and the bar hooked over your feet.",
+    "Pull your toes toward your knees.",
+    "Lower them slowly."
+  ],
+  "cue": "Works the front of your shins, which helps with walking downhill and running.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 122],
+      "lean": -6,
+      "arm": {
+        "swing": [110, 70],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [4, 34] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [74, 122],
+      "lean": -6,
+      "arm": {
+        "swing": [110, 70],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "swing": [4, 34] },
+      "toe": -30
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 48,
+        "y": 134,
+        "w": 52,
+        "h": 46
+      },
+      {
+        "type": "plate",
+        "at": "toe",
+        "r": 9
+      }
+    ],
+    "track": "toe",
+    "pathOffset": [14, 0]
+  }
+}

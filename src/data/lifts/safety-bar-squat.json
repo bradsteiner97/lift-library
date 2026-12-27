@@ -1,0 +1,74 @@
+{
+  "name": "Safety bar squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Safety squat bar with handles",
+  "steps": [
+    "Set the padded bar on your upper back and hold its front handles.",
+    "Keep your chest tall as you sit down.",
+    "Stop when your thighs are level with the floor.",
+    "Push up and keep your elbows down."
+  ],
+  "cue": "A good choice if a normal bar hurts your shoulders.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [60, -20],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [68, 141],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 36,
+      "arm": {
+        "swing": [80, 0],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-31, 0]
+  }
+}

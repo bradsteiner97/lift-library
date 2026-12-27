@@ -1,0 +1,58 @@
+{
+  "name": "Scapular pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Pull-up bar, seen from behind",
+  "steps": [
+    "Hang from the bar with straight arms and relaxed shoulders.",
+    "Without bending your elbows, pull your shoulder blades down so your body rises an inch or two.",
+    "Pause, then relax back down."
+  ],
+  "cue": "A small movement. Your elbows never bend.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 99],
+      "lean": 0,
+      "arm": { "to": [120, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 91],
+      "lean": 0,
+      "arm": { "to": [120, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

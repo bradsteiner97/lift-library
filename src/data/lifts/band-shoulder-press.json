@@ -1,0 +1,45 @@
+{
+  "name": "Band shoulder press",
+  "group": "Shoulders",
+  "equipment": "Bands",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Standing on a band, seen from the front",
+  "steps": [
+    "Stand on the band and hold an end at each shoulder.",
+    "Press up until your arms are straight.",
+    "Lower slowly against the pull."
+  ],
+  "cue": "Stand with your feet wider to make it harder.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [20, -92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-68, -98] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "hand"
+      },
+      {
+        "type": "band",
+        "from": "foot2",
+        "to": "hand2"
+      }
+    ]
+  }
+}

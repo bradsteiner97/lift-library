@@ -1,0 +1,45 @@
+{
+  "name": "Bent-over band row",
+  "group": "Back",
+  "equipment": "Bands",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Standing on a band",
+  "steps": [
+    "Stand on the band and hinge forward with a flat back.",
+    "Pull your hands to the sides of your stomach.",
+    "Lower slowly."
+  ],
+  "cue": "Cross the band in front of you for more pull.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [94, 92] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [196, 92],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

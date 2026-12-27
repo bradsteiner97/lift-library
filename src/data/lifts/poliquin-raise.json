@@ -1,0 +1,49 @@
+{
+  "name": "Poliquin raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Hold the dumbbells at your sides with your elbows bent 90 degrees.",
+    "Raise your elbows out to shoulder height.",
+    "Straighten your arms at the top.",
+    "Lower slowly with straight arms."
+  ],
+  "cue": "The bent-arm lift lets you lower more weight than you could raise.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [74, -10],
+        "scale": [1, 0.7]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-2, 0] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

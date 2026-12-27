@@ -1,0 +1,69 @@
+{
+  "name": "Overhead lying cable curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "On a bench under a high pulley",
+  "steps": [
+    "Lie on a bench below a high pulley and hold the bar with your arms straight up.",
+    "Bend only your elbows and pull the bar toward your forehead.",
+    "Straighten your arms slowly."
+  ],
+  "cue": "Keep your upper arms pointing at the ceiling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-90, -210] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [176, 180],
+          [176, 6],
+          [70, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [76, 10],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [-14, -6]
+  }
+}

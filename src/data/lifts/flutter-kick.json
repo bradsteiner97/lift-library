@@ -1,0 +1,43 @@
+{
+  "name": "Flutter kick",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Quads"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your hands under your hips.",
+    "Lift both legs a few inches off the floor.",
+    "Kick up and down with small, quick movements."
+  ],
+  "cue": "If your lower back lifts, raise your legs higher.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "swing": [-8, -8] },
+      "toe": -50,
+      "leg2": { "swing": [-32, -32] },
+      "toe2": -70
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "swing": [-32, -32] },
+      "toe": -70,
+      "leg2": { "swing": [-8, -8] },
+      "toe2": -50
+    },
+    "gear": [],
+    "track": "foot",
+    "pathOffset": [10, 0]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Landmine reverse lunge",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Bar end at one shoulder",
+  "steps": [
+    "Hold the end of the bar at one shoulder.",
+    "Step back with the leg on that side.",
+    "Lower until your back knee is just above the floor.",
+    "Push through your front foot to stand."
+  ],
+  "cue": "Lean slightly into the bar as you go down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 102],
+      "lean": 4,
+      "arm": {
+        "swing": [66, -34],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [74, 175] },
+      "leg2": { "to": [78, 174] }
+    },
+    "finish": {
+      "hip": [56, 132],
+      "lean": 16,
+      "arm": {
+        "swing": [66, -34],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [80, 175] },
+      "leg2": { "to": [12, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [192, 176]
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-28, 0]
+  }
+}

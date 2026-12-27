@@ -1,0 +1,49 @@
+{
+  "name": "Close-grip floor press",
+  "group": "Triceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest"
+  ],
+  "setup": "Lying on the floor in a rack",
+  "steps": [
+    "Lie on the floor and hold the bar at shoulder width.",
+    "Lower it until your upper arms touch the floor beside your body.",
+    "Pause, then press up."
+  ],
+  "cue": "Keep your elbows close to your sides.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": {
+        "swing": [12, -96],
+        "scale": [0.9, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ]
+  }
+}

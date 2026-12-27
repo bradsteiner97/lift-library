@@ -1,0 +1,51 @@
+{
+  "name": "Kettlebell clean",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Forearms",
+    "Abs"
+  ],
+  "setup": "One kettlebell",
+  "steps": [
+    "Hike the kettlebell back between your legs.",
+    "Snap your hips forward and keep your elbow close.",
+    "Let the bell roll around your wrist to your shoulder.",
+    "Drop it back into the next rep."
+  ],
+  "cue": "If it bangs your forearm, you are pulling too far from your body.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 114],
+      "lean": 66,
+      "arm": { "swing": [108, 100] },
+      "arm2": { "swing": [150, 160] },
+      "leg": { "to": [90, 175] }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [72, -76],
+        "scale": [0.9, 0.9]
+      },
+      "arm2": { "swing": [100, 70] },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 120
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

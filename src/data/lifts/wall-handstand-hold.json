@@ -1,0 +1,42 @@
+{
+  "name": "Wall handstand hold",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs",
+    "Upper back"
+  ],
+  "setup": "Against a wall",
+  "steps": [
+    "Kick up into a handstand with your heels on the wall.",
+    "Push the floor away and keep your body in one straight line.",
+    "Hold for the set time, then step down."
+  ],
+  "cue": "Look at the floor between your hands and keep breathing.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 82],
+      "lean": 178,
+      "arm": { "to": [118, 177] },
+      "leg": {
+        "to": [126, 10],
+        "mid": [120, 46]
+      },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [142, 180],
+          [142, -4]
+        ]
+      }
+    ]
+  }
+}

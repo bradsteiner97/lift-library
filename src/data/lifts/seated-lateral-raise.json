@@ -1,0 +1,71 @@
+{
+  "name": "Seated lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Seated on a bench, seen from the front",
+  "steps": [
+    "Sit tall with the dumbbells hanging at your sides.",
+    "Raise your arms out to the sides until they are level with your shoulders.",
+    "Lower slowly."
+  ],
+  "cue": "Sitting stops you from swinging, so use less weight than standing.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [72, 86] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [-3, 3] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

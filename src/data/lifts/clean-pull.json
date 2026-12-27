@@ -1,0 +1,46 @@
+{
+  "name": "Clean pull",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Lower back"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Lift the bar from the floor as you would in a clean.",
+    "Once it passes your knees, jump up hard and shrug.",
+    "Keep your arms straight.",
+    "Lower the bar under control."
+  ],
+  "cue": "You never catch the bar, so you can use more weight than in a clean.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [98, 94],
+      "lean": -6,
+      "arm": { "swing": [86, 88] },
+      "leg": { "to": [98, 167] },
+      "toe": 42
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

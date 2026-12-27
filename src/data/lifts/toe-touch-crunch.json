@@ -1,0 +1,39 @@
+{
+  "name": "Toe touch crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor, legs up",
+  "steps": [
+    "Lie on your back with your legs pointing at the ceiling.",
+    "Reach your hands toward your toes and lift your shoulders.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your legs still. Only your upper body moves.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [-70, -74] },
+      "leg": { "swing": [-86, -88] },
+      "toe": -140
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 44,
+      "arm": { "swing": [-62, -64] },
+      "leg": { "swing": [-86, -88] },
+      "toe": -140
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [-14, -6]
+  }
+}

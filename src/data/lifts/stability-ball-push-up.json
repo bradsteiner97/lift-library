@@ -1,0 +1,44 @@
+{
+  "name": "Stability ball push-up",
+  "group": "Chest",
+  "equipment": "Other",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Hands on a stability ball",
+  "steps": [
+    "Put your hands on the sides of the ball and walk your feet back.",
+    "Lower your chest to the ball.",
+    "Push back up while you keep the ball still."
+  ],
+  "cue": "Place the ball against a wall while you learn.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 122],
+      "lean": 50,
+      "arm": { "to": [134, 136] },
+      "leg": { "to": [32, 168] },
+      "toe": 66
+    },
+    "finish": {
+      "hip": [92, 134],
+      "lean": 60,
+      "arm": { "to": [138, 136] },
+      "leg": { "to": [32, 168] },
+      "toe": 70
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [140, 156],
+        "r": 24
+      }
+    ],
+    "track": "shoulder"
+  }
+}

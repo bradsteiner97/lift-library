@@ -1,0 +1,72 @@
+{
+  "name": "Barbell preacher curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Preacher bench, straight bar",
+  "steps": [
+    "Sit with your upper arms flat on the pad and your palms up.",
+    "Curl the bar until your forearms are nearly upright.",
+    "Lower under control."
+  ],
+  "cue": "A straight bar turns your palms up more than an EZ bar. Switch if your wrists hurt.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [17, -4]
+  }
+}

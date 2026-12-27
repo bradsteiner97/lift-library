@@ -1,0 +1,72 @@
+{
+  "name": "Captain's chair leg raise",
+  "group": "Abs",
+  "equipment": "Machine",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Quads"
+  ],
+  "setup": "Captain's chair station",
+  "steps": [
+    "Rest your forearms on the pads with your back against the backrest.",
+    "Lift your straight legs until they are level with the floor.",
+    "Lower slowly."
+  ],
+  "cue": "Start with knee raises if you cannot keep your legs straight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [92, 2],
+        "scale": [0.9, 1]
+      },
+      "leg": { "swing": [90, 92] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [74, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [92, 2],
+        "scale": [0.9, 1]
+      },
+      "leg": { "swing": [-6, -4] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 108],
+        "to": [60, 56]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [52, 190],
+          [52, 50]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [70, 88],
+        "to": [106, 88],
+        "thick": 6
+      },
+      {
+        "type": "frame",
+        "points": [
+          [36, 190],
+          [92, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "knee",
+    "pathOffset": [8, 8]
+  }
+}

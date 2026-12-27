@@ -1,0 +1,55 @@
+{
+  "name": "Cable kickback",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Rear shoulders"
+  ],
+  "setup": "Low pulley, bent over",
+  "steps": [
+    "Hinge forward with your upper arm level with your back.",
+    "Straighten your arm behind you.",
+    "Pause, then bend only your elbow to return."
+  ],
+  "cue": "Hold the end of the cable without a handle for a more natural grip.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [188, 84] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [106, 126] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [188, 178] },
+      "leg": { "to": [88, 175] },
+      "arm2": { "to": [106, 126] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 180
+      },
+      {
+        "type": "cable",
+        "from": [170, 130],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [-6, 14]
+  }
+}

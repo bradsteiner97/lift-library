@@ -1,0 +1,46 @@
+{
+  "name": "Floor back extension",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Glutes"
+  ],
+  "setup": "Lying face down on the floor",
+  "steps": [
+    "Lie face down with your hands beside your head.",
+    "Lift your chest a few inches off the floor.",
+    "Pause for a second, then lower slowly."
+  ],
+  "cue": "Keep your feet on the floor and your eyes looking down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 170],
+      "lean": 91,
+      "arm": {
+        "swing": [40, -160],
+        "scale": [0.6, 0.6]
+      },
+      "leg": { "swing": [179, 179] },
+      "toe": 170
+    },
+    "finish": {
+      "hip": [90, 170],
+      "lean": 82,
+      "bend": -16,
+      "arm": {
+        "swing": [20, -176],
+        "scale": [0.6, 0.6]
+      },
+      "leg": { "swing": [179, 179] },
+      "toe": 170
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [6, -24]
+  }
+}

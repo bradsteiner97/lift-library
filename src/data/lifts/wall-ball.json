@@ -1,0 +1,57 @@
+{
+  "name": "Wall ball",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "quads",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Medicine ball and a high wall",
+  "steps": [
+    "Hold the ball at your chest an arm’s length from a wall.",
+    "Squat down until your thighs are level.",
+    "Stand up fast and throw the ball at a target about 10 feet high.",
+    "Catch it and sink into the next squat."
+  ],
+  "cue": "Let your legs throw the ball, not your arms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [56, 142],
+      "lean": 22,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [84, 175] }
+    },
+    "finish": {
+      "hip": [84, 100],
+      "lean": 0,
+      "arm": { "swing": [-70, -74] },
+      "leg": { "to": [84, 172] },
+      "toe": 16
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 12
+      },
+      {
+        "type": "frame",
+        "points": [
+          [170, 180],
+          [170, -2]
+        ]
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [20, 0]
+  }
+}

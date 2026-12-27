@@ -1,0 +1,47 @@
+{
+  "name": "Dumbbell reverse curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "forearms",
+    "biceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing, palms down",
+  "steps": [
+    "Hold the dumbbells in front of your thighs with your palms facing back.",
+    "Curl them up with your palms facing down.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your wrists straight and go light.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [82, 74] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -40] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Half-kneeling cable chop",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "High pulley, one knee down, seen from the front",
+  "steps": [
+    "Kneel sideways to a high pulley with your inside knee down.",
+    "Hold the handle with both hands and pull it down across your body.",
+    "Keep your hips square and still.",
+    "Return slowly."
+  ],
+  "cue": "Your hips do not turn here, which makes your middle work harder.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 134],
+      "lean": 0,
+      "arm": {
+        "to": [74, 72],
+        "mid": [96, 80]
+      },
+      "arm2": { "to": [68, 74] },
+      "leg": {
+        "to": [130, 175],
+        "mid": [132, 140]
+      },
+      "leg2": {
+        "to": [82, 170],
+        "mid": [88, 170]
+      }
+    },
+    "finish": {
+      "hip": [100, 134],
+      "lean": 0,
+      "arm": { "to": [134, 122] },
+      "arm2": {
+        "to": [128, 124],
+        "mid": [104, 108]
+      },
+      "leg": {
+        "to": [130, 175],
+        "mid": [132, 140]
+      },
+      "leg2": {
+        "to": [82, 170],
+        "mid": [88, 170]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [22, 14],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [16, -10]
+  }
+}

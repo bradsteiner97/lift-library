@@ -1,0 +1,53 @@
+{
+  "name": "Cable drag curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Low pulley, straight bar",
+  "steps": [
+    "Stand close to a low pulley and hold the bar against your thighs.",
+    "Pull your elbows back as the bar slides up your body.",
+    "Stop at your lower chest, then lower."
+  ],
+  "cue": "The bar stays touching you.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [104, 175] }
+    },
+    "finish": {
+      "hip": [104, 101.8],
+      "lean": 0,
+      "arm": { "swing": [146, -14] },
+      "leg": { "to": [104, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [142, 170],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [18, 0]
+  }
+}

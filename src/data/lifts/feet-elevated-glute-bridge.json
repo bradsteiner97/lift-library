@@ -1,0 +1,48 @@
+{
+  "name": "Feet-elevated glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Heels on a bench",
+  "steps": [
+    "Lie on your back with your heels on a bench and your knees bent.",
+    "Push your heels down and lift your hips.",
+    "Squeeze, then lower slowly."
+  ],
+  "cue": "Push down through your heels, not away from you.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 168],
+      "lean": -90,
+      "arm": { "swing": [6, 4] },
+      "leg": { "to": [142, 136] },
+      "toe": -30
+    },
+    "finish": {
+      "hip": [101, 142],
+      "lean": -124,
+      "look": 28,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [142, 136] },
+      "toe": -20
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 136,
+        "y": 140,
+        "w": 50,
+        "h": 40
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, -22]
+  }
+}

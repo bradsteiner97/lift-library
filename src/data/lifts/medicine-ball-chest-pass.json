@@ -1,0 +1,54 @@
+{
+  "name": "Medicine ball chest pass",
+  "group": "Chest",
+  "equipment": "Other",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Medicine ball and a solid wall",
+  "steps": [
+    "Stand facing a wall with a medicine ball at your chest.",
+    "Step forward and throw the ball straight at the wall as hard as you can.",
+    "Catch it and reset."
+  ],
+  "cue": "Throw fast. If the ball is slow, it is too heavy.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [66, -30],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [68, 175] },
+      "leg2": { "to": [104, 175] }
+    },
+    "finish": {
+      "hip": [90, 103],
+      "lean": 8,
+      "arm": { "swing": [2, -2] },
+      "leg": { "to": [68, 174] },
+      "leg2": { "to": [104, 175] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 10
+      },
+      {
+        "type": "frame",
+        "points": [
+          [188, 180],
+          [188, 10]
+        ]
+      }
+    ],
+    "pathOffset": [6, -14]
+  }
+}

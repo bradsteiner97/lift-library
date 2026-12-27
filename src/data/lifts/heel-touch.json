@@ -1,0 +1,38 @@
+{
+  "name": "Heel touch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your knees bent and your shoulders slightly off the floor.",
+    "Reach one hand toward the heel on that side.",
+    "Return to the middle and reach to the other side."
+  ],
+  "cue": "Slide sideways like a pendulum. Your shoulders stay off the floor.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 22,
+      "arm": { "swing": [6, 2] },
+      "leg": { "to": [134, 175] }
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 30,
+      "arm": { "swing": [16, 8] },
+      "leg": { "to": [134, 175] }
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [4, -14]
+  }
+}

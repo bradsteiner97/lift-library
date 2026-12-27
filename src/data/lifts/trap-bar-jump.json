@@ -1,0 +1,46 @@
+{
+  "name": "Trap bar jump",
+  "group": "Legs",
+  "equipment": "Trap bar",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Calves",
+    "Traps"
+  ],
+  "setup": "Light trap bar",
+  "steps": [
+    "Stand inside the bar and lower into a half squat.",
+    "Jump as high as you can while you hold the handles.",
+    "Land softly and lower the bar with control.",
+    "Reset before each rep."
+  ],
+  "cue": "Keep the bar light. Speed matters more than weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 124],
+      "lean": 42,
+      "arm": { "to": [104, 140] },
+      "leg": { "to": [98, 175] }
+    },
+    "finish": {
+      "hip": [98, 86],
+      "lean": 0,
+      "arm": { "to": [100, 90] },
+      "leg": { "to": [98, 158] },
+      "toe": 55
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [28, 0]
+  }
+}

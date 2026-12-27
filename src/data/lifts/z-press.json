@@ -1,0 +1,54 @@
+{
+  "name": "Z press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper back"
+  ],
+  "setup": "Sitting on the floor, legs straight",
+  "steps": [
+    "Sit on the floor in a rack with your legs straight and apart.",
+    "Hold the bar at your collarbones and sit tall.",
+    "Press overhead without leaning back.",
+    "Lower to your collarbones."
+  ],
+  "cue": "Start with an empty bar. There is no back support, so your stomach works hard.",
+  "variations": [
+    "Dumbbells",
+    "Kettlebells",
+    "Landmine"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 170],
+      "lean": 0,
+      "arm": {
+        "swing": [62, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [151, 172] },
+      "toe": -80
+    },
+    "finish": {
+      "hip": [78, 170],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [151, 172] },
+      "toe": -80
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

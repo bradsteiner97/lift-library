@@ -1,0 +1,55 @@
+{
+  "name": "Sledgehammer swing",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Back",
+    "Shoulders",
+    "Forearms"
+  ],
+  "setup": "Sledgehammer and a tire",
+  "steps": [
+    "Stand facing a tire with the hammer in both hands.",
+    "Lift it over one shoulder and let your top hand slide up the handle.",
+    "Swing down hard and slide your hands together.",
+    "Switch sides."
+  ],
+  "cue": "Let the hammer bounce. Do not try to stop it with your arms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 104],
+      "lean": -4,
+      "arm": { "swing": [-70, -110] },
+      "leg": { "to": [56, 174] },
+      "leg2": { "to": [94, 174] }
+    },
+    "finish": {
+      "hip": [70, 112],
+      "lean": 44,
+      "arm": { "swing": [48, 38] },
+      "leg": { "to": [56, 174] },
+      "leg2": { "to": [94, 174] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 7
+      },
+      {
+        "type": "box",
+        "x": 130,
+        "y": 152,
+        "w": 56,
+        "h": 28
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, -6]
+  }
+}

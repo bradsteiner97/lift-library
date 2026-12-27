@@ -1,0 +1,55 @@
+{
+  "name": "Band face pull",
+  "group": "Shoulders",
+  "equipment": "Bands",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Band fixed at face height",
+  "steps": [
+    "Fix a band at face height and hold it with both hands.",
+    "Pull it toward your forehead with your elbows high.",
+    "Spread your hands apart at the end, then return slowly."
+  ],
+  "cue": "Finish with your hands above your elbows.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 102],
+      "lean": -3,
+      "arm": { "swing": [-10, -8] },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "finish": {
+      "hip": [70, 102],
+      "lean": -5,
+      "arm": {
+        "swing": [-4, -140],
+        "scale": [0.6, 0.9]
+      },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [176, 38],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -16]
+  }
+}

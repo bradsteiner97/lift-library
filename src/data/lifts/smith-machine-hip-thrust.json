@@ -1,0 +1,65 @@
+{
+  "name": "Smith machine hip thrust",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Quads"
+  ],
+  "setup": "Bench beside a Smith machine",
+  "steps": [
+    "Set a bench beside the bar and sit against it with the padded bar over your hips.",
+    "Unhook the bar and lower your hips.",
+    "Drive up until your body is level.",
+    "Squeeze, then lower."
+  ],
+  "cue": "Quicker to set up than a barbell, and the bar cannot roll.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [106, 180],
+          [106, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      },
+      {
+        "type": "barbell",
+        "at": "hips",
+        "plate": 20
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

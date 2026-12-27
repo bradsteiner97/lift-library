@@ -1,0 +1,82 @@
+{
+  "name": "Seated leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Horizontal leg press machine",
+  "steps": [
+    "Sit with your back flat and your feet shoulder width apart on the plate.",
+    "Push until your legs are almost straight.",
+    "Bend your knees slowly until they reach about 90 degrees."
+  ],
+  "cue": "Push through your whole foot and never lock your knees hard.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 136],
+      "lean": -18,
+      "arm": {
+        "swing": [86, 40],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "to": [116, 128] },
+      "toe": -90
+    },
+    "finish": {
+      "hip": [66, 136],
+      "lean": -18,
+      "arm": {
+        "swing": [86, 40],
+        "scale": [0.9, 0.7]
+      },
+      "leg": { "to": [136, 128] },
+      "toe": -90
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [52, 149],
+        "to": [86, 149]
+      },
+      {
+        "type": "pad",
+        "from": [54, 140],
+        "to": [38, 82]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [68, 153],
+          [68, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [40, 180],
+          [186, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [176, 180],
+          [176, 90]
+        ]
+      },
+      {
+        "type": "platform",
+        "angle": 90,
+        "len": 44
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [0, -22]
+  }
+}

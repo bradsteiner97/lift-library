@@ -1,0 +1,62 @@
+{
+  "name": "Bodyweight bar curl",
+  "group": "Biceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms",
+    "Abs"
+  ],
+  "setup": "Bar in a rack at waist height",
+  "steps": [
+    "Hold a fixed bar with your palms up and lean back under it with straight arms.",
+    "Bend your elbows and bring your forehead to the bar.",
+    "Lower slowly."
+  ],
+  "cue": "Raise the bar to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [102, 142],
+      "lean": -58,
+      "arm": { "to": [76, 72] },
+      "leg": { "to": [168, 174] },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [106, 134],
+      "lean": -46,
+      "arm": {
+        "to": [76, 72],
+        "mid": [96, 82]
+      },
+      "leg": { "to": [168, 174] },
+      "toe": -60
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [76, 70]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [50, 20]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 70],
+          [74, 70]
+        ],
+        "thin": true
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-22, -6]
+  }
+}

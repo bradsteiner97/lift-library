@@ -1,0 +1,82 @@
+{
+  "name": "Seated cable chest press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Bench with back support, pulleys behind you",
+  "steps": [
+    "Set an upright bench between two pulleys at chest height, facing away from them.",
+    "Hold the handles beside your chest.",
+    "Press forward until your arms are straight.",
+    "Return until you feel a stretch."
+  ],
+  "cue": "Keep your back on the pad so your chest does the work.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [100, -2],
+        "scale": [0.7, 1]
+      },
+      "leg": { "to": [126, 174] }
+    },
+    "finish": {
+      "hip": [92, 131],
+      "lean": 0,
+      "arm": { "swing": [4, 0] },
+      "leg": { "to": [126, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [78, 144],
+        "to": [108, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 148],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [74, 180],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [77, 134],
+        "to": [77, 80]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [16, 180],
+          [16, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 16
+      },
+      {
+        "type": "cable",
+        "from": [26, 88],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [4, -14]
+  }
+}

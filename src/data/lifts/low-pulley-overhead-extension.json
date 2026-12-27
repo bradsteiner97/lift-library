@@ -1,0 +1,55 @@
+{
+  "name": "Low-pulley overhead extension",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Low pulley behind you, rope",
+  "steps": [
+    "Face away from a low pulley and hold the rope behind your head.",
+    "Straighten your arms toward the ceiling.",
+    "Bend your elbows slowly until you feel a stretch."
+  ],
+  "cue": "Keep your ribs down so your back does not arch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 102],
+      "lean": 4,
+      "arm": { "swing": [-76, 128] },
+      "leg": { "to": [120, 174] },
+      "leg2": { "to": [87, 174] }
+    },
+    "finish": {
+      "hip": [104, 102],
+      "lean": 4,
+      "arm": { "swing": [-80, -88] },
+      "leg": { "to": [120, 174] },
+      "leg2": { "to": [87, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [30, 168],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [-14, -4]
+  }
+}

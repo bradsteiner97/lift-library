@@ -1,0 +1,50 @@
+{
+  "name": "Atlas stone lift",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "glutes",
+    "hams",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps",
+    "Quads"
+  ],
+  "setup": "Round stone or heavy ball",
+  "steps": [
+    "Stand over the stone with your feet wide and wrap your arms around it.",
+    "Lift it to your lap and sit back.",
+    "Hug it to your chest and drive your hips forward.",
+    "Stand tall, then lower it."
+  ],
+  "cue": "Your back rounds a little here, so build up slowly with a light stone.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 132],
+      "lean": 70,
+      "arm": { "to": [112, 160] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [94, 103],
+      "lean": -6,
+      "arm": {
+        "swing": [56, 4],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 17
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [30, 0]
+  }
+}

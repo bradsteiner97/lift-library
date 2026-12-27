@@ -1,0 +1,65 @@
+{
+  "name": "Hip thrust machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Quads"
+  ],
+  "setup": "Hip thrust or glute drive machine",
+  "steps": [
+    "Sit with your back on the pad and fasten the belt across your hips.",
+    "Place your feet flat, about shoulder width apart.",
+    "Push your hips up until your body is level.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your chin down and your ribs tucked.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      },
+      {
+        "type": "frame",
+        "points": [
+          [184, 180],
+          [184, 120]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [184, 126],
+        "to": "hips",
+        "pad": true
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

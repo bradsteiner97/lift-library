@@ -1,0 +1,77 @@
+{
+  "name": "Incline overhead dumbbell extension",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Incline bench, two dumbbells",
+  "steps": [
+    "Lie back on an incline bench with the dumbbells overhead.",
+    "Bend your elbows to lower them beside your head.",
+    "Straighten your arms."
+  ],
+  "cue": "Do not let your elbows spread apart.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-108, 152] }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-104, -98] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [-16, -6]
+  }
+}

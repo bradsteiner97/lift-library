@@ -1,0 +1,48 @@
+{
+  "name": "Alternating dumbbell curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold a dumbbell in each hand at your sides.",
+    "Curl one arm and turn your palm up as you lift.",
+    "Lower it as you curl the other arm."
+  ],
+  "cue": "Finish each rep with your little finger turned toward the ceiling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] },
+      "arm2": { "swing": [84, -45] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] },
+      "arm2": { "swing": [86, 80] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

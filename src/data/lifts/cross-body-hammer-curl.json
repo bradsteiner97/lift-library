@@ -1,0 +1,55 @@
+{
+  "name": "Cross-body hammer curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Hold the dumbbells at your sides with your palms facing in.",
+    "Curl one across your body toward the opposite shoulder.",
+    "Lower it and switch arms."
+  ],
+  "cue": "Keep your elbow still. Only your forearm crosses your body.",
+  "aka": [
+    "Pinwheel curl"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, 90] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [84, -128],
+        "scale": [1, 0.9]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [96, 90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 90
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [8, -12]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Pin press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Bench inside a power rack",
+  "steps": [
+    "Set the safety pins so the bar rests just above your chest.",
+    "Lie down, get tight and press the bar off the pins from a dead stop.",
+    "Lower it back to the pins and let it settle before the next rep."
+  ],
+  "cue": "Do not bounce the bar off the pins.",
+  "aka": [
+    "Dead press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [10, -90],
+        "scale": [0.8, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [44, 103],
+          [112, 103]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 180],
+          [112, 40]
+        ]
+      }
+    ]
+  }
+}

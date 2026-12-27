@@ -1,0 +1,63 @@
+{
+  "name": "Cross-body cable extension",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Two high pulleys, cables crossed, seen from the front",
+  "steps": [
+    "Hold the left cable in your right hand and the right cable in your left, with your elbows bent.",
+    "Straighten your arms down and out to your sides.",
+    "Bend your elbows slowly back to the start."
+  ],
+  "cue": "The cables line up with your triceps when your elbows point slightly out.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [60, -164],
+        "scale": [1, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [62, 58] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [16, 30],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [184, 30],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [16, 0]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Kettlebell deadlift",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Quads"
+  ],
+  "setup": "One kettlebell between your feet",
+  "steps": [
+    "Stand over the kettlebell with your feet hip width apart.",
+    "Push your hips back and hold the handle with both hands.",
+    "Drive your hips forward to stand tall.",
+    "Lower it to the same spot."
+  ],
+  "cue": "A good first deadlift, because the weight stays under your body.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 122],
+      "lean": 66,
+      "arm": { "to": [100, 152] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": 0,
+      "arm": { "to": [102, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

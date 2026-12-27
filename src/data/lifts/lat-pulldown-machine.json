@@ -1,0 +1,81 @@
+{
+  "name": "Lat pulldown machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Plate-loaded pulldown machine",
+  "steps": [
+    "Sit with your thighs under the pads and hold the handles overhead.",
+    "Pull down until your hands are level with your shoulders.",
+    "Return slowly until your arms are straight."
+  ],
+  "cue": "Think about putting your elbows in your back pockets.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 131],
+      "lean": -2,
+      "arm": { "to": [102, 38] },
+      "leg": { "to": [122, 174] }
+    },
+    "finish": {
+      "hip": [88, 131],
+      "lean": -6,
+      "arm": {
+        "swing": [100, -58],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [122, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [74, 144],
+        "to": [104, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [88, 148],
+          [88, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 180],
+          [106, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 12]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [172, 20],
+        "to": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 116],
+          [172, 116]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [112, 119]
+      }
+    ],
+    "pathOffset": [16, 0]
+  }
+}

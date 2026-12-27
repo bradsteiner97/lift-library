@@ -1,0 +1,56 @@
+{
+  "name": "Archer push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "On the floor, seen from the front",
+  "steps": [
+    "Start in a push-up position with your hands very wide.",
+    "Lower your chest toward one hand while the other arm stays straight.",
+    "Push back to the middle.",
+    "Lower toward the other side."
+  ],
+  "cue": "A good step toward a one-arm push-up.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 168],
+      "lean": 0,
+      "torso": 0.8,
+      "arm": { "to": [144, 176] },
+      "arm2": { "to": [56, 176] },
+      "leg": {
+        "to": [110, 176],
+        "mid": [108, 170]
+      }
+    },
+    "finish": {
+      "hip": [112, 172],
+      "lean": 0,
+      "torso": 0.6,
+      "arm": {
+        "to": [144, 176],
+        "mid": [150, 152]
+      },
+      "arm2": { "to": [56, 176] },
+      "leg": {
+        "to": [110, 176],
+        "mid": [112, 174]
+      },
+      "leg2": {
+        "to": [92, 176],
+        "mid": [100, 174]
+      }
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [0, -34]
+  }
+}

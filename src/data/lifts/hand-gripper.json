@@ -1,0 +1,33 @@
+{
+  "name": "Hand gripper",
+  "group": "Biceps",
+  "equipment": "Other",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Spring gripper or grip machine",
+  "steps": [
+    "Hold the gripper in one hand with your arm at your side or in front of you.",
+    "Squeeze until the handles touch.",
+    "Open your hand slowly."
+  ],
+  "cue": "Hold each squeeze for one second.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [70, -10] },
+      "leg": { "to": [92, 175] },
+      "arm2": { "swing": [98, 92] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 7
+      }
+    ]
+  }
+}

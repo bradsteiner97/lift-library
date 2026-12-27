@@ -1,0 +1,92 @@
+{
+  "name": "Torso rotation machine",
+  "group": "Abs",
+  "equipment": "Machine",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Seated rotation machine, seen from the front",
+  "steps": [
+    "Sit tall with your chest or arms against the pads.",
+    "Turn your upper body to one side with control.",
+    "Return slowly, finish the set and switch sides."
+  ],
+  "cue": "Use a light weight and never jerk it.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [140, 40],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      },
+      "torso": 1,
+      "arm2": {
+        "swing": [176, 60],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [4, 120],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      },
+      "torso": 1,
+      "arm2": {
+        "swing": [40, 140],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [56, 40],
+          [100, 40]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [100, 40],
+        "to": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [6, 16]
+  }
+}

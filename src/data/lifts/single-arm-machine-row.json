@@ -1,0 +1,94 @@
+{
+  "name": "Single-arm machine row",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Row machine with separate arms",
+  "steps": [
+    "Set up as for a normal machine row and hold one handle.",
+    "Pull your elbow back past your side.",
+    "Return slowly, finish the set and switch sides."
+  ],
+  "cue": "Hold the chest pad with your free hand so you do not twist.",
+  "aka": [
+    "Iso-lateral row"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": { "swing": [22, 8] },
+      "leg": { "to": [102, 174] },
+      "arm2": {
+        "swing": [60, 10],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": {
+        "swing": [142, 4],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [102, 174] },
+      "arm2": {
+        "swing": [60, 10],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "pad",
+        "from": [88, 122],
+        "to": [88, 92]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 108],
+          [150, 108]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [150, 180],
+          [150, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [168, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 60],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

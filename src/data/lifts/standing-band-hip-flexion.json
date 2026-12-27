@@ -1,0 +1,46 @@
+{
+  "name": "Standing band hip flexion",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Abs"
+  ],
+  "setup": "Loop band around your feet",
+  "steps": [
+    "Stand tall with a loop band around both feet.",
+    "Drive one knee up to hip height.",
+    "Pause, then lower slowly.",
+    "Switch sides."
+  ],
+  "cue": "Stand tall and hold a wall if you need to.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 102],
+      "lean": 0,
+      "arm": { "swing": [100, 60] },
+      "leg": { "to": [94, 174] },
+      "leg2": { "to": [90, 175] }
+    },
+    "finish": {
+      "hip": [92, 102],
+      "lean": 0,
+      "arm": { "swing": [100, 60] },
+      "leg": { "swing": [-4, 92] },
+      "leg2": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot2",
+        "to": "foot"
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [12, 8]
+  }
+}

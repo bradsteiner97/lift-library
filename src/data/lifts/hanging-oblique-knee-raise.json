@@ -1,0 +1,67 @@
+{
+  "name": "Hanging oblique knee raise",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar, seen from the front",
+  "steps": [
+    "Hang from the bar with straight arms.",
+    "Lift your knees up and to one side.",
+    "Lower slowly, then lift to the other side."
+  ],
+  "cue": "Bring your hip toward your ribs instead of only swinging your knees.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 95],
+      "lean": 0,
+      "arm": { "to": [126, 5] },
+      "leg": { "swing": [88, 92] }
+    },
+    "finish": {
+      "hip": [96, 93],
+      "lean": 8,
+      "arm": { "to": [126, 5] },
+      "arm2": { "to": [74, 5] },
+      "leg": {
+        "to": [134, 116],
+        "mid": [132, 80]
+      },
+      "leg2": {
+        "to": [122, 120],
+        "mid": [116, 84]
+      }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "foot",
+    "pathOffset": [14, 0]
+  }
+}

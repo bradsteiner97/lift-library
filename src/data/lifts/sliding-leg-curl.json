@@ -1,0 +1,41 @@
+{
+  "name": "Sliding leg curl",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Heels on sliders or a towel",
+  "steps": [
+    "Lie on your back with your heels on sliders and lift your hips.",
+    "Slide your feet away until your legs are nearly straight.",
+    "Pull them back in without dropping your hips."
+  ],
+  "cue": "Start with the sliding-out half only.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 150],
+      "lean": -116,
+      "look": 22,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [124, 174] },
+      "toe": -10
+    },
+    "finish": {
+      "hip": [88, 162],
+      "lean": -100,
+      "look": 10,
+      "arm": { "swing": [8, 2] },
+      "leg": { "to": [158, 174] },
+      "toe": -30
+    },
+    "gear": [],
+    "track": "foot",
+    "pathOffset": [0, -16]
+  }
+}

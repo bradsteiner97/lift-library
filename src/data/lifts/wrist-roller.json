@@ -1,0 +1,40 @@
+{
+  "name": "Wrist roller",
+  "group": "Biceps",
+  "equipment": "Other",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Stick with a weight on a rope",
+  "steps": [
+    "Hold the stick in front of you with straight arms.",
+    "Turn it with one hand and then the other to wind the weight up.",
+    "Unwind it slowly in the other direction."
+  ],
+  "cue": "Rest your arms on a rack if your shoulders tire first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [0, -2] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "cable",
+        "from": [140, 150],
+        "to": "hand",
+        "end": "none"
+      },
+      {
+        "type": "roller",
+        "at": [140, 152],
+        "r": 10
+      }
+    ]
+  }
+}

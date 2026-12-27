@@ -1,0 +1,49 @@
+{
+  "name": "Landmine hack squat",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Bar end on your shoulder, facing away from the base",
+  "steps": [
+    "Face away from the base with the end of the bar on one shoulder.",
+    "Lean back into the bar with your feet slightly in front.",
+    "Lower until your thighs are level with the floor.",
+    "Push back up."
+  ],
+  "cue": "Lean on the bar as if it were the pad of a machine.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 104],
+      "lean": -14,
+      "arm": {
+        "swing": [70, -100],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [142, 174] }
+    },
+    "finish": {
+      "hip": [120, 138],
+      "lean": -14,
+      "arm": {
+        "swing": [70, -100],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [142, 174] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [10, 176],
+        "at": "back"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [28, 0]
+  }
+}

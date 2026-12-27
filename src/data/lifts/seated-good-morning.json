@@ -1,0 +1,68 @@
+{
+  "name": "Seated good morning",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back"
+  ],
+  "setup": "Bar on your back, sitting on a bench",
+  "steps": [
+    "Sit on a bench inside a rack with the bar on your upper back.",
+    "Push your chest forward and down with a flat back.",
+    "Stop when you feel a stretch, then sit back up."
+  ],
+  "cue": "Set safety pins just below your lowest position.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 4,
+      "arm": {
+        "swing": [100, -105],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [108, 174] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 54,
+      "arm": {
+        "swing": [152, -54],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [108, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 144],
+        "to": [90, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [74, 148],
+          [74, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "back",
+    "pathOffset": [20, -22]
+  }
+}

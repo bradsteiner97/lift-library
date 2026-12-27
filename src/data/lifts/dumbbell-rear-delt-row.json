@@ -1,0 +1,46 @@
+{
+  "name": "Dumbbell rear delt row",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Bent over, elbows wide, seen from the front",
+  "steps": [
+    "Hinge forward until your chest is almost level with the floor.",
+    "Pull your elbows up and out to the sides.",
+    "Stop when your upper arms are level with your back, then lower."
+  ],
+  "cue": "Pull with your elbows wide. If they come to your sides, it becomes a normal row.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 120],
+      "lean": 0,
+      "arm": { "swing": [82, 94] },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [100, 120],
+      "lean": 0,
+      "arm": { "swing": [-8, 88] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

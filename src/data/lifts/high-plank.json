@@ -1,0 +1,33 @@
+{
+  "name": "High plank",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "setup": "Hands on the floor, arms straight",
+  "steps": [
+    "Set your hands under your shoulders with straight arms.",
+    "Make a straight line from head to heels.",
+    "Squeeze your glutes and hold for the set time."
+  ],
+  "cue": "Push the floor away so your upper back does not sink.",
+  "aka": [
+    "Push-up hold"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "to": [136, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": []
+  }
+}

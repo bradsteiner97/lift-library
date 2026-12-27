@@ -1,0 +1,60 @@
+{
+  "name": "Barbell step-up",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Knee-high box in a rack",
+  "steps": [
+    "Stand facing a box with the bar on your upper back.",
+    "Place one whole foot on the box.",
+    "Push through that foot until you stand on top.",
+    "Step down slowly."
+  ],
+  "cue": "Start with a low box and an empty bar.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 104],
+      "lean": 10,
+      "arm": {
+        "swing": [114, -80],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [118, 148] },
+      "leg2": { "to": [76, 174] }
+    },
+    "finish": {
+      "hip": [116, 76],
+      "lean": 0,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [118, 149] },
+      "leg2": { "to": [108, 146] },
+      "toe2": 20
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 96,
+        "y": 154,
+        "w": 60,
+        "h": 26
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 16
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-32, 0]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Incline bench barbell row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Chest on an incline bench",
+  "steps": [
+    "Lie face down on an incline bench with a bar on the floor below you.",
+    "Pull the bar up until it nearly touches the bench.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Use small plates so the bar has room to move.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 126],
+      "lean": 50,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [40, 172] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [78, 126],
+      "lean": 50,
+      "arm": {
+        "swing": [156, 90],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [40, 172] },
+      "toe": 50
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [78, 142],
+        "to": [126, 102]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 128],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

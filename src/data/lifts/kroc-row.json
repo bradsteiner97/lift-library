@@ -1,0 +1,59 @@
+{
+  "name": "Kroc row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Traps"
+  ],
+  "setup": "One heavy dumbbell, hand on a rack or bench",
+  "steps": [
+    "Brace one hand on a bench and stand with your feet staggered.",
+    "Row a heavy dumbbell to your hip.",
+    "Let your shoulder blade stretch at the bottom.",
+    "Do 15 to 25 reps, with a little body movement on the last ones."
+  ],
+  "cue": "Learn a strict single-arm row first. Straps help when your grip gives out.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [62, 108],
+      "lean": 60,
+      "arm": { "swing": [92, 90] },
+      "arm2": { "to": [128, 122] },
+      "leg": { "to": [44, 173] },
+      "leg2": { "to": [92, 174] }
+    },
+    "finish": {
+      "hip": [62, 108],
+      "lean": 56,
+      "arm": {
+        "swing": [204, 90],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [128, 122] },
+      "leg": { "to": [44, 173] },
+      "leg2": { "to": [92, 174] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 118,
+        "y": 126,
+        "w": 48,
+        "h": 54
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [-16, 0]
+  }
+}

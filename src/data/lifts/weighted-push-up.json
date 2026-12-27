@@ -1,0 +1,45 @@
+{
+  "name": "Weighted push-up",
+  "group": "Chest",
+  "equipment": "Other",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Weight plate on your upper back",
+  "steps": [
+    "Get into a push-up position and have someone place a plate on your upper back.",
+    "Lower slowly so the plate stays in place.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "A weighted vest works too and cannot slide off.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "to": [140, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [98, 161],
+      "lean": 84,
+      "arm": { "to": [140, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "back",
+        "r": 9
+      }
+    ],
+    "track": "shoulder"
+  }
+}

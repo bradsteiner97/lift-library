@@ -1,0 +1,53 @@
+{
+  "name": "Dumbbell deadlift",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes",
+    "hams",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Forearms"
+  ],
+  "setup": "Two dumbbells beside your feet",
+  "steps": [
+    "Stand with a dumbbell on the floor outside each foot.",
+    "Bend your hips and knees to grip them with a flat back.",
+    "Push the floor away and stand tall.",
+    "Lower them the same way."
+  ],
+  "cue": "Keep the dumbbells close to your legs the whole way.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 133],
+      "lean": 51,
+      "arm": { "to": [104, 156] },
+      "leg": { "to": [98, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": 0,
+      "arm": { "to": [98, 105] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

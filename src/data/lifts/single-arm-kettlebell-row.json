@@ -1,0 +1,49 @@
+{
+  "name": "Single-arm kettlebell row",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "One kettlebell, split stance",
+  "steps": [
+    "Stand with one foot forward and rest that forearm on your thigh.",
+    "Hinge forward and hold the kettlebell with your other hand.",
+    "Pull it to your hip.",
+    "Lower until your arm is straight."
+  ],
+  "cue": "Keep your shoulders level with the floor.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [62, 110],
+      "lean": 64,
+      "arm": { "swing": [94, 92] },
+      "arm2": { "to": [110, 122] },
+      "leg": { "to": [38, 172] },
+      "leg2": { "to": [104, 174] }
+    },
+    "finish": {
+      "hip": [62, 110],
+      "lean": 64,
+      "arm": {
+        "swing": [198, 92],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [110, 122] },
+      "leg": { "to": [38, 172] },
+      "leg2": { "to": [104, 174] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

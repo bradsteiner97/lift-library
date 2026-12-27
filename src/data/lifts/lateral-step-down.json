@@ -1,0 +1,56 @@
+{
+  "name": "Lateral step-down",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing sideways on a step, seen from the front",
+  "steps": [
+    "Stand on a step with one foot hanging off the side.",
+    "Bend your standing knee and lower until your other heel brushes the floor.",
+    "Stand back up without pushing off the floor."
+  ],
+  "cue": "Keep your knee pointing the same way as your toes.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 80],
+      "lean": 0,
+      "arm": {
+        "swing": [40, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [100, 152] },
+      "leg2": { "to": [76, 152] }
+    },
+    "finish": {
+      "hip": [90, 98],
+      "lean": 3,
+      "arm": {
+        "swing": [40, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [100, 152],
+        "mid": [112, 126]
+      },
+      "leg2": { "to": [66, 168] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 86,
+        "y": 157,
+        "w": 60,
+        "h": 23
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [44, 0]
+  }
+}

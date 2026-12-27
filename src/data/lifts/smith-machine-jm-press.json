@@ -1,0 +1,71 @@
+{
+  "name": "Smith machine JM press",
+  "group": "Triceps",
+  "equipment": "Smith machine",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest"
+  ],
+  "setup": "Flat bench in a Smith machine",
+  "steps": [
+    "Set the bench so the bar comes down over your chin.",
+    "Lower the bar with your elbows pointing up and forward.",
+    "Press back up to straight arms."
+  ],
+  "cue": "The fixed track makes this version easier to learn.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "to": [68, 92],
+        "mid": [88, 101]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "to": [68, 70] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [68, 180],
+          [68, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [26, 0]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Kettlebell floor press",
+  "group": "Chest",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Lying on the floor, one or two kettlebells",
+  "steps": [
+    "Lie on the floor with a kettlebell resting on the back of each forearm.",
+    "Press up until your arms are straight.",
+    "Lower until your upper arms touch the floor."
+  ],
+  "cue": "Roll onto your side to pick the kettlebells up and put them down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": {
+        "swing": [12, -90],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -40
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": -40
+      }
+    ]
+  }
+}

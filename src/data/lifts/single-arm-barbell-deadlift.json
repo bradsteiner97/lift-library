@@ -1,0 +1,46 @@
+{
+  "name": "Single-arm barbell deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "forearms",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "setup": "Light barbell, one hand",
+  "steps": [
+    "Stand over the bar and hold it exactly in the middle with one hand.",
+    "Flatten your back and push the floor away.",
+    "Stand tall without twisting.",
+    "Lower slowly."
+  ],
+  "cue": "The bar will tip if your hand is off center. Start very light.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 175] },
+      "arm2": { "to": [98, 132] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] },
+      "arm2": { "swing": [110, 80] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

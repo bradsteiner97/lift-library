@@ -1,0 +1,42 @@
+{
+  "name": "Behind-the-back shrug",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Barbell held behind you, seen from behind",
+  "steps": [
+    "Stand with the bar behind your thighs and your palms facing back.",
+    "Lift your shoulders straight up.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Take it from a rack or Smith machine so you do not have to pick it up from the floor.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

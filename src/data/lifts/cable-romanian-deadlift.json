@@ -1,0 +1,55 @@
+{
+  "name": "Cable Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Low pulley, straight bar",
+  "steps": [
+    "Stand facing a low pulley, a step or two back.",
+    "Push your hips back and let the bar travel toward the pulley.",
+    "Stand tall and squeeze your glutes."
+  ],
+  "cue": "The cable pulls you forward, so sit back into your heels.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 101.8],
+      "lean": -1,
+      "arm": { "to": [90, 104] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [50, 110],
+      "lean": 70,
+      "arm": { "swing": [76, 72] },
+      "leg": { "to": [76, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 180
+      },
+      {
+        "type": "cable",
+        "from": [168, 168],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, -10]
+  }
+}

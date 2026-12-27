@@ -1,0 +1,52 @@
+{
+  "name": "Jefferson squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes",
+    "adductors"
+  ],
+  "alsoWorks": [
+    "Forearms",
+    "Abs"
+  ],
+  "setup": "Standing over the bar, seen from the front",
+  "steps": [
+    "Stand over the bar with one foot on each side of it.",
+    "Hold it with one hand in front and one behind.",
+    "Lower with an upright chest until the plates touch the floor.",
+    "Stand up tall."
+  ],
+  "cue": "Switch which foot is in front after each set.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 107],
+      "lean": 0,
+      "arm": { "to": [114, 112] },
+      "arm2": { "to": [86, 112] },
+      "leg": { "to": [132, 174] }
+    },
+    "finish": {
+      "hip": [100, 134],
+      "torso": 0.7,
+      "lean": 0,
+      "arm": { "to": [114, 152] },
+      "arm2": { "to": [86, 152] },
+      "leg": {
+        "to": [136, 174],
+        "mid": [142, 144]
+      }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 20,
+        "layer": "back"
+      }
+    ],
+    "pathOffset": [-48, 0]
+  }
+}

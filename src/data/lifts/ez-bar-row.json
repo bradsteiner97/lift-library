@@ -1,0 +1,45 @@
+{
+  "name": "EZ bar row",
+  "group": "Back",
+  "equipment": "EZ bar",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Standing, bent over",
+  "steps": [
+    "Hold the bar on its angled grips and push your hips back.",
+    "Pull the bar to your stomach.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "The angled grip takes strain off your wrists.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [98, 96] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [192, 86],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 14
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

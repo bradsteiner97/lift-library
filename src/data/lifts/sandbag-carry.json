@@ -1,0 +1,67 @@
+{
+  "name": "Sandbag carry",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Sandbag or heavy ball hugged to your chest",
+  "steps": [
+    "Pick up a sandbag and hug it to your chest.",
+    "Stand tall and walk with short, steady steps.",
+    "Set it down with a flat back."
+  ],
+  "cue": "Squeeze it tight. A loose bag pulls you forward.",
+  "aka": [
+    "Bear hug carry"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 103],
+      "lean": 2,
+      "leg": { "to": [114, 174] },
+      "leg2": { "to": [74, 170] },
+      "toe2": 35,
+      "arm": {
+        "swing": [56, 4],
+        "scale": [0.9, 0.9]
+      },
+      "arm2": {
+        "swing": [56, 4],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 103],
+      "lean": 2,
+      "leg": { "to": [78, 170] },
+      "toe": 35,
+      "leg2": { "to": [120, 174] },
+      "toe2": 0,
+      "arm": {
+        "swing": [56, 4],
+        "scale": [0.9, 0.9]
+      },
+      "arm2": {
+        "swing": [56, 4],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 15
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -22]
+  }
+}

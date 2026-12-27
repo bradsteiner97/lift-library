@@ -1,0 +1,63 @@
+{
+  "name": "Toes to bar",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Forearms",
+    "Back"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar with straight arms.",
+    "Lift your straight legs until your toes touch the bar.",
+    "Lower slowly without swinging."
+  ],
+  "cue": "Push down on the bar with straight arms to help lift your hips.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [73.4, 101.6],
+      "lean": 2,
+      "arm": { "to": [75, 6] },
+      "arm2": { "to": [77, 6] },
+      "leg": { "swing": [92, 92] },
+      "toe": 55
+    },
+    "finish": {
+      "hip": [90, 88],
+      "lean": -28,
+      "arm": { "to": [75, 6] },
+      "arm2": { "to": [77, 6] },
+      "leg": { "swing": [-84, -88] },
+      "toe": -130
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [75, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [75, 1],
+          [20, 1],
+          [20, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [6, 190],
+          [42, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "foot",
+    "pathOffset": [10, 8]
+  }
+}

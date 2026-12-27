@@ -1,0 +1,66 @@
+{
+  "name": "Vertical leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "glutes",
+    "hams",
+    "quads"
+  ],
+  "alsoWorks": [],
+  "setup": "Vertical leg press machine",
+  "steps": [
+    "Lie on your back under the platform with your feet flat against it.",
+    "Push until your legs are almost straight.",
+    "Lower slowly until your thighs are close to your stomach."
+  ],
+  "cue": "Use the safety stops and keep your hips on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 166],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "to": [112, 118] },
+      "toe": -180
+    },
+    "finish": {
+      "hip": [112, 166],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "to": [112, 96] },
+      "toe": -180
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [50, 178],
+        "to": [122, 178],
+        "thick": 5
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 176],
+          [84, 40]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [140, 176],
+          [140, 40]
+        ],
+        "thin": true
+      },
+      {
+        "type": "platform",
+        "angle": 0,
+        "len": 58
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [42, 0]
+  }
+}

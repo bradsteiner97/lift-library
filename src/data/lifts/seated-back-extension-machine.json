@@ -1,0 +1,66 @@
+{
+  "name": "Seated back extension machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "lower-back"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated machine with a back roller",
+  "steps": [
+    "Sit with the roller across your upper back and your feet on the plate.",
+    "Push back until your body is in line with your thighs or slightly past upright.",
+    "Return slowly."
+  ],
+  "cue": "Move at the hips and keep your stomach tight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 131],
+      "lean": 34,
+      "arm": {
+        "swing": [100, -20],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [126, 172] }
+    },
+    "finish": {
+      "hip": [90, 131],
+      "lean": -18,
+      "arm": {
+        "swing": [60, -50],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [126, 172] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [76, 144],
+        "to": [106, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 148],
+          [90, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [72, 180],
+          [108, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [90, 140],
+        "to": "back",
+        "pad": true
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-14, -6]
+  }
+}

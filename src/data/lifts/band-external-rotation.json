@@ -1,0 +1,55 @@
+{
+  "name": "Band external rotation",
+  "group": "Shoulders",
+  "equipment": "Bands",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Rotator cuff"
+  ],
+  "setup": "Band at elbow height, seen from the front",
+  "steps": [
+    "Fix a band at elbow height and stand sideways to it.",
+    "Hold it in your far hand with your elbow bent and tucked at your side.",
+    "Turn your forearm outward.",
+    "Return slowly."
+  ],
+  "cue": "Slow and light. This is a small muscle.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [84, 170],
+        "scale": [1, 0.8]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, 2] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [22, 86],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, 20],
+    "oneSide": true
+  }
+}

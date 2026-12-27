@@ -1,0 +1,53 @@
+{
+  "name": "Landmine floor press",
+  "group": "Chest",
+  "equipment": "Landmine",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Lying beside a loaded landmine bar",
+  "steps": [
+    "Lie on the floor with the end of the bar beside your shoulder.",
+    "Hold the end of the bar with your forearm upright.",
+    "Press up until your arm is straight.",
+    "Lower until your upper arm touches the floor."
+  ],
+  "cue": "Keep both shoulder blades flat on the floor.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": {
+        "swing": [12, -90],
+        "scale": [0.7, 1]
+      },
+      "arm2": { "swing": [20, 10] }
+    },
+    "finish": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": { "swing": [-88, -90] },
+      "arm2": { "swing": [20, 10] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [188, 176]
+      }
+    ],
+    "pathOffset": [-16, 0]
+  }
+}

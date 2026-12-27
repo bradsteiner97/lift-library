@@ -1,0 +1,49 @@
+{
+  "name": "Sandbag shouldering",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Sandbag",
+  "steps": [
+    "Stand over the bag and hug it with a flat back.",
+    "Stand up and pull it to your lap.",
+    "Drive your hips forward and roll it onto one shoulder.",
+    "Drop it and switch sides."
+  ],
+  "cue": "Use your hips to throw it up, not your arms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 132],
+      "lean": 70,
+      "arm": { "to": [112, 160] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [94, 102],
+      "lean": -4,
+      "arm": {
+        "swing": [20, -120],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 14
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

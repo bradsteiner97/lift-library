@@ -1,0 +1,56 @@
+{
+  "name": "Pelican curl",
+  "group": "Biceps",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Chest"
+  ],
+  "setup": "Rings set low",
+  "steps": [
+    "Hold the rings in front of you with bent arms.",
+    "Lean forward and let your arms open straight out behind you.",
+    "Pull yourself back up with your biceps."
+  ],
+  "cue": "Very advanced. Keep your feet close to take some of your weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 118],
+      "lean": 24,
+      "arm": {
+        "to": [132, 86],
+        "mid": [122, 104]
+      },
+      "leg": { "to": [56, 172] },
+      "toe": 40
+    },
+    "finish": {
+      "hip": [106, 136],
+      "lean": 62,
+      "arm": { "to": [98, 102] },
+      "leg": { "to": [56, 172] },
+      "toe": 55
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [70, -2],
+          [150, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [112, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [18, 0]
+  }
+}

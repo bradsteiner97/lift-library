@@ -1,0 +1,56 @@
+{
+  "name": "Dumbbell thruster",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "delts",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Dumbbells at your shoulders",
+  "steps": [
+    "Hold the dumbbells at your shoulders and squat down.",
+    "Stand up hard.",
+    "Use that speed to press them overhead.",
+    "Lower them to your shoulders as you squat again."
+  ],
+  "cue": "Breathe out at the top of every rep.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 142],
+      "lean": 24,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [30, -120],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "leg": { "to": [96, 175] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

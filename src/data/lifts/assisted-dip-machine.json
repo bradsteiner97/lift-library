@@ -1,0 +1,60 @@
+{
+  "name": "Assisted dip machine",
+  "group": "Triceps",
+  "equipment": "Machine",
+  "muscles": [
+    "triceps",
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Assisted dip and pull-up machine",
+  "steps": [
+    "Set the helper weight and kneel on the pad.",
+    "Start with straight arms.",
+    "Lower until your elbows are at 90 degrees.",
+    "Push back up."
+  ],
+  "cue": "More helper weight makes it easier. Reduce it over time.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101],
+      "lean": 3,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [88, 170] }
+    },
+    "finish": {
+      "hip": [88, 122],
+      "lean": 8,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [86, 170] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [60, 109],
+          [160, 109]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [160, 190],
+          [160, 40]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [160, 150],
+        "to": "knee",
+        "pad": true
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [24, 0]
+  }
+}

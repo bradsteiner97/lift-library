@@ -1,0 +1,75 @@
+{
+  "name": "Pendulum squat",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Pendulum squat machine",
+  "steps": [
+    "Put your shoulders under the pads and your back on the pad.",
+    "Release the safety and lower slowly along the arc.",
+    "Go as deep as you can with your back flat.",
+    "Push back up."
+  ],
+  "cue": "Lower for about three seconds. The arc is hardest at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 100],
+      "lean": -14,
+      "arm": {
+        "swing": [100, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [132, 168] },
+      "toe": -8
+    },
+    "finish": {
+      "hip": [98, 136],
+      "lean": -28,
+      "arm": {
+        "swing": [100, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [132, 168] },
+      "toe": -8
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [26, 180],
+          [26, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [16, 180],
+          [170, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [124, 176],
+        "to": [162, 172],
+        "thick": 6
+      },
+      {
+        "type": "lever",
+        "pivot": [26, 34],
+        "to": "shoulder",
+        "pad": true
+      },
+      {
+        "type": "sled"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [24, -10]
+  }
+}

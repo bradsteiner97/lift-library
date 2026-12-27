@@ -1,0 +1,49 @@
+{
+  "name": "Wall walk",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "delts",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper chest"
+  ],
+  "setup": "Feet on a wall",
+  "steps": [
+    "Start in a push-up position with your feet against a wall.",
+    "Walk your feet up the wall as you walk your hands toward it.",
+    "Stop when your body is nearly upright.",
+    "Walk back down slowly."
+  ],
+  "cue": "Go only as high as you can control on the way down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 142],
+      "lean": 70,
+      "arm": { "to": [134, 176] },
+      "leg": { "to": [22, 166] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [36, 86],
+      "lean": 158,
+      "arm": { "to": [58, 177] },
+      "leg": { "to": [18, 14] },
+      "toe": -120
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [12, 180],
+          [12, -4]
+        ]
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [8, -10]
+  }
+}

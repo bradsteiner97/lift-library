@@ -1,0 +1,57 @@
+{
+  "name": "Cable upright row",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Low pulley, straight bar",
+  "steps": [
+    "Stand facing a low pulley and hold the bar in front of your thighs.",
+    "Pull your elbows up and out, with the bar close to your body.",
+    "Stop at shoulder height, then lower slowly."
+  ],
+  "cue": "Use a grip wider than your shoulders.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 0,
+      "arm": { "swing": [78, 84] },
+      "leg": { "to": [86, 175] }
+    },
+    "finish": {
+      "hip": [86, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [-10, 84],
+        "scale": [0.7, 0.9]
+      },
+      "leg": { "to": [86, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 168
+      },
+      {
+        "type": "cable",
+        "from": [140, 170],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [16, 0]
+  }
+}

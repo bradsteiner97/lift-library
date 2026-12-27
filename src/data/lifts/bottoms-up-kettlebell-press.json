@@ -1,0 +1,53 @@
+{
+  "name": "Bottoms-up kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "One light kettlebell held upside down",
+  "steps": [
+    "Clean a kettlebell to your shoulder with the bell pointing at the ceiling.",
+    "Grip hard and balance it above your fist.",
+    "Press up slowly.",
+    "Lower without letting it tip."
+  ],
+  "cue": "Use about half of your normal weight and keep your forearm upright.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [75, -86],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [-80, -89],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -90
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [20, 0]
+  }
+}

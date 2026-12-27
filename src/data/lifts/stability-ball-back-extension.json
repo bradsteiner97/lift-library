@@ -1,0 +1,51 @@
+{
+  "name": "Stability ball back extension",
+  "group": "Back",
+  "equipment": "Other",
+  "muscles": [
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Hips on a stability ball",
+  "steps": [
+    "Lie with your hips on the ball and your feet braced against a wall.",
+    "Let your upper body curl over the ball.",
+    "Lift until your body is straight."
+  ],
+  "cue": "Hold a light weight at your chest when this gets easy.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 126],
+      "lean": 112,
+      "bend": 30,
+      "arm": {
+        "swing": [110, 10],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [30, 168] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [92, 126],
+      "lean": 60,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [30, 168] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [100, 156],
+        "r": 24
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [14, 0]
+  }
+}

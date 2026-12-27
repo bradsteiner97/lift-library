@@ -1,0 +1,47 @@
+{
+  "name": "Wall push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Standing at a wall",
+  "steps": [
+    "Stand at arm’s length from a wall with your hands on it at chest height.",
+    "Bend your elbows and bring your chest to the wall.",
+    "Push back until your arms are straight."
+  ],
+  "cue": "The easiest push-up. Step farther back to make it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 110],
+      "lean": 20,
+      "arm": { "to": [168, 74] },
+      "leg": { "to": [76, 174] },
+      "toe": 14
+    },
+    "finish": {
+      "hip": [118, 112],
+      "lean": 30,
+      "arm": { "to": [168, 74] },
+      "leg": { "to": [76, 174] },
+      "toe": 24
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [174, 180],
+          [174, 10]
+        ]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-8, -16]
+  }
+}

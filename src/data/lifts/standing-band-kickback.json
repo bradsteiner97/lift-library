@@ -1,0 +1,52 @@
+{
+  "name": "Standing band kickback",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Loop band around your ankles",
+  "steps": [
+    "Stand tall with a loop band around your ankles and hold a wall or rack.",
+    "Push one leg straight back.",
+    "Squeeze your glute, then return slowly."
+  ],
+  "cue": "Your leg only goes back as far as your back stays still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 102],
+      "lean": 8,
+      "arm": { "swing": [30, 0] },
+      "leg": { "to": [92, 172] },
+      "leg2": { "to": [100, 175] }
+    },
+    "finish": {
+      "hip": [96, 102],
+      "lean": 12,
+      "arm": { "swing": [30, 0] },
+      "leg": { "to": [52, 158] },
+      "toe": 30,
+      "leg2": { "to": [100, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot2",
+        "to": "foot"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [152, 180],
+          [152, 40]
+        ]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-6, -16]
+  }
+}

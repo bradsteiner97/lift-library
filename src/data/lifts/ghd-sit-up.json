@@ -1,0 +1,87 @@
+{
+  "name": "GHD sit-up",
+  "group": "Abs",
+  "equipment": "Machine",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Quads"
+  ],
+  "setup": "Glute-ham bench, facing up",
+  "steps": [
+    "Sit on the pad with your feet locked under the rollers.",
+    "Lean back slowly until your body is level or slightly lower.",
+    "Straighten your knees hard as you sit back up."
+  ],
+  "cue": "Start with a small range. This one can leave you very sore.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 116],
+      "lean": -4,
+      "arm": {
+        "swing": [60, -50],
+        "scale": [0.7, 0.7]
+      },
+      "leg": {
+        "to": [158, 112],
+        "mid": [130, 104]
+      },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [96, 116],
+      "lean": -94,
+      "arm": {
+        "swing": [-40, -140],
+        "scale": [0.7, 0.7]
+      },
+      "leg": {
+        "to": [158, 112],
+        "mid": [130, 104]
+      },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [92, 130],
+        "to": [112, 130],
+        "thick": 14
+      },
+      {
+        "type": "frame",
+        "points": [
+          [102, 136],
+          [102, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 180],
+          [176, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [166, 180],
+          [166, 96]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [156, 100]
+      },
+      {
+        "type": "roller",
+        "at": [156, 124]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-10, -12]
+  }
+}

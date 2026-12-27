@@ -1,0 +1,48 @@
+{
+  "name": "Cable shrug",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Low pulley, straight bar",
+  "steps": [
+    "Stand close to a low pulley and hold the bar in front of your thighs.",
+    "Lift your shoulders straight up toward your ears.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Keep your elbows straight and your neck relaxed.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "cable",
+        "from": [100, 174],
+        "to": "hips",
+        "end": "none"
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 0
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

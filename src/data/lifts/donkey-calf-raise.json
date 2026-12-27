@@ -1,0 +1,56 @@
+{
+  "name": "Donkey calf raise",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Bent over with a partner, belt or machine",
+  "steps": [
+    "Stand with the balls of your feet on a step and lean forward onto a bench.",
+    "Lower your heels for a deep stretch.",
+    "Rise as high as you can."
+  ],
+  "cue": "Leaning forward stretches your calves more than standing tall.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 99],
+      "lean": 78,
+      "arm": { "to": [130, 130] },
+      "leg": { "to": [90, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [86, 86],
+      "lean": 80,
+      "arm": { "to": [130, 130] },
+      "leg": { "to": [93, 156] },
+      "toe": 44
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 30,
+        "h": 13
+      },
+      {
+        "type": "box",
+        "x": 128,
+        "y": 136,
+        "w": 50,
+        "h": 44
+      },
+      {
+        "type": "plate",
+        "at": "hip",
+        "r": 12
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-26, 0]
+  }
+}

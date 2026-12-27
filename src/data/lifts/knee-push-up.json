@@ -1,0 +1,44 @@
+{
+  "name": "Knee push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Hands and knees on the floor",
+  "steps": [
+    "Kneel, put your hands on the floor and walk them forward until your body is straight from knees to head.",
+    "Lower your chest to the floor.",
+    "Push back up without bending at the hips."
+  ],
+  "cue": "Move your knees farther back as you get stronger.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 151],
+      "lean": 60,
+      "arm": { "to": [130, 177] },
+      "leg": {
+        "to": [32, 154],
+        "mid": [62, 173]
+      },
+      "toe": 120
+    },
+    "finish": {
+      "hip": [94, 163],
+      "lean": 80,
+      "arm": { "to": [130, 177] },
+      "leg": {
+        "to": [32, 154],
+        "mid": [62, 173]
+      },
+      "toe": 120
+    },
+    "gear": [],
+    "track": "shoulder"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Reverse Nordic curl",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Abs"
+  ],
+  "setup": "On your knees",
+  "steps": [
+    "Kneel on a pad with your body straight from knees to head.",
+    "Lean back slowly as one piece.",
+    "Go as far as you can control.",
+    "Pull yourself back up with your thighs."
+  ],
+  "cue": "Do not sit back at the hips. Only your knees bend.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 136],
+      "lean": 0,
+      "arm": {
+        "swing": [70, -40],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [70, 172],
+        "mid": [104, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [80, 145],
+      "lean": -46,
+      "arm": {
+        "swing": [30, -80],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [70, 172],
+        "mid": [104, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [64, 181],
+        "to": [118, 181],
+        "thick": 5
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-12, -14]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Dumbbell squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold a dumbbell in each hand at your sides.",
+    "Sit down between your heels with your chest up.",
+    "Stop when your thighs are level with the floor.",
+    "Stand back up."
+  ],
+  "cue": "Let the dumbbells hang straight down beside your ankles.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": { "swing": [90, 90] }
+    },
+    "finish": {
+      "hip": [68, 141],
+      "look": -14,
+      "leg": { "to": [98, 175] },
+      "lean": 36,
+      "arm": { "swing": [90, 90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Single-arm cable press-around",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Pulley at chest height, seen from the front",
+  "steps": [
+    "Stand sideways to the pulley and hold the handle at the side of your chest.",
+    "Press forward and across your body until your hand passes your opposite shoulder.",
+    "Squeeze your chest, then return slowly."
+  ],
+  "cue": "Reaching across the middle of your body is what makes this different from a press.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [30, -60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [110, 60] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [168, 184],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [110, 60] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [184, 180],
+          [184, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 184
+      },
+      {
+        "type": "cable",
+        "from": [174, 66],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [0, -18]
+  }
+}

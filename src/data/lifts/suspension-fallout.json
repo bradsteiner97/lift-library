@@ -1,0 +1,53 @@
+{
+  "name": "Suspension fallout",
+  "group": "Abs",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Back"
+  ],
+  "setup": "Straps, standing",
+  "steps": [
+    "Hold the handles in front of you and lean forward with a straight body.",
+    "Let your arms travel up and forward as you lower.",
+    "Pull your hands back down to return."
+  ],
+  "cue": "Stand more upright to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 112],
+      "lean": 28,
+      "arm": { "swing": [34, 20] },
+      "leg": { "to": [48, 172] },
+      "toe": 46
+    },
+    "finish": {
+      "hip": [92, 126],
+      "lean": 56,
+      "arm": { "swing": [-14, -22] },
+      "leg": { "to": [48, 172] },
+      "toe": 56
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [110, -2],
+          [186, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [150, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, 0]
+  }
+}

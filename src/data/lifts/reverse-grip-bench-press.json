@@ -1,0 +1,71 @@
+{
+  "name": "Reverse-grip bench press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Flat bench with rack",
+  "steps": [
+    "Grip the bar with your palms facing your head, a little wider than your shoulders.",
+    "Have someone help you lift it out of the rack.",
+    "Lower it to the bottom of your chest with your elbows close to your sides.",
+    "Press up until your arms are straight."
+  ],
+  "cue": "Wrap your thumbs around the bar and always use a spotter or safety bars.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [20, -98],
+        "scale": [0.8, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Dead hang",
+  "group": "Biceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "forearms",
+    "back"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hold the bar with straight arms and your feet off the floor.",
+    "Pull your shoulders down slightly.",
+    "Breathe and hold as long as you can."
+  ],
+  "cue": "Step off a box so you do not have to drop.",
+  "variations": [
+    "One arm",
+    "Holding a towel"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [93.4, 101.6],
+      "lean": 2,
+      "arm": { "to": [95, 6] },
+      "arm2": { "to": [97, 6] },
+      "leg": { "swing": [92, 92] },
+      "toe": 55
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [95, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 1],
+          [150, 1],
+          [150, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [128, 190],
+          [172, 190]
+        ]
+      }
+    ],
+    "floor": 190
+  }
+}

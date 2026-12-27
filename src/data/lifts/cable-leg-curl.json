@@ -1,0 +1,58 @@
+{
+  "name": "Cable leg curl",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Low pulley and an ankle strap",
+  "steps": [
+    "Face a low pulley with the strap on one ankle.",
+    "Hold the machine and curl your heel toward your glutes.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your knees side by side.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 102],
+      "lean": 12,
+      "arm": { "swing": [20, -10] },
+      "leg": { "to": [110, 168] },
+      "leg2": { "to": [88, 174] }
+    },
+    "finish": {
+      "hip": [92, 102],
+      "lean": 12,
+      "arm": { "swing": [20, -10] },
+      "leg": { "swing": [94, 190] },
+      "toe": 100,
+      "leg2": { "to": [88, 174] },
+      "toe2": 0
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [160, 166],
+        "to": "foot",
+        "end": "cuff"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-8, 12]
+  }
+}

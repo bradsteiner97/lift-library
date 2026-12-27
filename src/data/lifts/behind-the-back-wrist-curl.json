@@ -1,0 +1,39 @@
+{
+  "name": "Behind-the-back wrist curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing, bar behind you",
+  "steps": [
+    "Hold the bar behind your thighs with your palms facing back.",
+    "Let it roll down to your fingertips.",
+    "Close your hands and curl your wrists up."
+  ],
+  "cue": "Your arms stay straight and still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [112, 96] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [112, 116] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 14
+      }
+    ],
+    "pathOffset": [-24, 0]
+  }
+}

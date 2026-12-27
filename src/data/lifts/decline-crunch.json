@@ -1,0 +1,79 @@
+{
+  "name": "Decline crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "Decline bench",
+  "steps": [
+    "Hook your feet and lie back with your hands beside your head.",
+    "Curl only your shoulders and upper back off the bench.",
+    "Lower slowly."
+  ],
+  "cue": "Stop once your ribs are curled. Going higher turns it into a sit-up.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 122],
+      "lean": -108,
+      "arm": {
+        "swing": [-60, -190],
+        "scale": [0.8, 0.7]
+      },
+      "leg": {
+        "to": [152, 132],
+        "mid": [136, 104]
+      }
+    },
+    "finish": {
+      "hip": [104, 122],
+      "lean": -104,
+      "bend": 38,
+      "arm": {
+        "swing": [-30, -170],
+        "scale": [0.8, 0.7]
+      },
+      "leg": {
+        "to": [152, 132],
+        "mid": [136, 104]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [116, 131],
+        "to": [42, 154]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [104, 138],
+          [104, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 154],
+          [56, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [104, 150],
+          [146, 146]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 3]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-8, -16]
+  }
+}

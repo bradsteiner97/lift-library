@@ -1,0 +1,57 @@
+{
+  "name": "Suspension face pull",
+  "group": "Shoulders",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Straps hung from above",
+  "steps": [
+    "Hold the handles and lean back with straight arms.",
+    "Pull your face toward your hands with your elbows high and wide.",
+    "Lower slowly."
+  ],
+  "cue": "Stand more upright to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 130],
+      "lean": -40,
+      "arm": { "to": [96, 82] },
+      "leg": { "to": [140, 174] },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [92, 118],
+      "lean": -26,
+      "arm": {
+        "to": [92, 66],
+        "mid": [78, 84]
+      },
+      "leg": { "to": [140, 174] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [90, -2],
+          [176, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [130, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-22, 0]
+  }
+}

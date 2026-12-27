@@ -1,0 +1,69 @@
+{
+  "name": "Half-kneeling lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "High pulley, one handle, on one knee",
+  "steps": [
+    "Kneel on one knee facing a high pulley and hold the handle with your arm straight.",
+    "Pull your elbow down to your hip.",
+    "Reach back up slowly until you feel a stretch."
+  ],
+  "cue": "Kneel far enough back that the cable pulls you at an angle.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 138],
+      "lean": 10,
+      "arm": { "swing": [-44, -46] },
+      "leg": { "to": [102, 175] },
+      "leg2": {
+        "to": [32, 172],
+        "mid": [68, 173]
+      },
+      "toe2": 90,
+      "arm2": { "swing": [84, 40] }
+    },
+    "finish": {
+      "hip": [66, 138],
+      "lean": 4,
+      "arm": {
+        "swing": [126, -32],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [102, 175] },
+      "leg2": {
+        "to": [32, 172],
+        "mid": [68, 173]
+      },
+      "toe2": 90,
+      "arm2": { "swing": [84, 40] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "cable",
+        "from": [170, 14],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [14, -10]
+  }
+}

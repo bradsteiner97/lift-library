@@ -1,0 +1,49 @@
+{
+  "name": "Kettlebell snatch",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs",
+    "Forearms"
+  ],
+  "setup": "One kettlebell",
+  "steps": [
+    "Swing the kettlebell back between your legs.",
+    "Snap your hips and pull it up close to your body.",
+    "Punch your hand up so the bell lands softly on your forearm.",
+    "Finish with your arm straight overhead."
+  ],
+  "cue": "Learn the swing and the clean first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 114],
+      "lean": 66,
+      "arm": { "swing": [94, 98] },
+      "arm2": { "swing": [150, 160] },
+      "leg": { "to": [90, 175] }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-82, -78] },
+      "arm2": { "swing": [100, 70] },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 160
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

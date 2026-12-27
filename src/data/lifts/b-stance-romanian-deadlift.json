@@ -1,0 +1,56 @@
+{
+  "name": "B-stance Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "One foot slightly behind the other",
+  "steps": [
+    "Put most of your weight on your front foot and use your back toes for balance.",
+    "Push your hips back and lower the dumbbells.",
+    "Stop when you feel a stretch in your front leg.",
+    "Stand back up."
+  ],
+  "cue": "About nine tenths of your weight stays on the front leg.",
+  "aka": [
+    "Kickstand deadlift"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] },
+      "leg2": { "to": [76, 170] },
+      "toe2": 40
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "swing": [100, 97] },
+      "leg": { "to": [90, 175] },
+      "leg2": { "to": [66, 170] },
+      "toe2": 40
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

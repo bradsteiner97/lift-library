@@ -1,0 +1,61 @@
+{
+  "name": "Shrug machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Shrug or calf raise machine, seen from the front",
+  "steps": [
+    "Stand in the machine with the handles at your sides, or the pads on your shoulders.",
+    "Lift your shoulders straight up.",
+    "Pause at the top, then lower slowly."
+  ],
+  "cue": "Shoulder pads take your grip out of the lift.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [76, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [76, 86] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "lever",
+        "pivot": [190, 120],
+        "to": "hand"
+      },
+      {
+        "type": "lever",
+        "pivot": [10, 120],
+        "to": "hand2"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 60]
+        ]
+      }
+    ],
+    "pathOffset": [8, -16]
+  }
+}

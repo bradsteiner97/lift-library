@@ -1,0 +1,68 @@
+{
+  "name": "Smith machine close-grip press",
+  "group": "Triceps",
+  "equipment": "Smith machine",
+  "muscles": [
+    "triceps",
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Flat bench in a Smith machine",
+  "steps": [
+    "Set the bench so the bar comes down to your lower chest.",
+    "Hold the bar at shoulder width.",
+    "Lower it with your elbows tucked, then press up."
+  ],
+  "cue": "A safe way to push hard without a spotter. Set the stops first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "to": [84, 102] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "to": [84, 70] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [84, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ]
+  }
+}

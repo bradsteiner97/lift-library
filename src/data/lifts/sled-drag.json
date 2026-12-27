@@ -1,0 +1,56 @@
+{
+  "name": "Sled drag",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Calves",
+    "Glutes"
+  ],
+  "setup": "Sled with straps, walking backward",
+  "steps": [
+    "Hold the straps and face the sled.",
+    "Lean back slightly with bent knees.",
+    "Walk backward with small steps, pushing through your toes."
+  ],
+  "cue": "Gentle on the knees, because there is no lowering phase.",
+  "aka": [
+    "Backward sled drag"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 116],
+      "lean": -12,
+      "arm": { "swing": [24, 14] },
+      "leg": { "to": [92, 174] },
+      "leg2": { "to": [52, 172] }
+    },
+    "finish": {
+      "hip": [58, 116],
+      "lean": -12,
+      "arm": { "swing": [24, 14] },
+      "leg": { "to": [42, 172] },
+      "leg2": { "to": [80, 174] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 144,
+        "y": 152,
+        "w": 46,
+        "h": 28
+      },
+      {
+        "type": "cable",
+        "from": [146, 150],
+        "to": "hand",
+        "end": "none"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, -66]
+  }
+}

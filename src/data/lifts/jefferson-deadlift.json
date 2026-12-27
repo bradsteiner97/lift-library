@@ -1,0 +1,53 @@
+{
+  "name": "Jefferson deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "quads",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Forearms",
+    "Abs"
+  ],
+  "setup": "Standing over the bar",
+  "steps": [
+    "Stand with one foot on each side of the bar.",
+    "Hold it with one hand in front of you and one behind.",
+    "Push the floor away and stand tall.",
+    "Switch your stance after each set."
+  ],
+  "cue": "The bar pulls you into a twist. Keep your shoulders square.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 134],
+      "torso": 0.7,
+      "lean": 0,
+      "arm": { "to": [114, 152] },
+      "arm2": { "to": [86, 152] },
+      "leg": {
+        "to": [136, 174],
+        "mid": [142, 144]
+      }
+    },
+    "finish": {
+      "hip": [100, 107],
+      "lean": 0,
+      "arm": { "to": [114, 112] },
+      "arm2": { "to": [86, 112] },
+      "leg": { "to": [132, 174] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 20,
+        "layer": "back"
+      }
+    ],
+    "pathOffset": [48, 0]
+  }
+}

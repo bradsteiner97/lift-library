@@ -1,0 +1,71 @@
+{
+  "name": "Seated hammer curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Upright bench",
+  "steps": [
+    "Sit tall with your palms facing each other.",
+    "Curl the dumbbells up with your thumbs on top.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your back on the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [86, 84] },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": 0,
+      "arm": { "swing": [84, -46] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [66, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [62, 180],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [66, 132],
+        "to": [65, 78]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

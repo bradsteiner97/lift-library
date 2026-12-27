@@ -1,0 +1,61 @@
+{
+  "name": "Smith machine upright row",
+  "group": "Shoulders",
+  "equipment": "Smith machine",
+  "muscles": [
+    "delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Smith machine, seen from the front",
+  "steps": [
+    "Stand close to the bar and hold it wider than your shoulders.",
+    "Pull your elbows up and out until they reach shoulder height.",
+    "Lower slowly."
+  ],
+  "cue": "Stand close enough that the bar brushes your shirt.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [86, 92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [-4, 118],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

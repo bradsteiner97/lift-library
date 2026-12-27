@@ -1,0 +1,44 @@
+{
+  "name": "Landmine lateral raise",
+  "group": "Shoulders",
+  "equipment": "Landmine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Light bar in a landmine base, seen from the front",
+  "steps": [
+    "Stand beside the end of an empty bar and hold it across your thighs.",
+    "Keep your arm nearly straight and raise the bar out to the side.",
+    "Stop at shoulder height, then lower slowly."
+  ],
+  "cue": "Even an empty bar is heavy here. Start with a light training bar.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [100, 112] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [4, -4] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [30, 176],
+        "plates": 4
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [14, 6]
+  }
+}

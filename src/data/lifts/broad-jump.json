@@ -1,0 +1,38 @@
+{
+  "name": "Broad jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "setup": "Open floor space",
+  "steps": [
+    "Bend your knees and swing your arms back.",
+    "Swing them forward and jump as far as you can.",
+    "Land softly on both feet and hold still."
+  ],
+  "cue": "Measure your jumps. Distance is an easy way to see progress.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [46, 128],
+      "lean": 44,
+      "arm": { "swing": [160, 150] },
+      "leg": { "to": [62, 175] }
+    },
+    "finish": {
+      "hip": [116, 128],
+      "lean": 34,
+      "arm": { "swing": [40, 20] },
+      "leg": { "to": [144, 174] }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -60]
+  }
+}

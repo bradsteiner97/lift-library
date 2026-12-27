@@ -1,0 +1,58 @@
+{
+  "name": "Kettlebell skull crusher",
+  "group": "Triceps",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Flat bench or floor, one kettlebell",
+  "steps": [
+    "Lie down and hold a kettlebell by the sides of the handle over your chest.",
+    "Bend your elbows and lower it behind your head.",
+    "Straighten your arms."
+  ],
+  "cue": "Hold tight. The bell swings a little at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-104, -196] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-98, -92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -90
+      }
+    ],
+    "pathOffset": [-15, -8]
+  }
+}

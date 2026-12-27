@@ -1,0 +1,53 @@
+{
+  "name": "Barbell side bend",
+  "group": "Abs",
+  "equipment": "Barbell",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Light bar on your upper back, seen from the front",
+  "steps": [
+    "Stand tall with a light bar on your upper back.",
+    "Bend slowly to one side as far as is comfortable.",
+    "Return to the middle and bend to the other side."
+  ],
+  "cue": "Use a light bar. This is about control, not weight.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [40, -130],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 16,
+      "arm": {
+        "swing": [40, -130],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [113, 175] },
+      "bend": 8,
+      "arm2": {
+        "swing": [170, -20],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 10
+      }
+    ],
+    "track": "head",
+    "pathOffset": [8, -12]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Seated barbell curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Sitting on a bench",
+  "steps": [
+    "Sit with the bar resting on your thighs and your palms up.",
+    "Curl it to your shoulders.",
+    "Lower it back to your thighs without dropping it."
+  ],
+  "cue": "You only train the top half, so you can use more weight than standing.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 0,
+      "arm": { "swing": [80, 16] },
+      "leg": { "to": [110, 174] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 0,
+      "arm": { "swing": [80, -54] },
+      "leg": { "to": [110, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [62, 144],
+        "to": [92, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [76, 148],
+          [76, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [94, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

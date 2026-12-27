@@ -1,0 +1,60 @@
+{
+  "name": "Bent-arm barbell pullover",
+  "group": "Back",
+  "equipment": "EZ bar",
+  "muscles": [
+    "back",
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Flat bench, EZ bar or barbell",
+  "steps": [
+    "Lie on the bench and hold the bar over your chest with your elbows bent.",
+    "Keep that bend as you lower the bar behind your head.",
+    "Pull it back over your chest."
+  ],
+  "cue": "Bent arms let you use more weight than a straight-arm pullover.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-50, -140] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-168, 130] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ]
+  }
+}

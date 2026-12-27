@@ -1,0 +1,82 @@
+{
+  "name": "Incline cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Incline bench between two low pulleys",
+  "steps": [
+    "Set an incline bench halfway between two low pulleys and hold a handle in each hand.",
+    "Start with your arms open and your elbows slightly bent.",
+    "Bring your hands together above your upper chest.",
+    "Open slowly until you feel a stretch."
+  ],
+  "cue": "The cables pull on your chest even at the top, so pause there.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 150],
+      "lean": 0,
+      "leg": { "to": [130, 175] },
+      "arm": { "swing": [8, -8] }
+    },
+    "finish": {
+      "hip": [100, 150],
+      "lean": 0,
+      "leg": { "to": [130, 175] },
+      "arm": { "swing": [-78, -104] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [100, 130],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [116, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [84, 120],
+        "to": [116, 120],
+        "thick": 9
+      },
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 30]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [186, 166],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [14, 166],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ]
+  }
+}

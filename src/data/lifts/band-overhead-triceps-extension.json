@@ -1,0 +1,39 @@
+{
+  "name": "Band overhead triceps extension",
+  "group": "Triceps",
+  "equipment": "Bands",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing on a band",
+  "steps": [
+    "Stand on one end of the band and hold the other end behind your head.",
+    "Straighten your arms overhead.",
+    "Bend your elbows slowly."
+  ],
+  "cue": "Keep your elbows close to your ears.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-80, 122] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-84, -92] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": [82, 176],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [-15, 0]
+  }
+}

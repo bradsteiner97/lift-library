@@ -1,0 +1,42 @@
+{
+  "name": "Waiter curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "One dumbbell held by the top plate",
+  "steps": [
+    "Hold one dumbbell upright with both palms flat under the top plate.",
+    "Curl it up and keep the top plate level, like a tray.",
+    "Lower slowly."
+  ],
+  "cue": "If the plate tips, your wrists are bending.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, 62] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [82, -46] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      }
+    ],
+    "pathOffset": [18, 0]
+  }
+}

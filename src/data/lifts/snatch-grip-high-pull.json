@@ -1,0 +1,48 @@
+{
+  "name": "Snatch-grip high pull",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "traps",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Hamstrings",
+    "Upper back"
+  ],
+  "setup": "Barbell, wide grip",
+  "steps": [
+    "Hold the bar at mid thigh with a wide grip and your hips pushed back.",
+    "Jump up with your legs and shrug hard.",
+    "Let your elbows follow, up and out, until the bar reaches your lower chest.",
+    "Lower it back to your thighs."
+  ],
+  "cue": "Your legs throw the bar up. Your arms only guide it.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 107],
+      "lean": 34,
+      "arm": { "swing": [94, 92] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [96, 96],
+      "lean": -4,
+      "arm": {
+        "swing": [160, 96],
+        "scale": [0.6, 0.9]
+      },
+      "leg": { "to": [96, 168] },
+      "toe": 40
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

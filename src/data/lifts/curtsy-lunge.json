@@ -1,0 +1,58 @@
+{
+  "name": "Curtsy lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Adductors",
+    "Abductors"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Stand tall with a dumbbell in each hand.",
+    "Step one foot back and across behind the other leg.",
+    "Lower until your front thigh is close to level.",
+    "Push through your front foot to stand."
+  ],
+  "cue": "Keep your hips facing forward as your leg crosses behind.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, 92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [108, 130],
+      "lean": 4,
+      "arm": { "swing": [84, 92] },
+      "arm2": { "swing": [98, 88] },
+      "leg": {
+        "to": [116, 175],
+        "mid": [128, 148]
+      },
+      "leg2": {
+        "to": [146, 170],
+        "mid": [114, 160]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-42, 0]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Deficit deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Quads",
+    "Forearms"
+  ],
+  "setup": "Standing on a low platform",
+  "steps": [
+    "Stand on a plate or platform 1 to 3 inches high.",
+    "Grip the bar and flatten your back.",
+    "Push the platform away until you stand tall.",
+    "Lower under control."
+  ],
+  "cue": "Only use a platform if you can keep your back flat at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 126],
+      "lean": 68,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 167] }
+    },
+    "finish": {
+      "hip": [97, 93.8],
+      "lean": -1,
+      "arm": { "to": [104, 96] },
+      "leg": { "to": [97, 167] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 72,
+        "y": 171,
+        "w": 56,
+        "h": 9
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

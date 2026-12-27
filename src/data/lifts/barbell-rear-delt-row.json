@@ -1,0 +1,46 @@
+{
+  "name": "Barbell rear delt row",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Bent over, wide grip",
+  "steps": [
+    "Hinge forward and hold the bar with a wide grip.",
+    "Pull it toward your upper chest with your elbows out to the sides.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Use about half of what you row to your stomach.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 74,
+      "arm": { "swing": [98, 96] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 74,
+      "arm": {
+        "swing": [214, 72],
+        "scale": [0.7, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Standing chest press machine",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Standing press or jammer machine",
+  "steps": [
+    "Stand with one foot forward and hold the handles at chest height.",
+    "Push forward and slightly up until your arms are straight.",
+    "Return slowly."
+  ],
+  "cue": "Brace your stomach so the push comes from the floor up.",
+  "aka": [
+    "Jammer press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 104],
+      "lean": 8,
+      "arm": {
+        "swing": [90, -14],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [48, 173] },
+      "leg2": { "to": [92, 174] }
+    },
+    "finish": {
+      "hip": [72, 104],
+      "lean": 12,
+      "arm": { "swing": [-4, -8] },
+      "leg": { "to": [48, 173] },
+      "leg2": { "to": [92, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 20]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [172, 24],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -16]
+  }
+}

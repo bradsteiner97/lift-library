@@ -1,0 +1,65 @@
+{
+  "name": "Reverse hyperextension",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "lower-back",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Reverse hyper machine or a high bench",
+  "steps": [
+    "Lie face down with your hips at the edge of the pad and your legs hanging.",
+    "Hold the handles and swing your legs up until they are level with your body.",
+    "Squeeze your glutes, then lower under control."
+  ],
+  "cue": "Lift with your glutes. Do not arch hard at the top.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 98],
+      "lean": 90,
+      "arm": {
+        "swing": [70, 0],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [82, 88] },
+      "toe": 70
+    },
+    "finish": {
+      "hip": [104, 98],
+      "lean": 90,
+      "arm": {
+        "swing": [70, 0],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [176, 176] },
+      "toe": 120
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [106, 112],
+        "to": [168, 112]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 116],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [160, 116],
+          [160, 180]
+        ]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-12, 0]
+  }
+}

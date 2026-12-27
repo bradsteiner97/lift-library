@@ -1,0 +1,58 @@
+{
+  "name": "Bent-over cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Low pulley, standing",
+  "steps": [
+    "Stand facing a low pulley and hinge forward with a flat back.",
+    "Start with your arms straight toward the pulley.",
+    "Pull the bar to your stomach.",
+    "Return slowly."
+  ],
+  "cue": "Take a big step back so the weights stay lifted.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [62, 110],
+      "lean": 52,
+      "arm": { "swing": [56, 54] },
+      "leg": { "to": [78, 175] }
+    },
+    "finish": {
+      "hip": [62, 110],
+      "lean": 50,
+      "arm": {
+        "swing": [166, 40],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [78, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [180, 180],
+          [180, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 180
+      },
+      {
+        "type": "cable",
+        "from": [170, 166],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [8, -14]
+  }
+}

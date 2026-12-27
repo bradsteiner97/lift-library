@@ -1,0 +1,76 @@
+{
+  "name": "Decline skull crusher",
+  "group": "Triceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Decline bench, EZ bar",
+  "steps": [
+    "Hook your legs and lie back with the bar over your chest.",
+    "Bend your elbows and lower the bar toward your forehead.",
+    "Straighten your arms."
+  ],
+  "cue": "Ask for a hand getting the bar into place.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": { "swing": [-84, -184] }
+    },
+    "finish": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": { "swing": [-86, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [85.2, 140.5],
+          [85.2, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 128.8],
+          [121.4, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 150],
+          [166, 130]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [127.7, 122.5],
+        "to": [57.3, 145.4]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 6]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "pathOffset": [-16, -6]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Glute kickback machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing kickback machine",
+  "steps": [
+    "Rest your chest on the pad and place one foot on the plate behind you.",
+    "Push the plate back until your leg is straight.",
+    "Return slowly."
+  ],
+  "cue": "Push through your heel and keep your lower back still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 108],
+      "lean": 52,
+      "arm": { "swing": [60, 10] },
+      "leg": {
+        "to": [70, 146],
+        "mid": [104, 136]
+      },
+      "toe": 60,
+      "leg2": { "to": [100, 175] }
+    },
+    "finish": {
+      "hip": [88, 108],
+      "lean": 52,
+      "arm": { "swing": [60, 10] },
+      "leg": { "to": [34, 152] },
+      "toe": 70,
+      "leg2": { "to": [100, 175] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [110, 96],
+        "to": [134, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [124, 90],
+          [150, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [176, 180]
+        ]
+      },
+      {
+        "type": "platform",
+        "angle": 60,
+        "len": 30
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-10, -16]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Towel pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Two towels over a bar",
+  "steps": [
+    "Hang two towels over the bar and hold one in each hand.",
+    "Start from a full hang.",
+    "Pull until your hands are beside your shoulders.",
+    "Lower slowly."
+  ],
+  "cue": "Your grip will tire first. Dead hangs on the towels are a good start.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [93, 132],
+      "lean": 2,
+      "arm": { "to": [98, 38] },
+      "leg": { "swing": [92, 166] }
+    },
+    "finish": {
+      "hip": [88, 104],
+      "lean": 6,
+      "arm": { "to": [98, 38] },
+      "leg": { "swing": [88, 166] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [95, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 1],
+          [150, 1],
+          [150, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [128, 190],
+          [172, 190]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [96, 4],
+        "to": "hand",
+        "end": "none"
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [-22, 0]
+  }
+}

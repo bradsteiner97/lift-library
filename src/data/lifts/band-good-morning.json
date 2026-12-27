@@ -1,0 +1,49 @@
+{
+  "name": "Band good morning",
+  "group": "Back",
+  "equipment": "Bands",
+  "muscles": [
+    "lower-back",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Band under your feet and over your neck",
+  "steps": [
+    "Stand on a loop band and place the other end across your upper back.",
+    "Push your hips back and lower your chest.",
+    "Drive your hips forward to stand up."
+  ],
+  "cue": "A good warm-up for squats and deadlifts.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 4,
+      "arm": {
+        "swing": [100, -105],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [70, 110],
+      "lean": 70,
+      "arm": {
+        "swing": [165, -40],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [22, -20]
+  }
+}

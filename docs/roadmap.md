@@ -14,4 +14,5 @@
 | 2. Drawing kit | Side, front, rear and end-of-bench figures, all equipment | Done (Dec 27) |
 | 3. Full library | 208 lifts across 7 muscle groups | Done (Dec 27) |
 | 4. Site live | Public link, Add to Home Screen tested on a phone | Live (Dec 27); phone test next |
-| 5. After launch | Adding from the website | Not started |
+| 5. More variety | 408 more lifts found in databases, articles and forums, 616 in total | Done (Dec 27) |
+| 6. After launch | Adding from the website | Not started |

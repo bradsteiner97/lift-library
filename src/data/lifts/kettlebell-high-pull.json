@@ -1,0 +1,49 @@
+{
+  "name": "Kettlebell high pull",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "traps",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Upper back"
+  ],
+  "setup": "One kettlebell",
+  "steps": [
+    "Swing or lift the kettlebell from between your legs.",
+    "Snap your hips forward.",
+    "Pull your elbow high and back so the bell comes to chest height.",
+    "Guide it back down."
+  ],
+  "cue": "Your hips move the weight. Your arm only steers it.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 122],
+      "lean": 62,
+      "arm": { "to": [100, 150] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": -2,
+      "arm": {
+        "swing": [186, 8],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 40
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

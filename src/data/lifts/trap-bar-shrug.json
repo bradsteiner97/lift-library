@@ -1,0 +1,41 @@
+{
+  "name": "Trap bar shrug",
+  "group": "Back",
+  "equipment": "Trap bar",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Trap bar",
+  "steps": [
+    "Stand inside the bar and lift it with straight arms.",
+    "Raise your shoulders toward your ears.",
+    "Hold for a second, then lower slowly."
+  ],
+  "cue": "Your hands stay at your sides, so you can stand more upright than with a barbell.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "to": [94, 105.5] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [92, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Barbell calf raise",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Bar on your upper back, toes on a plate",
+  "steps": [
+    "Stand with the bar on your upper back and your toes on a plate or step.",
+    "Rise as high as you can.",
+    "Lower until your heels are below your toes."
+  ],
+  "cue": "Do it inside a rack in case you lose balance.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 95],
+      "lean": 0,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [90, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [92, 83],
+      "lean": 0,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [93, 156] },
+      "toe": 44
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 34,
+        "h": 13
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-24, 0]
+  }
+}

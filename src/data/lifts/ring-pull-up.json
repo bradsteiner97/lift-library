@@ -1,0 +1,71 @@
+{
+  "name": "Ring pull-up",
+  "group": "Back",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Forearms"
+  ],
+  "setup": "Gymnastic rings, seen from behind",
+  "steps": [
+    "Hang from the rings with your palms facing away.",
+    "Pull up and let your hands turn as you rise.",
+    "Finish with the rings beside your chest.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "The rings turn freely, which is easier on the elbows.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 118],
+      "lean": 0,
+      "arm": { "to": [132, 28] },
+      "leg": { "swing": [86, 135] }
+    },
+    "finish": {
+      "hip": [100, 90],
+      "lean": 0,
+      "arm": { "to": [132, 28] },
+      "leg": { "swing": [86, 135] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [132, 5],
+        "to": "hand",
+        "end": "ring"
+      },
+      {
+        "type": "cable",
+        "from": [68, 5],
+        "to": "hand2",
+        "end": "ring"
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [50, -6]
+  }
+}

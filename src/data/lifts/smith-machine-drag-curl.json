@@ -1,0 +1,49 @@
+{
+  "name": "Smith machine drag curl",
+  "group": "Biceps",
+  "equipment": "Smith machine",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Stand close to the bar and hold it with your palms up.",
+    "Pull your elbows back as you lift the bar straight up.",
+    "Stop at your lower chest, then lower."
+  ],
+  "cue": "The fixed track does the balancing for you, so go slowly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "to": [96, 104] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "to": [96, 72] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [96, 180],
+          [96, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Suitcase deadlift",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "lower-back",
+    "obliques",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Forearms",
+    "Quads"
+  ],
+  "setup": "One kettlebell or dumbbell at your side",
+  "steps": [
+    "Stand with one weight beside your foot.",
+    "Bend down with your shoulders level and pick it up in one hand.",
+    "Stand tall without leaning.",
+    "Lower it slowly, then switch sides after the set."
+  ],
+  "cue": "The hard part is staying level, as if you held a weight in both hands.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 134],
+      "torso": 0.7,
+      "lean": 0,
+      "arm": { "to": [132, 150] },
+      "arm2": {
+        "swing": [96, 90],
+        "scale": [0.9, 0.8]
+      },
+      "leg": {
+        "to": [114, 174],
+        "mid": [124, 150]
+      }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 92] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [22, 0]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Low-to-high cable chop",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "Low pulley to your side, seen from the front",
+  "steps": [
+    "Stand sideways to a low pulley and hold the handle with both hands by your near hip.",
+    "Pull it up and across to above your opposite shoulder.",
+    "Let your hips and back foot turn.",
+    "Return slowly."
+  ],
+  "cue": "Your arms stay long. The power comes from your legs and middle.",
+  "aka": [
+    "Reverse woodchop",
+    "Cable lift"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [76, 94],
+        "mid": [98, 78]
+      },
+      "leg": { "to": [122, 174] },
+      "arm2": { "to": [70, 95] },
+      "leg2": { "to": [78, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 3,
+      "arm": { "to": [140, 34] },
+      "leg": { "to": [122, 174] },
+      "arm2": {
+        "to": [134, 36],
+        "mid": [108, 42]
+      },
+      "leg2": { "to": [78, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [22, 166],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [16, 14]
+  }
+}

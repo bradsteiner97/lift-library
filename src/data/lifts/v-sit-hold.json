@@ -1,0 +1,33 @@
+{
+  "name": "V-sit hold",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Sitting on the floor",
+  "steps": [
+    "Sit tall, lean back slightly and lift both legs off the floor.",
+    "Keep your legs straight and your chest up.",
+    "Hold a V shape for the set time."
+  ],
+  "cue": "Bend your knees if your back starts to round.",
+  "aka": [
+    "Boat hold"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 168],
+      "lean": -30,
+      "arm": { "swing": [20, 6] },
+      "leg": { "swing": [-34, -34] },
+      "toe": -90
+    },
+    "gear": []
+  }
+}

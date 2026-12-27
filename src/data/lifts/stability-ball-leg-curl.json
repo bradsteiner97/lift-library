@@ -1,0 +1,47 @@
+{
+  "name": "Stability ball leg curl",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Heels on a stability ball",
+  "steps": [
+    "Lie on your back with your heels on the ball and your hips lifted.",
+    "Bend your knees and roll the ball toward you.",
+    "Roll it away slowly with your hips still up."
+  ],
+  "cue": "Keep your hips high the whole set.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 150],
+      "lean": -116,
+      "look": 22,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [150, 134] },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [86, 138],
+      "lean": -126,
+      "look": 30,
+      "arm": { "swing": [14, 2] },
+      "leg": { "to": [124, 136] },
+      "toe": -20
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [140, 157],
+        "r": 23
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [4, -14]
+  }
+}

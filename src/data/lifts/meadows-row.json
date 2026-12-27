@@ -1,0 +1,52 @@
+{
+  "name": "Meadows row",
+  "group": "Back",
+  "equipment": "Landmine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Rear shoulders",
+    "Biceps"
+  ],
+  "setup": "Landmine bar, standing side-on",
+  "steps": [
+    "Stand beside the end of the bar, turned sideways to it, with your feet staggered.",
+    "Hold the thick end with an overhand grip and rest your other arm on your front thigh.",
+    "Pull your elbow up and out.",
+    "Lower until you feel a stretch."
+  ],
+  "cue": "Raise the hip closest to the bar a little for a longer stretch.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [84, 116],
+      "lean": 52,
+      "torso": 0.9,
+      "arm": { "to": [134, 132] },
+      "arm2": { "to": [104, 122] },
+      "leg": { "to": [112, 175] },
+      "leg2": { "to": [48, 174] }
+    },
+    "finish": {
+      "hip": [84, 116],
+      "lean": 50,
+      "torso": 0.9,
+      "arm": {
+        "to": [124, 108],
+        "mid": [142, 96]
+      },
+      "arm2": { "to": [104, 122] },
+      "leg": { "to": [112, 175] },
+      "leg2": { "to": [48, 174] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 176],
+        "plates": -15
+      }
+    ],
+    "pathOffset": [20, -6]
+  }
+}

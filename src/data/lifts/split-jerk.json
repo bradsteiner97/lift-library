@@ -1,0 +1,50 @@
+{
+  "name": "Split jerk",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Glutes",
+    "Abs"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Dip and drive the bar up off your shoulders.",
+    "Jump one foot forward and one foot back as you punch your arms straight.",
+    "Catch the bar overhead in the split.",
+    "Bring your front foot back first, then your back foot."
+  ],
+  "cue": "Land with your front shin upright and your back knee soft.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 110],
+      "lean": 2,
+      "arm": {
+        "swing": [56, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [92, 124],
+      "lean": 0,
+      "arm": { "swing": [-90, -90] },
+      "leg": { "to": [124, 175] },
+      "leg2": { "to": [50, 168] },
+      "toe2": 50
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

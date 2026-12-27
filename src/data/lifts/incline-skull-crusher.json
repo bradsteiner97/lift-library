@@ -1,0 +1,70 @@
+{
+  "name": "Incline skull crusher",
+  "group": "Triceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Incline bench, EZ bar",
+  "steps": [
+    "Lie on an incline bench with the bar over your upper chest.",
+    "Bend your elbows and lower the bar behind your head.",
+    "Straighten your arms."
+  ],
+  "cue": "The incline gives your triceps a longer stretch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-104, 154] }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-98, -92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "pathOffset": [-16, -6]
+  }
+}

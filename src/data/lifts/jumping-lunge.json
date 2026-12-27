@@ -1,0 +1,44 @@
+{
+  "name": "Jumping lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Calves",
+    "Hamstrings"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Start in the bottom of a lunge.",
+    "Jump up and switch your legs in the air.",
+    "Land softly in a lunge on the other side.",
+    "Keep going without stopping."
+  ],
+  "cue": "Land quietly. If your knee dives inward, slow down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 132],
+      "lean": 4,
+      "arm": { "swing": [100, 20] },
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55
+    },
+    "finish": {
+      "hip": [92, 96],
+      "lean": 2,
+      "arm": { "swing": [60, -40] },
+      "leg": { "to": [108, 160] },
+      "toe": 45,
+      "leg2": { "to": [74, 158] },
+      "toe2": 55
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-30, 0]
+  }
+}

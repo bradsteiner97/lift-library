@@ -1,0 +1,53 @@
+{
+  "name": "Kettlebell thruster",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "quads",
+    "delts",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Two kettlebells at your shoulders",
+  "steps": [
+    "Hold two kettlebells at your shoulders and squat down.",
+    "Drive up and press them overhead in one movement.",
+    "Pull them back to your shoulders and go again."
+  ],
+  "cue": "Keep your elbows close to your ribs at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 142],
+      "lean": 24,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [30, -120],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "leg": { "to": [96, 175] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 170
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 170
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

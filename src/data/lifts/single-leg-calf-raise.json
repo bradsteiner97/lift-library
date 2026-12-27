@@ -1,0 +1,56 @@
+{
+  "name": "Single-leg calf raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "One foot on a step",
+  "steps": [
+    "Stand on one foot with your heel hanging off a step.",
+    "Lower your heel for a stretch.",
+    "Rise as high as you can and pause.",
+    "Lower slowly."
+  ],
+  "cue": "Hold a rail for balance, not to pull yourself up.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 95],
+      "lean": 0,
+      "arm": { "swing": [30, 0] },
+      "leg": { "to": [90, 168] },
+      "toe": -14,
+      "leg2": { "swing": [92, 150] },
+      "toe2": 60
+    },
+    "finish": {
+      "hip": [92, 83],
+      "lean": 0,
+      "arm": { "swing": [30, 0] },
+      "leg": { "to": [93, 156] },
+      "toe": 44,
+      "leg2": { "swing": [92, 150] },
+      "toe2": 60
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 34,
+        "h": 13
+      },
+      {
+        "type": "frame",
+        "points": [
+          [142, 180],
+          [142, 40]
+        ]
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-24, 0]
+  }
+}

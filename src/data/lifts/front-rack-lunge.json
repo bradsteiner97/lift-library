@@ -1,0 +1,53 @@
+{
+  "name": "Front rack lunge",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Bar on the front of your shoulders",
+  "steps": [
+    "Hold the bar on the front of your shoulders with your elbows high.",
+    "Step forward and lower straight down.",
+    "Push back to standing with your chest tall."
+  ],
+  "cue": "If the bar rolls forward, lift your elbows.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 0,
+      "leg": { "to": [86, 175] },
+      "leg2": { "to": [90, 174] },
+      "arm": {
+        "swing": [12, 188],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [92, 132],
+      "lean": 4,
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55,
+      "arm": {
+        "swing": [12, 188],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "front",
+        "plate": 18
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-30, -6]
+  }
+}

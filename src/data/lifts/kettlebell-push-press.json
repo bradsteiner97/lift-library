@@ -1,0 +1,49 @@
+{
+  "name": "Kettlebell push press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Glutes"
+  ],
+  "setup": "One or two kettlebells",
+  "steps": [
+    "Hold a kettlebell at your shoulder.",
+    "Dip your knees a few inches, then drive up hard.",
+    "Let that drive carry the kettlebell overhead.",
+    "Lower it to your shoulder with soft knees."
+  ],
+  "cue": "Keep your heels down during the dip.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 2,
+      "arm": {
+        "swing": [56, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] },
+      "arm2": { "swing": [100, 80] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [92, 175] },
+      "arm2": { "swing": [100, 80] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 170
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

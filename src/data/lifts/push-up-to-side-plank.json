@@ -1,0 +1,45 @@
+{
+  "name": "Push-up to side plank",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "On the floor, seen from the front",
+  "steps": [
+    "Do a push-up.",
+    "At the top, turn your body to one side and reach that hand to the ceiling.",
+    "Return to the push-up position and repeat on the other side."
+  ],
+  "cue": "Turn your hips and shoulders together.",
+  "aka": [
+    "T push-up"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [92, 142],
+      "lean": 68,
+      "arm": { "to": [134, 176] },
+      "arm2": { "swing": [80, 92] },
+      "leg": { "to": [28, 174] },
+      "leg2": { "to": [32, 172] }
+    },
+    "finish": {
+      "hip": [92, 138],
+      "lean": 62,
+      "arm": { "to": [134, 176] },
+      "arm2": { "swing": [-92, -90] },
+      "leg": { "to": [28, 176] },
+      "leg2": { "to": [32, 170] }
+    },
+    "gear": [],
+    "track": "hand2",
+    "pathOffset": [-14, 0]
+  }
+}

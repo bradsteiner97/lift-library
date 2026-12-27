@@ -1,0 +1,40 @@
+{
+  "name": "Barbell front raise",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold a bar in front of your thighs with your palms facing you.",
+    "Raise it with straight arms until it is level with your shoulders.",
+    "Lower slowly."
+  ],
+  "cue": "Keep a slight bend in your elbows and do not lean back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [80, 78] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [2, -4] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Kelso shrug",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "traps",
+    "back"
+  ],
+  "alsoWorks": [
+    "Rear shoulders"
+  ],
+  "setup": "Chest on an incline bench",
+  "steps": [
+    "Lie face down on an incline bench with your arms hanging straight.",
+    "Without bending your elbows, squeeze your shoulder blades together.",
+    "Pause, then let them spread apart."
+  ],
+  "cue": "A small movement. If your elbows bend, it has turned into a row.",
+  "aka": [
+    "Chest-supported shrug"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 126],
+      "lean": 50,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [40, 172] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [78, 126],
+      "lean": 50,
+      "arm": {
+        "swing": [90, 90],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [40, 172] },
+      "toe": 50
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [78, 142],
+        "to": [126, 102]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 128],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

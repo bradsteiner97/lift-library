@@ -1,0 +1,58 @@
+{
+  "name": "Negative pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar and a box, seen from behind",
+  "steps": [
+    "Stand on a box and jump so your chin starts over the bar.",
+    "Lower yourself as slowly as you can, for 3 to 5 seconds.",
+    "Step back onto the box and repeat."
+  ],
+  "cue": "The best way to build up to your first full pull-up.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 95],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

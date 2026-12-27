@@ -1,0 +1,54 @@
+{
+  "name": "Cossack squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "adductors",
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Very wide stance, seen from the front",
+  "steps": [
+    "Stand with your feet very wide.",
+    "Sit down onto one leg as the other stays straight.",
+    "Let the toes of the straight leg point up.",
+    "Push up and move to the other side."
+  ],
+  "cue": "Hold a rack for balance while you learn the depth.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 112],
+      "lean": 0,
+      "arm": {
+        "swing": [40, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [152, 174] },
+      "leg2": { "to": [48, 174] }
+    },
+    "finish": {
+      "hip": [128, 146],
+      "lean": 4,
+      "arm": {
+        "swing": [60, 150],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [110, 20],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [150, 175],
+        "mid": [162, 140]
+      },
+      "leg2": { "to": [56, 175] }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -60]
+  }
+}

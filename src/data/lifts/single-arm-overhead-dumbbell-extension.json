@@ -1,0 +1,48 @@
+{
+  "name": "Single-arm overhead dumbbell extension",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing or seated, one dumbbell, seen from behind",
+  "steps": [
+    "Hold one dumbbell overhead with your arm straight.",
+    "Bend your elbow and lower it behind your head.",
+    "Straighten your arm, then switch after the set."
+  ],
+  "cue": "Keep your upper arm close to your ear.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-76, 150] },
+      "leg": { "to": [113, 175] },
+      "arm2": {
+        "swing": [150, 30],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-80, -92] },
+      "leg": { "to": [113, 175] },
+      "arm2": {
+        "swing": [150, 30],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      }
+    ],
+    "oneSide": true,
+    "pathOffset": [14, 0]
+  }
+}

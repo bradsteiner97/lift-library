@@ -1,0 +1,48 @@
+{
+  "name": "Single-arm kettlebell swing",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Abs",
+    "Forearms"
+  ],
+  "setup": "One kettlebell, one hand",
+  "steps": [
+    "Hold the handle in one hand and hike it back between your legs.",
+    "Snap your hips forward.",
+    "Let the kettlebell float to chest height.",
+    "Guide it back down."
+  ],
+  "cue": "Keep your shoulders square. Do not let the weight turn you.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 114],
+      "lean": 66,
+      "arm": { "swing": [122, 126] },
+      "leg": { "to": [90, 175] },
+      "arm2": { "swing": [160, 170] }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": -2,
+      "arm": { "swing": [8, 2] },
+      "leg": { "to": [96, 175] },
+      "arm2": { "swing": [110, 60] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "along": true
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [10, 14]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Incline cable press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Incline bench in front of low pulleys",
+  "steps": [
+    "Set an incline bench in front of two low pulleys, facing away.",
+    "Start with the handles beside your upper chest.",
+    "Press up and together until your arms are straight.",
+    "Lower slowly."
+  ],
+  "cue": "Line the bench up so both cables pull evenly.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": {
+        "swing": [51.3, -90],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "cable",
+        "from": [18, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ]
+  }
+}

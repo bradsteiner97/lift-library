@@ -1,0 +1,61 @@
+{
+  "name": "Barbell Bulgarian split squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Back foot on a bench",
+  "steps": [
+    "Stand in front of a bench with the bar on your upper back and one foot behind you on the bench.",
+    "Lower until your front thigh is about level.",
+    "Push through your front foot."
+  ],
+  "cue": "Practice with dumbbells first. They are easier to drop if you lose balance.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 106],
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [40, 137] },
+      "toe2": 175
+    },
+    "finish": {
+      "hip": [86, 134],
+      "lean": 14,
+      "arm": {
+        "swing": [120, -76],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [40, 137] },
+      "toe2": 175
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 8,
+        "y": 146,
+        "w": 44,
+        "h": 34
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [28, 0]
+  }
+}

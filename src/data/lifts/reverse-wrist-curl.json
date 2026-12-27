@@ -1,0 +1,58 @@
+{
+  "name": "Reverse wrist curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated, palms down",
+  "steps": [
+    "Sit and rest your forearms on your thighs with your palms down.",
+    "Let your hands drop.",
+    "Lift the backs of your hands toward the ceiling."
+  ],
+  "cue": "Use very light weights. This muscle is small.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 30] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 4] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [92, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [15, 2]
+  }
+}

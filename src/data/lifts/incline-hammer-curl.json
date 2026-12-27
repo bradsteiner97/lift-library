@@ -1,0 +1,78 @@
+{
+  "name": "Incline hammer curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Bench at 45 to 60 degrees",
+  "steps": [
+    "Sit back on an incline bench with your arms hanging behind your body and your palms facing in.",
+    "Curl the dumbbells with your thumbs up.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your shoulders against the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 130],
+      "lean": -32,
+      "leg": { "to": [130, 174] },
+      "arm": { "swing": [98, 92] }
+    },
+    "finish": {
+      "hip": [96, 130],
+      "lean": -32,
+      "leg": { "to": [130, 174] },
+      "arm": { "swing": [92, -52] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [84, 137],
+        "to": [52, 86]
+      },
+      {
+        "type": "pad",
+        "from": [94, 144],
+        "to": [118, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 118],
+          [66, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [106, 148],
+          [106, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

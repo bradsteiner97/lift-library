@@ -1,0 +1,91 @@
+{
+  "name": "Reverse-grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back",
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Pulldown station, palms facing you",
+  "steps": [
+    "Hold the bar at shoulder width with your palms facing you.",
+    "Pull it to your upper chest and keep your elbows close to your sides.",
+    "Return until your arms are straight."
+  ],
+  "cue": "Use this if you want the same movement as a chin-up with less weight.",
+  "aka": [
+    "Underhand lat pulldown"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": 0,
+      "arm": { "to": [100, 38] }
+    },
+    "finish": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": -13,
+      "arm": {
+        "swing": [98, -62],
+        "scale": [0.9, 1]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 8],
+          [98, 8]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 148],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [104, 144],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 116],
+          [172, 116]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [112, 119]
+      },
+      {
+        "type": "cable",
+        "from": [104, 13],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

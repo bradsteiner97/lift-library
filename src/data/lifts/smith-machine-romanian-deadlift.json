@@ -1,0 +1,51 @@
+{
+  "name": "Smith machine Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Stand with the bar against your thighs.",
+    "Push your hips straight back and let the bar slide down.",
+    "Stop when you feel a strong stretch.",
+    "Drive your hips forward to stand."
+  ],
+  "cue": "The bar only moves up and down, so your hips must travel back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [102, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "to": [102, 146] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [102, 180],
+          [102, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [32, 0]
+  }
+}

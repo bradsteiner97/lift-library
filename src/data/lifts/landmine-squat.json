@@ -1,0 +1,49 @@
+{
+  "name": "Landmine squat",
+  "group": "Legs",
+  "equipment": "Landmine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Upper back"
+  ],
+  "setup": "Landmine bar held at your chest",
+  "steps": [
+    "Hold the end of the bar at your chest with both hands.",
+    "Sit down between your knees and lean slightly into the bar.",
+    "Stand back up."
+  ],
+  "cue": "The bar keeps you balanced, so it suits people who tip backward in a squat.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [62, 102],
+      "lean": 4,
+      "arm": {
+        "swing": [66, -34],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [58, 175] }
+    },
+    "finish": {
+      "hip": [38, 140],
+      "lean": 26,
+      "arm": {
+        "swing": [66, -34],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [58, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 176]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Push jerk",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Glutes",
+    "Abs"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Hold the bar on the front of your shoulders and dip a few inches.",
+    "Drive up hard with your legs.",
+    "Drop under the bar and catch it overhead with straight arms and bent knees.",
+    "Stand up tall."
+  ],
+  "cue": "Punch yourself under the bar instead of pressing it up.",
+  "aka": [
+    "Power jerk"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 2,
+      "arm": {
+        "swing": [56, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [86, 110],
+      "lean": 4,
+      "arm": { "swing": [-90, -90] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Low-bar squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "quads",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "Squat rack",
+  "steps": [
+    "Rest the bar lower on your back, across your rear shoulders.",
+    "Push your hips back as you lower and let your chest lean forward.",
+    "Stop when your thighs are level with the floor.",
+    "Drive your hips up to stand."
+  ],
+  "cue": "The lean is normal here. It lets your hips do more of the work.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [62, 138],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 54,
+      "arm": {
+        "swing": [166, -40],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-31, 0]
+  }
+}

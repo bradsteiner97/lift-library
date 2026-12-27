@@ -1,0 +1,83 @@
+{
+  "name": "Low row machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Seated low row machine",
+  "steps": [
+    "Sit with your chest on the pad and reach down to the handles.",
+    "Pull them up and back toward your hips.",
+    "Return slowly until your arms are straight."
+  ],
+  "cue": "Pull toward your front pockets.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": { "swing": [46, 40] },
+      "leg": { "to": [102, 174] }
+    },
+    "finish": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": {
+        "swing": [130, 28],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [102, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "pad",
+        "from": [88, 122],
+        "to": [88, 92]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 108],
+          [150, 108]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [150, 180],
+          [150, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [168, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 60],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

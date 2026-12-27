@@ -1,0 +1,49 @@
+{
+  "name": "Dumbbell snatch",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes",
+    "hams",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Traps",
+    "Quads"
+  ],
+  "setup": "One dumbbell on the floor",
+  "steps": [
+    "Squat down and grip a dumbbell between your feet with a flat back.",
+    "Jump up and pull it straight up close to your body.",
+    "Turn your hand over and catch it overhead.",
+    "Lower it and switch sides."
+  ],
+  "cue": "Keep the dumbbell close, as if zipping up a jacket.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 58,
+      "arm": { "swing": [97, 83] },
+      "arm2": { "swing": [120, 60] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "arm2": { "swing": [100, 80] },
+      "leg": { "to": [96, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

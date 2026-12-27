@@ -1,0 +1,61 @@
+{
+  "name": "Band lat pulldown",
+  "group": "Back",
+  "equipment": "Bands",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Band over a high bar, on your knees",
+  "steps": [
+    "Loop a band over a high bar and kneel below it.",
+    "Hold an end in each hand with your arms straight.",
+    "Pull your elbows down to your sides.",
+    "Return slowly."
+  ],
+  "cue": "Move farther from the bar for a longer stretch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 138],
+      "lean": 2,
+      "arm": { "to": [98, 46] },
+      "leg": {
+        "to": [52, 172],
+        "mid": [88, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [86, 138],
+      "lean": -6,
+      "arm": {
+        "swing": [104, -60],
+        "scale": [0.9, 1]
+      },
+      "leg": {
+        "to": [52, 172],
+        "mid": [88, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [170, 180],
+          [170, 6],
+          [96, 6]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [104, 8],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [18, 0]
+  }
+}

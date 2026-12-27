@@ -1,0 +1,74 @@
+{
+  "name": "Preacher hammer curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Preacher bench, one dumbbell",
+  "steps": [
+    "Rest your upper arm on the pad with your thumb pointing up.",
+    "Curl the dumbbell without turning your wrist.",
+    "Lower slowly."
+  ],
+  "cue": "A strong choice for the thick muscle on the thumb side of your forearm.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] },
+      "arm2": { "to": [98, 118] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] },
+      "arm2": { "to": [98, 118] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [17, -4]
+  }
+}

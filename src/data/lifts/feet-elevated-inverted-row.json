@@ -1,0 +1,66 @@
+{
+  "name": "Feet-elevated inverted row",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Bar in a rack, feet on a bench",
+  "steps": [
+    "Hang under a bar and put your heels on a bench.",
+    "Keep your body straight and pull your chest to the bar.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Squeeze your glutes so your hips do not sag.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [107, 140],
+      "lean": -86,
+      "arm": { "to": [62, 88] },
+      "leg": { "to": [178, 142] },
+      "toe": -80
+    },
+    "finish": {
+      "hip": [108, 122],
+      "lean": -78,
+      "arm": { "to": [62, 88] },
+      "leg": { "to": [178, 142] },
+      "toe": -80
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 156,
+        "y": 148,
+        "w": 38,
+        "h": 32
+      },
+      {
+        "type": "bar",
+        "at": [62, 86]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [50, 20]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 86],
+          [60, 86]
+        ],
+        "thin": true
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-24, 0]
+  }
+}

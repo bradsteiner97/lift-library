@@ -1,0 +1,85 @@
+{
+  "name": "Kneeling leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Kneeling leg curl machine",
+  "steps": [
+    "Kneel on the machine with one thigh against the pad and your forearms supported.",
+    "Curl your heel toward your glutes.",
+    "Lower slowly and finish the set before switching."
+  ],
+  "cue": "Squeeze for a second at the top.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 112],
+      "lean": 56,
+      "arm": { "swing": [78, 6] },
+      "leg": { "swing": [112, 176] },
+      "toe": 100,
+      "leg2": {
+        "to": [62, 150],
+        "mid": [96, 148]
+      },
+      "toe2": 100
+    },
+    "finish": {
+      "hip": [104, 112],
+      "lean": 56,
+      "arm": { "swing": [78, 6] },
+      "leg": { "swing": [112, -96] },
+      "toe": -170,
+      "leg2": {
+        "to": [62, 150],
+        "mid": [96, 148]
+      },
+      "toe2": 100
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [52, 156],
+        "to": [108, 156]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [66, 160],
+          [66, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 160],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [136, 118],
+        "to": [170, 118]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [152, 122],
+          [152, 180]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-3, -7]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-14, -4]
+  }
+}

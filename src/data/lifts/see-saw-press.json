@@ -1,0 +1,49 @@
+{
+  "name": "See-saw press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Two dumbbells or kettlebells, seen from the front",
+  "steps": [
+    "Hold two dumbbells at your shoulders.",
+    "Press one overhead.",
+    "As it comes down, press the other one up.",
+    "Keep both moving like a see-saw."
+  ],
+  "cue": "Stay upright. A small sway is fine, but do not bend far to the side.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [20, -92] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [-100, -90] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-78, -92] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [160, -88] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

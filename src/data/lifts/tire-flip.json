@@ -1,0 +1,52 @@
+{
+  "name": "Tire flip",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "glutes",
+    "hams",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Chest",
+    "Forearms"
+  ],
+  "setup": "Large tire",
+  "steps": [
+    "Squat close to the tire with your chest against it and your hands underneath.",
+    "Drive forward and up with your legs.",
+    "Turn your hands over once the tire is at waist height.",
+    "Push it over."
+  ],
+  "cue": "Push into the tire. Do not try to curl it up with your arms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 140],
+      "lean": 58,
+      "arm": { "to": [108, 164] },
+      "leg": { "to": [66, 175] },
+      "leg2": { "to": [38, 172] },
+      "toe": 30
+    },
+    "finish": {
+      "hip": [92, 106],
+      "lean": 24,
+      "arm": { "to": [140, 86] },
+      "leg": { "to": [104, 174] },
+      "leg2": { "to": [68, 172] },
+      "toe": 0
+    },
+    "gear": [
+      {
+        "type": "lever",
+        "pivot": [186, 172],
+        "to": "hand",
+        "pad": true
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, 14]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Dumbbell hip thrust",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Quads"
+  ],
+  "setup": "Upper back on a bench",
+  "steps": [
+    "Rest your upper back on a bench with a dumbbell across your hips.",
+    "Hold it in place with both hands.",
+    "Drive your hips up until your body is level.",
+    "Squeeze, then lower."
+  ],
+  "cue": "Put a folded towel under the dumbbell.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      },
+      {
+        "type": "dumbbell",
+        "at": "hips",
+        "view": "end"
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

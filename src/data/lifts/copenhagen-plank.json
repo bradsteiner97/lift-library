@@ -1,0 +1,49 @@
+{
+  "name": "Copenhagen plank",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "adductors",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Shoulders"
+  ],
+  "setup": "Top leg on a bench, seen from the front",
+  "steps": [
+    "Lie on your side with your forearm on the floor and the inside of your top leg on a bench.",
+    "Lift your hips until your body is straight.",
+    "Hold for the set time, then switch sides."
+  ],
+  "cue": "Rest your knee on the bench instead of your foot to make it easier.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [96, 146],
+      "lean": 76,
+      "arm": {
+        "swing": [90, 4],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "swing": [-94, -92] },
+      "leg": {
+        "to": [28, 162],
+        "mid": [60, 158]
+      },
+      "leg2": {
+        "to": [26, 136],
+        "mid": [60, 138]
+      }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 8,
+        "y": 141,
+        "w": 38,
+        "h": 39
+      }
+    ]
+  }
+}

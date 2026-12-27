@@ -1,0 +1,37 @@
+{
+  "name": "Plate pinch",
+  "group": "Biceps",
+  "equipment": "Other",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Two smooth plates, seen from the front",
+  "steps": [
+    "Put two plates together with the smooth sides out.",
+    "Pinch them between your thumb and fingers.",
+    "Stand tall and hold for the set time."
+  ],
+  "cue": "Keep the plates away from your feet in case they slip.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [80, 88] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 14
+      },
+      {
+        "type": "plate",
+        "at": "hand2",
+        "r": 14
+      }
+    ]
+  }
+}

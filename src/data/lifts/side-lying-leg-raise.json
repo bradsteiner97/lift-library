@@ -1,0 +1,51 @@
+{
+  "name": "Side-lying leg raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abductors",
+    "glutes"
+  ],
+  "alsoWorks": [],
+  "setup": "Lying on your side, seen from the front",
+  "steps": [
+    "Lie on your side with your legs straight.",
+    "Lift your top leg with your toes pointing forward.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Lift only until you feel the side of your hip working.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [96, 156],
+      "lean": 82,
+      "arm": {
+        "swing": [0, -20],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [100, 170],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "swing": [172, 176] },
+      "leg2": { "swing": [172, 176] }
+    },
+    "finish": {
+      "hip": [96, 156],
+      "lean": 82,
+      "arm": {
+        "swing": [0, -20],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [100, 170],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "swing": [172, 176] },
+      "leg2": { "swing": [-146, -146] }
+    },
+    "gear": [],
+    "track": "foot2",
+    "pathOffset": [-8, -6]
+  }
+}

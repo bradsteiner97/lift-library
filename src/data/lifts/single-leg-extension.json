@@ -1,0 +1,78 @@
+{
+  "name": "Single-leg extension",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [],
+  "setup": "Leg extension machine, one leg",
+  "steps": [
+    "Set up as for a normal leg extension with one leg behind the roller.",
+    "Straighten that leg fully and pause.",
+    "Lower slowly, then switch legs after the set."
+  ],
+  "cue": "Match the reps of your weaker leg.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 126],
+      "lean": -8,
+      "arm": {
+        "swing": [96, 60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 98] },
+      "leg2": { "swing": [4, 98] }
+    },
+    "finish": {
+      "hip": [74, 126],
+      "lean": -8,
+      "arm": {
+        "swing": [96, 60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 6] },
+      "toe": -50,
+      "leg2": { "swing": [4, 98] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [62, 139],
+        "to": [102, 140]
+      },
+      {
+        "type": "pad",
+        "from": [60, 126],
+        "to": [52, 72]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [82, 144],
+          [82, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [111, 132],
+        "to": "shin"
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [5, -5]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [15, 6]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Cable leg extension",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley and an ankle strap",
+  "steps": [
+    "Face away from a low pulley with the strap on one ankle.",
+    "Lift that thigh until it is level and hold it there.",
+    "Straighten your knee, then bend it slowly."
+  ],
+  "cue": "Hold a post or bench for balance.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 102],
+      "lean": 0,
+      "arm": { "swing": [24, -10] },
+      "leg": { "swing": [20, 110] },
+      "leg2": { "to": [92, 174] },
+      "toe": 10
+    },
+    "finish": {
+      "hip": [96, 102],
+      "lean": 0,
+      "arm": { "swing": [24, -10] },
+      "leg": { "swing": [20, 14] },
+      "leg2": { "to": [92, 174] },
+      "toe": -50,
+      "toe2": 0
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [30, 166],
+        "to": "foot",
+        "end": "cuff"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [148, 180],
+          [148, 60]
+        ]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [14, 6]
+  }
+}

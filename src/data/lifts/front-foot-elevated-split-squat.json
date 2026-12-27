@@ -1,0 +1,61 @@
+{
+  "name": "Front-foot-elevated split squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Front foot on a low platform",
+  "steps": [
+    "Place your front foot on a plate or step 2 to 4 inches high.",
+    "Lower straight down until your back knee nearly touches the floor.",
+    "Push through your front foot to rise."
+  ],
+  "cue": "The raised foot gives you a deeper stretch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 106],
+      "lean": 2,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [112, 166] },
+      "leg2": { "to": [52, 168] },
+      "toe2": 55
+    },
+    "finish": {
+      "hip": [88, 134],
+      "lean": 4,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [112, 166] },
+      "leg2": { "to": [46, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 96,
+        "y": 170,
+        "w": 46,
+        "h": 10
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-32, 0]
+  }
+}

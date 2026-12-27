@@ -1,0 +1,40 @@
+{
+  "name": "Jump squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Calves",
+    "Hamstrings"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Squat down about halfway.",
+    "Swing your arms and jump as high as you can.",
+    "Land softly with bent knees.",
+    "Reset, then go again."
+  ],
+  "cue": "Stop the set when your jumps get lower.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 132],
+      "lean": 38,
+      "arm": { "swing": [120, 110] },
+      "leg": { "to": [98, 175] }
+    },
+    "finish": {
+      "hip": [98, 82],
+      "lean": 0,
+      "arm": { "swing": [-34, -46] },
+      "leg": { "to": [98, 154] },
+      "toe": 55
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-28, 0]
+  }
+}

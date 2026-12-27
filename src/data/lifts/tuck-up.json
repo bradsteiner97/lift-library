@@ -1,0 +1,42 @@
+{
+  "name": "Tuck-up",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie flat with your arms overhead and your legs straight.",
+    "Pull your knees to your chest as you sit up.",
+    "Hug your shins, then lower with control."
+  ],
+  "cue": "An easier version of the V-up.",
+  "aka": [
+    "Jackknife sit-up"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 169],
+      "lean": -90,
+      "arm": { "swing": [-154, -164] },
+      "leg": { "swing": [-2, -2] },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [112, 169],
+      "lean": -24,
+      "bend": 14,
+      "arm": { "swing": [20, 10] },
+      "leg": { "swing": [-50, 70] },
+      "toe": 0
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-10, -14]
+  }
+}

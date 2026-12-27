@@ -3,7 +3,7 @@
 **Owner:** tell Claude the name, for example "add the Pendlay row to the lift library". Claude does the rest and shows you the drawing before it goes live.
 
 ## Steps for the agent
-1. Check that it isn't already there, including under `aka` and `variations`. A small change of grip or stance belongs in the main lift's `variations`.
+1. Check that it isn't already there, including under `aka` and `variations`. A version people search for by name gets its own file. A tiny change, such as tempo, belongs in the main lift's `variations`.
 2. Find the lift that looks most like it and copy it: `npm run new-lift -- "Name of the lift" similar-lift-file-name`
 3. Rewrite the words: `group`, `equipment`, `muscles` (red on the drawing), `alsoWorks`, `setup`, 3 to 5 `steps`, one `cue`. Allowed values are in `src/data/schema.ts`.
 4. Change the poses (below).

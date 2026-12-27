@@ -1,0 +1,65 @@
+{
+  "name": "Chest-supported rear delt raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Chest on an incline bench, seen from the front",
+  "steps": [
+    "Lie face down on a low incline bench with your arms hanging.",
+    "Raise your arms out to the sides with a slight bend in your elbows.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Keep your chest on the pad so you cannot swing.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 122],
+      "lean": 0,
+      "arm": { "swing": [82, 94] },
+      "leg": { "to": [116, 176] }
+    },
+    "finish": {
+      "hip": [100, 122],
+      "lean": 0,
+      "arm": { "swing": [4, -2] },
+      "leg": { "to": [116, 176] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [100, 100],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [88, 96],
+        "to": [112, 96],
+        "thick": 10
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

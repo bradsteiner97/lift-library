@@ -1,0 +1,60 @@
+{
+  "name": "Cable rear delt row",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "Pulley at chest height, rope",
+  "steps": [
+    "Hold a rope with your palms facing down and step back.",
+    "Pull toward your upper chest with your elbows high and wide.",
+    "Squeeze your upper back, then return slowly."
+  ],
+  "cue": "Your elbows stay level with your shoulders the whole time.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 102],
+      "lean": -3,
+      "arm": { "swing": [-10, -8] },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "finish": {
+      "hip": [70, 102],
+      "lean": -5,
+      "arm": {
+        "swing": [176, 6],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "cable",
+        "from": [170, 62],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [0, -16]
+  }
+}

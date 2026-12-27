@@ -1,0 +1,44 @@
+{
+  "name": "Kettlebell around the body",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "abs",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "One kettlebell, seen from the front",
+  "steps": [
+    "Stand tall and hold a kettlebell in front of your hips.",
+    "Pass it from hand to hand in a circle around your body.",
+    "Finish the set, then change direction."
+  ],
+  "cue": "Your hips stay still while the kettlebell moves.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [96, 116] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [60, 70] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, 18]
+  }
+}

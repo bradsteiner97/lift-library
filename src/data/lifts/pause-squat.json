@@ -1,0 +1,74 @@
+{
+  "name": "Pause squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs",
+    "Lower back"
+  ],
+  "setup": "Squat rack",
+  "steps": [
+    "Squat down as you normally would.",
+    "Hold still at the bottom for two to three seconds.",
+    "Stay tight, then drive up without bouncing."
+  ],
+  "cue": "Use about three quarters of your normal weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [67, 144],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 44,
+      "arm": {
+        "swing": [156, -47],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-31, 0]
+  }
+}

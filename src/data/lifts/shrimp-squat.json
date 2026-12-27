@@ -1,0 +1,42 @@
+{
+  "name": "Shrimp squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "One leg, holding your back foot",
+  "steps": [
+    "Stand on one leg and hold your other foot behind you.",
+    "Lower until your back knee touches the floor.",
+    "Drive through your whole foot to stand."
+  ],
+  "cue": "Hold on to a post with your free hand while you learn.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 102],
+      "lean": 4,
+      "arm": { "swing": [30, 10] },
+      "arm2": { "to": [76, 102] },
+      "leg": { "to": [94, 175] },
+      "leg2": { "swing": [100, -110] },
+      "toe2": -160
+    },
+    "finish": {
+      "hip": [72, 136],
+      "lean": 42,
+      "arm": { "swing": [6, 0] },
+      "arm2": { "to": [62, 126] },
+      "leg": { "to": [98, 175] },
+      "leg2": { "swing": [100, -128] },
+      "toe2": -160
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-30, 0]
+  }
+}

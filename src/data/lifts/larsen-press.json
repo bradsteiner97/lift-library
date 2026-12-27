@@ -1,0 +1,78 @@
+{
+  "name": "Larsen press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Flat bench, feet off the floor",
+  "steps": [
+    "Lie on the bench and hold your legs out straight, off the floor.",
+    "Lower the bar to your chest and pause for a moment.",
+    "Press up without letting your legs drop."
+  ],
+  "cue": "Without your legs to help, expect to use less weight than usual.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": {
+        "swing": [-3, 3],
+        "scale": [0.9, 0.9]
+      },
+      "arm": {
+        "swing": [32, -90],
+        "scale": [0.8, 1]
+      },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": {
+        "swing": [-3, 3],
+        "scale": [0.9, 0.9]
+      },
+      "arm": { "swing": [-88, -90] },
+      "toe": -60
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      }
+    ]
+  }
+}

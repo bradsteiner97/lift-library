@@ -1,0 +1,44 @@
+{
+  "name": "Single-arm dumbbell press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Standing, one dumbbell, seen from the front",
+  "steps": [
+    "Hold one dumbbell at your shoulder and keep your other arm at your side.",
+    "Press straight up until your arm is straight.",
+    "Lower slowly, then switch sides after the set."
+  ],
+  "cue": "Do not lean to the side to get the weight up.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [20, -92] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-78, -92] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      }
+    ],
+    "oneSide": true
+  }
+}

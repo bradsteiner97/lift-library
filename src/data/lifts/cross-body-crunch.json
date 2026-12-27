@@ -1,0 +1,54 @@
+{
+  "name": "Cross-body crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your knees bent and one ankle on the opposite knee.",
+    "Curl up and turn one elbow toward the raised knee.",
+    "Lower slowly, then switch sides after the set."
+  ],
+  "cue": "Turn from your ribs, not from your neck.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": {
+        "swing": [-60, -190],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 175] },
+      "leg2": {
+        "to": [136, 150],
+        "mid": [116, 136]
+      },
+      "toe2": -60
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 40,
+      "arm": {
+        "swing": [-12, -160],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 175] },
+      "leg2": {
+        "to": [136, 150],
+        "mid": [116, 136]
+      },
+      "toe2": -60
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-14, -12]
+  }
+}

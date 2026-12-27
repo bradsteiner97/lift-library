@@ -1,0 +1,46 @@
+{
+  "name": "Bodyweight lunge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall with your hands on your hips.",
+    "Step forward and lower until both knees are bent to about 90 degrees.",
+    "Push off your front foot to return."
+  ],
+  "cue": "Move slowly until you can do 15 without wobbling.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 0,
+      "leg": { "to": [86, 175] },
+      "leg2": { "to": [90, 174] },
+      "arm": {
+        "swing": [140, 20],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [92, 132],
+      "lean": 4,
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55,
+      "arm": {
+        "swing": [140, 20],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [-30, -6]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Seated kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Bench without back support",
+  "steps": [
+    "Sit tall on a bench with a kettlebell at each shoulder.",
+    "Press up until your arms are straight.",
+    "Lower slowly to your shoulders."
+  ],
+  "cue": "Plant your feet and do not lean back.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [75, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [-80, -88] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 20
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2",
+        "angle": 160
+      }
+    ]
+  }
+}

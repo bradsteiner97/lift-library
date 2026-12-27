@@ -1,0 +1,40 @@
+{
+  "name": "Single-leg glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with one foot flat and the other leg straight.",
+    "Push through your heel and lift your hips.",
+    "Keep your hips level at the top, then lower."
+  ],
+  "cue": "If your hamstrings cramp, bring your heel closer to you.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 168],
+      "lean": -90,
+      "arm": { "swing": [6, 4] },
+      "leg": { "to": [136, 175] },
+      "leg2": { "swing": [-20, -20] }
+    },
+    "finish": {
+      "hip": [99, 146],
+      "lean": -118,
+      "look": 26,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [136, 175] },
+      "leg2": { "swing": [-28, -28] }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -24]
+  }
+}

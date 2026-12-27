@@ -1,0 +1,57 @@
+{
+  "name": "Dumbbell front squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Dumbbells on your shoulders",
+  "steps": [
+    "Rest one end of each dumbbell on the front of your shoulders.",
+    "Keep your elbows up as you sit down.",
+    "Stand up by pushing through your whole foot."
+  ],
+  "cue": "If your elbows drop, your back will round.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": {
+        "swing": [38, -120],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [72, 142],
+      "lean": 26,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [30, -128],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "front",
+    "pathOffset": [32, 0]
+  }
+}

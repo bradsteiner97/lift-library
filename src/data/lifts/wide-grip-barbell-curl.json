@@ -1,0 +1,41 @@
+{
+  "name": "Wide-grip barbell curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Hold the bar outside shoulder width with your palms forward.",
+    "Curl it toward your chest with your elbows close to your sides.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "A wide grip puts more work on the inner part of your biceps.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [70, 68] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [76, -62] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

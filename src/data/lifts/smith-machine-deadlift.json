@@ -1,0 +1,51 @@
+{
+  "name": "Smith machine deadlift",
+  "group": "Back",
+  "equipment": "Smith machine",
+  "muscles": [
+    "glutes",
+    "hams",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Smith machine, bar set low",
+  "steps": [
+    "Set the bar at its lowest position and stand with it over your mid foot.",
+    "Grip it with a flat back and push the floor away.",
+    "Stand tall.",
+    "Lower under control."
+  ],
+  "cue": "Raise the stops if you cannot reach the bar with a flat back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [104, 152] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [104, 180],
+          [104, 4]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

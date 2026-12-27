@@ -1,0 +1,55 @@
+{
+  "name": "Front lever",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "Pull-up bar or rings",
+  "steps": [
+    "Hang from the bar with straight arms.",
+    "Pull with your back until your whole body is level with the floor, face up.",
+    "Hold for the set time."
+  ],
+  "cue": "Start with your knees tucked, then straighten one leg at a time.",
+  "variations": [
+    "Knees tucked",
+    "One leg straight"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 56],
+      "lean": -88,
+      "arm": { "to": [58, 5] },
+      "leg": { "swing": [2, 2] },
+      "toe": -50
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [58, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 1],
+          [20, 1],
+          [20, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [6, 180],
+          [40, 180]
+        ]
+      }
+    ]
+  }
+}

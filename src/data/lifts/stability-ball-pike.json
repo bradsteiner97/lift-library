@@ -1,0 +1,45 @@
+{
+  "name": "Stability ball pike",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Hip flexors"
+  ],
+  "setup": "Shins on a stability ball",
+  "steps": [
+    "Start in a push-up position with your shins on the ball.",
+    "Keep your legs straight and lift your hips toward the ceiling.",
+    "Lower slowly."
+  ],
+  "cue": "Bend your knees and tuck them in for an easier version.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 137],
+      "lean": 82,
+      "arm": { "to": [135, 176] },
+      "leg": { "to": [20, 130] },
+      "toe": 120
+    },
+    "finish": {
+      "hip": [96, 94],
+      "lean": 132,
+      "arm": { "to": [135, 176] },
+      "leg": { "to": [54, 142] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": [44, 160],
+        "r": 20
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, 0]
+  }
+}

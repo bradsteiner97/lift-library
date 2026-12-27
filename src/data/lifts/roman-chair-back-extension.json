@@ -1,0 +1,77 @@
+{
+  "name": "Roman chair back extension",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "lower-back",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Flat back extension bench",
+  "steps": [
+    "Lie with your hips on the pad and your heels under the roller, facing the floor.",
+    "Lower your upper body until it hangs down.",
+    "Lift until your body is level with the floor."
+  ],
+  "cue": "Come up only to level. Go slowly at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 98],
+      "lean": 168,
+      "arm": {
+        "swing": [120, 20],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "finish": {
+      "hip": [96, 98],
+      "lean": 92,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [178, 178] },
+      "toe": 100
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [72, 112],
+        "to": [98, 112],
+        "thick": 10
+      },
+      {
+        "type": "frame",
+        "points": [
+          [86, 118],
+          [86, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [26, 180],
+          [26, 86]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [32, 90]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [12, 6]
+  }
+}

@@ -1,152 +1,185 @@
-import { add, angleOf, capsule, dir, mix, num, P, unit, type Pt } from './geometry.ts';
+import { add, capsule, dir, mix, num, P, unit, type Pt } from './geometry.ts';
 import type { Drawing, Muscle, Solved } from './types.ts';
 
 type Chain = [Pt, Pt, Pt];
-/** Drawn twice: a thick dark pass, then the fill, so overlapping parts share one clean outline. */
+/** How wide a limb is at `t` along its bone: toward its front, then toward its back. */
+type Width = [t: number, front: number, back: number];
+
+/** A smooth closed line through every point. */
+function smooth(p: Pt[]): string {
+  const n = p.length, at = (i: number) => p[(i + n) % n], k = 1 / 6;
+  let d = `M${P(p[0])}`;
+  for (let i = 0; i < n; i++) {
+    const [a, b, c, e] = [at(i - 1), at(i), at(i + 1), at(i + 2)];
+    d += `C${P([b[0] + (c[0] - a[0]) * k, b[1] + (c[1] - a[1]) * k])} ${P([c[0] - (e[0] - b[0]) * k, c[1] - (e[1] - b[1]) * k])} ${P(c)}`;
+  }
+  return d + 'Z';
+}
+/** A point beside a bone: `t` along it, `k` toward its front. */
+const beside = (a: Pt, b: Pt, t: number, k: number): Pt => {
+  const d = unit(a, b);
+  return add(mix(a, b, t), [d[1], -d[0]], k);
+};
+const outline = (a: Pt, b: Pt, w: Width[], side = 1) =>
+  smooth([...w.map(([t, k]) => beside(a, b, t, k * side)), ...[...w].reverse().map(([t, , k]) => beside(a, b, t, -k * side))]);
+
+/** Drawn twice: first slightly larger in the background colour, so overlapping limbs are parted by a fine gap instead of an outline. */
 const group = (parts: string[], cls: string) => {
   const d = parts.map((p) => `<path d="${p}"/>`).join('');
-  return `<g class="o">${d}</g><g class="${cls}">${d}</g>`;
+  return `<g class="gap">${d}</g><g class="${cls}">${d}</g>`;
 };
-const armParts = (a: Chain) => [
-  capsule(a[0], 6, a[1], 4.4),
-  capsule(a[1], 4.7, a[2], 3.1),
-  capsule(a[2], 3.9, add(a[2], unit(a[1], a[2]), 2), 3.6),
-];
-const legParts = (l: Chain, toe: number, foot = 11) => {
-  const calf = add(l[1], unit(l[1], l[2]), 13), fw = dir(toe);
+
+const UPPER_ARM: Width[] = [[-0.2, 3.6, 4], [0, 5.9, 6.1], [0.2, 5.6, 6], [0.42, 5, 5.1], [0.62, 4.9, 4.4], [0.85, 3.7, 3.4], [1.06, 2.6, 2.8]];
+const FOREARM: Width[] = [[-0.06, 2.6, 2.8], [0.12, 4, 3.5], [0.3, 4.3, 3.7], [0.6, 3.1, 2.9], [0.9, 2.1, 2.1], [1.02, 2, 2]];
+const THIGH: Width[] = [[-0.12, 5.4, 6], [0.04, 8, 8.6], [0.25, 8.8, 8.2], [0.5, 8.1, 7], [0.75, 6.3, 5.4], [0.92, 5.3, 4.7], [1.05, 4, 3.8]];
+const SHIN: Width[] = [[-0.06, 4, 3.6], [0.06, 4.9, 4.6], [0.2, 4.4, 6], [0.36, 3.7, 6.2], [0.55, 3.2, 4.6], [0.78, 2.7, 3], [1.03, 2.5, 2.7]];
+const THIGH_FRONT: Width[] = [[-0.12, 6.4, 5], [0.04, 8.4, 7.4], [0.25, 8.9, 7.6], [0.5, 8, 6.7], [0.75, 6, 5.7], [0.92, 5, 5.1], [1.05, 3.9, 3.9]];
+const SHIN_FRONT: Width[] = [[-0.06, 3.8, 3.8], [0.06, 4.6, 4.7], [0.24, 5.4, 5.7], [0.42, 4.9, 4.8], [0.65, 3.4, 3.3], [0.85, 2.6, 2.6], [1.03, 2.5, 2.5]];
+
+const arm = (a: Chain) => {
+  const w = unit(a[1], a[2]);
+  return [outline(a[0], a[1], UPPER_ARM), outline(a[1], a[2], FOREARM), capsule(add(a[2], w, 0.6), 2.9, add(a[2], w, 4), 2.5)];
+};
+/** `side` is 1 when the front of the bone (or, face on, its outer edge) is to the right as the leg hangs down. */
+const leg = (l: Chain, toe: number, front = false, side = 1) => {
+  const fw = dir(toe), down: Pt = [-fw[1], fw[0]], foot = (x: number, y: number) => add(l[2], fw, x, down, y);
   return [
-    capsule(l[0], 8.6, l[1], 5.8), capsule(l[1], 5.8, calf, 5.9), capsule(calf, 5.9, l[2], 3.5),
-    capsule(add(l[2], fw, -2), 3.6, add(l[2], fw, foot), 2.6),
+    outline(l[0], l[1], front ? THIGH_FRONT : THIGH, side), outline(l[1], l[2], front ? SHIN_FRONT : SHIN, side),
+    front
+      ? capsule(l[2], 2.7, add(l[2], fw, 7), 3)
+      : smooth([foot(-3.4, -1.5), foot(1.6, -3.4), foot(6, -0.6), foot(11.5, 1.2), foot(13.2, 2.8), foot(12, 3.9), foot(4, 3.9), foot(-3.4, 3.9), foot(-4.5, 1.8)]),
   ];
 };
-const shorts = (l: Chain) => capsule(l[0], 8.9, mix(l[0], l[1], 0.55), 7.7);
-const blob = (c: Pt, axis: Pt, rx: number, ry: number) =>
-  `<ellipse class="m" cx="${num(c[0])}" cy="${num(c[1])}" rx="${rx}" ry="${ry}" transform="rotate(${num(angleOf([0, 0], axis))} ${P(c)})"/>`;
-/** A muscle on a limb: `t` along the bone, `k` toward its front. */
-const onLimb = (L: Chain, bone: 0 | 1, t: number, k: number, rx: number, ry: number, side = 1) => {
-  const d = unit(L[bone], L[bone + 1]);
-  return blob(add(mix(L[bone], L[bone + 1], t), [d[1], -d[0]], k * side), d, rx, ry);
+/** Fitted shorts: the thigh again, cut straight across above the knee. */
+const shorts = (l: Chain, front = false, side = 1) => {
+  const w = (front ? THIGH_FRONT : THIGH).slice(0, 4), e = 0.35;
+  const right = w.map(([t, k]) => beside(l[0], l[1], t, (k + e) * side)), left = [...w].reverse().map(([t, , k]) => beside(l[0], l[1], t, -(k + e) * side));
+  return `M${right.map(P).join('L')}L${left.map(P).join('L')}Z`;
 };
 
-const ON_ARM: Muscle[] = ['delts', 'rear-delts', 'biceps', 'triceps', 'forearms'];
-const ON_LEG: Muscle[] = ['quads', 'hams', 'glutes', 'calves', 'adductors', 'abductors'];
+/** A point on the torso: `x` out from the spine, `y` up from the hips, where 23 is the waist and 46 the shoulders. Follows the curl of the back. */
+const onTorso = (s: Solved) => {
+  const len = (a: Pt, b: Pt) => Math.hypot(b[0] - a[0], b[1] - a[1]) / 23, low = len(s.hip, s.waist), high = len(s.waist, s.sh);
+  return (x: number, y: number): Pt => {
+    const k = Math.min(1, Math.max(0, (y - 17) / 12));
+    const a = add(s.hip, s.u, y * low, s.f, x), b = add(s.waist, s.u2, (y - 23) * high, s.f2, x);
+    return mix(a, b, k);
+  };
+};
+type Spot = [number, number];
+const shape = (at: (x: number, y: number) => Pt, pts: Spot[], k = 1) => smooth(pts.map(([x, y]) => at(x * k, y)));
 
-function sideMuscle(m: Muscle, s: Solved): string {
-  const { u, u2, f, f2 } = s;
-  switch (m) {
-    case 'chest': return blob(add(s.sh, u2, -11, f2, 4.6), u2, 10, 4.2);
-    case 'back': return blob(add(s.sh, u2, -20, f2, -4.4), u2, 15, 4.2);
-    case 'lower-back': return blob(add(s.hip, u, 15, f, -4), u, 10, 3.4);
-    case 'traps': return blob(add(s.sh, u2, 3, f2, -3.5), u2, 9, 3.6);
-    case 'abs': return blob(add(s.waist, u2, -4, f, 3.8), u, 12, 3.2);
-    case 'obliques': return blob(add(s.waist, u, -4, f, 0.5), u, 9, 4);
-    case 'delts': return onLimb(s.arm, 0, 0.1, 0, 7.2, 5.4);
-    case 'rear-delts': return onLimb(s.arm, 0, 0.1, -1.6, 7, 4.2);
-    case 'biceps': return onLimb(s.arm, 0, 0.55, 1.8, 8, 3);
-    case 'triceps': return onLimb(s.arm, 0, 0.5, -1.8, 9, 3);
-    case 'forearms': return onLimb(s.arm, 1, 0.35, 0.4, 7.5, 3.2);
-    case 'quads': return onLimb(s.leg, 0, 0.55, 2.6, 13, 4);
-    case 'hams': return onLimb(s.leg, 0, 0.55, -2.8, 12, 3.6);
-    case 'glutes': case 'abductors': return blob(add(s.hip, u, 1, f, -4.5), u, 7, 4.4);
-    case 'calves': return onLimb(s.leg, 1, 0.33, -2, 8, 3.2);
-    case 'adductors': return onLimb(s.leg, 0, 0.45, 0, 11, 3.6);
-  }
-}
+const TORSO_SIDE: Spot[] = [
+  [3.2, 53], [3.9, 47], [7.6, 43], [9.8, 37], [9.4, 31], [7.6, 25], [7, 17], [7.4, 8], [6.8, 0], [2, -6], [-5, -6.5], [-8.8, -2],
+  [-8.8, 4], [-6.6, 11], [-5.4, 17], [-6.6, 25], [-8.4, 33], [-8.2, 40], [-6, 46], [-3.6, 50], [-3.2, 54],
+];
+const HALF_TORSO: Spot[] = [[3.6, 55], [4.3, 49.5], [9, 46.8], [16, 44.5], [18, 40], [15.6, 34], [14.4, 28], [11.8, 20], [11, 13], [12.6, 5], [13.6, -2], [9, -7]];
 
-function frontMuscle(m: Muscle, s: Solved, oneSide = false): string {
-  const { u, u2, f, f2 } = s;
-  const pair = (fn: (k: 1 | -1, arm: Chain, leg: Chain) => string) => fn(1, s.arm, s.leg) + (oneSide ? '' : fn(-1, s.arm2, s.leg2));
-  switch (m) {
-    case 'chest': return pair((k) => blob(add(s.sh, u2, -11, f2, 7.6 * k), f2, 7, 5));
-    case 'traps': return pair((k) => blob(add(s.sh, u2, 0.5, f2, 6.5 * k), add([0, 0], f2, k, u2, -0.45), 6.5, 3));
-    case 'back': return pair((k) => blob(add(s.sh, u2, -20, f2, 8 * k), add([0, 0], u2, 1, f2, 0.3 * k), 12, 4.6));
-    case 'lower-back': return pair((k) => blob(add(s.hip, u, 13, f, 3.6 * k), u, 8, 2.8));
-    case 'abs': return pair((k) => blob(add(s.hip, u, 15, f, 3.6 * k), u, 10, 3));
-    case 'obliques': return pair((k) => blob(add(s.hip, u, 16, f, 9 * k), u, 9, 2.6));
-    case 'delts': case 'rear-delts': return pair((_, a) => onLimb(a, 0, 0.08, 0, 6.6, 5.4));
-    case 'biceps': case 'triceps': return pair((_, a) => onLimb(a, 0, 0.55, 0, 8, 3.2));
-    case 'forearms': return pair((_, a) => onLimb(a, 1, 0.35, 0, 7.5, 3));
-    case 'quads': case 'hams': return pair((_, _a, l) => onLimb(l, 0, 0.55, 0, 13, 4.4));
-    case 'adductors': return pair((k, _, l) => onLimb(l, 0, 0.42, 3, 12, 3.2, k));
-    case 'abductors': return pair((k) => blob(add(s.hip, u, 1, f, 13 * k), u, 6.5, 3.4));
-    case 'glutes': return pair((k) => blob(add(s.hip, u, -2, f, 7 * k), u, 6.5, 5.6));
-    case 'calves': return pair((_, _a, l) => onLimb(l, 1, 0.33, 0, 8, 3.8));
-  }
-}
+/** Muscles on the torso seen from the side, front at positive x. */
+const SIDE: Partial<Record<Muscle, Spot[][]>> = {
+  chest: [[[1.5, 43], [6.6, 42.4], [9.3, 37], [8.8, 32], [5, 30.4], [0.5, 33], [-0.6, 38]]],
+  back: [[[-5.4, 40], [-8, 36], [-7.6, 29], [-5.6, 20], [-3, 14], [0, 20], [2, 29], [0, 37]]],
+  'lower-back': [[[-6.4, 9], [-5, 16], [-5.4, 23], [-3.4, 24], [-2.2, 16], [-2.8, 8], [-4.6, 5.5]]],
+  traps: [[[-2.6, 53], [-4.8, 48], [-7.4, 43], [-7.8, 36], [-5, 38], [-2, 44], [-0.6, 49]]],
+  abs: [27, 21, 15].map((y) => [[3, y + 2.2], [6.8, y + 2.2], [6.7, y - 2.2], [3, y - 2.2]] as Spot[]).concat([[[2.8, 10.4], [6.7, 10.4], [6.5, 3], [4, 1.5]]]),
+  obliques: [[[-3.6, 24], [1.6, 26.5], [2, 18], [1.4, 9], [-2, 10], [-4, 16]]],
+};
+/** Right half of the body seen face on. Mirrored for the left. */
+const FRONT: Partial<Record<Muscle, Spot[][]>> = {
+  chest: [[[0.8, 42.4], [7, 43], [13.6, 40.4], [13.4, 35.4], [9, 31.4], [3.4, 31], [0.8, 32.6]]],
+  traps: [[[3.8, 52], [5, 48.6], [13, 45.6], [8, 44.6], [3, 45.4]]],
+  back: [[[14.8, 37], [15, 32], [13.4, 25], [11.2, 18.4], [10.8, 25], [12.6, 32]]],
+  'lower-back': [[[10.8, 18], [11.2, 12], [10, 8], [9.2, 13]]],
+  abs: [27.2, 21.4, 15.6].map((y) => [[0.7, y + 2.3], [5.6, y + 2.3], [5.4, y - 2.3], [0.7, y - 2.3]] as Spot[]).concat([[[0.7, 12.2], [5.2, 12.2], [4.4, 5], [0.7, 1.6]]]),
+  obliques: [[[11.8, 28], [12, 23], [10.6, 17], [10.8, 11], [7.4, 9.6], [6.8, 17], [7.6, 25]]],
+  glutes: [[[10, 8], [12.8, 4], [13, -3], [10, -7], [8.4, 0]]],
+  abductors: [[[9.6, 9], [12.6, 5], [13.4, -3], [10.6, -8], [8.6, 0]]],
+};
+const REAR: typeof FRONT = {
+  ...FRONT,
+  traps: [[[0.5, 54], [3.6, 50], [13.6, 45.6], [7, 40], [0.5, 27]]],
+  back: [[[14.4, 38], [14.6, 31], [12, 21], [6, 13], [1.6, 11.5], [2.4, 23], [6.6, 34]]],
+  'lower-back': [[[0.6, 21], [4, 19], [4.6, 11], [2.6, 5], [0.6, 6]]],
+  glutes: [[[0.8, 4], [5, 7.6], [11, 5], [12.4, -2], [8.6, -8.4], [2.6, -8], [0.8, -4]]],
+};
 
-function headShape(s: Solved, view: Drawing['view']) {
-  const hf: Pt = [-s.h[1], s.h[0]];
-  const at = (x: number, y: number) => P(add(s.head, s.h, y, hf, x));
+/** Muscles on the limbs, as widths along the bone: from the first edge to the second. */
+const LIMB: Partial<Record<Muscle, { on: 'arm' | 'leg'; bone: 0 | 1; side: Width[][]; front: Width[][] }>> = {
+  delts: { on: 'arm', bone: 0, side: [[[-0.17, 2.6, 2.8], [0, 5.4, 5.6], [0.2, 4.8, 5], [0.4, 1.8, 2], [0.5, 0.2, 0.2]]], front: [[[-0.17, 2.6, 2.8], [0, 5.4, 5.4], [0.2, 4.8, 4.6], [0.4, 1.8, 1.8], [0.5, 0.2, 0.2]]] },
+  'rear-delts': { on: 'arm', bone: 0, side: [[[-0.17, 0, 3], [0, 0.6, 5.6], [0.2, 0.6, 5.2], [0.4, 0.4, 2.8], [0.5, -0.8, 1.4]]], front: [[[-0.17, 2.6, 2.8], [0, 5.4, 5.4], [0.2, 4.8, 4.6], [0.4, 1.8, 1.8], [0.5, 0.2, 0.2]]] },
+  biceps: { on: 'arm', bone: 0, side: [[[0.3, 3, -1.4], [0.45, 4.4, -0.4], [0.64, 4.4, -0.2], [0.82, 3.3, -0.6], [0.96, 1.8, -1]]], front: [[[0.28, 1, 1], [0.45, 3.1, 3.1], [0.64, 3.2, 3.2], [0.82, 2.2, 2.2], [0.96, 0.5, 0.5]]] },
+  triceps: { on: 'arm', bone: 0, side: [[[0.2, -1.6, 4], [0.36, -0.4, 4.9], [0.55, -0.2, 4.2], [0.75, -0.6, 3.3], [0.92, -1.4, 2.4]]], front: [[[0.2, 3.6, -0.6], [0.4, 4.6, -0.3], [0.6, 4, -0.4], [0.82, 2.4, -0.9]], [[0.22, -0.8, 3.4], [0.4, -0.4, 4.4], [0.55, -0.5, 3.6], [0.7, -1.2, 2.2]]] },
+  forearms: { on: 'arm', bone: 1, side: [[[0.04, 1.6, 0.6], [0.2, 3.7, 1], [0.38, 3.4, 1], [0.65, 1.8, 0.4], [0.8, 0.8, 0]]], front: [[[0.04, 1.4, 1.4], [0.2, 3.4, 2.8], [0.38, 3.2, 2.6], [0.65, 1.5, 1.4], [0.8, 0.4, 0.4]]] },
+  quads: { on: 'leg', bone: 0, side: [[[0.06, 6.4, -4.2], [0.25, 8, -4], [0.5, 7.4, -3.8], [0.75, 5.6, -3], [0.93, 3.8, -2.4]], [[0.16, 2.6, 1], [0.35, 3, 1.4], [0.58, 2.8, 1], [0.8, 2, 0], [0.9, 1.4, -0.4]]], front: [[[0.12, 7, -4.4], [0.32, 8, -3.4], [0.55, 6.8, -3], [0.78, 4.6, -2.6]], [[0.08, 2.4, 2.4], [0.3, 2.7, 2.9], [0.55, 2.3, 2.5], [0.84, 1, 1.2]], [[0.42, -3.9, 5.4], [0.62, -3.2, 5.8], [0.8, -2, 5], [0.92, -2.6, 3.8]]] },
+  hams: { on: 'leg', bone: 0, side: [[[0.14, -1.6, 7.2], [0.32, -1.8, 7], [0.56, -1.6, 5.9], [0.8, -1.4, 4.4], [0.96, -2, 3.4]]], front: [[[0.2, 6.6, -0.5], [0.4, 7.2, -0.4], [0.65, 5.8, -0.8], [0.94, 3.6, -2]], [[0.16, -0.5, 6], [0.4, -0.4, 6.2], [0.65, -0.6, 5], [0.94, -1.8, 3.6]]] },
+  adductors: { on: 'leg', bone: 0, side: [[[0.06, 2.4, 3], [0.3, 1.8, 3.2], [0.55, 1.2, 2.4], [0.72, 0.2, 0.8]]], front: [[[0.02, -1.6, 6.6], [0.2, -1.8, 6.8], [0.42, -3, 6.2], [0.62, -4.4, 5.4]]] },
+  calves: { on: 'leg', bone: 1, side: [[[0.05, -0.6, 3.8], [0.2, 0, 5.4], [0.36, -0.2, 5.6], [0.52, -0.8, 4], [0.66, -1.4, 2.6]]], front: [[[0.06, 3.2, -0.5], [0.24, 4.7, -0.4], [0.42, 4, -0.5], [0.54, 2.2, -1]], [[0.06, -0.5, 3.2], [0.24, -0.4, 5], [0.46, -0.5, 4], [0.6, -1.2, 2.2]]] },
+};
+const muscle = (d: string) => `<path class="m" d="${d}"/>`;
+
+function drawMuscle(m: Muscle, s: Solved, view: Drawing['view'], oneSide = false): string {
+  const at = onTorso(s), limb = LIMB[m];
   if (view === 'side') {
-    return {
-      skin: [capsule(s.head, 8.8, add(s.head, s.h, -3, hf, 1.6), 7.2)],
-      hair: `<path class="hair" d="M${at(7.6, 5)}A9 9 0 0 0 ${at(-8.4, -3.4)}Q${at(-4, -1)} ${at(-3, 3.4)}Q${at(2, 5)} ${at(7.6, 5)}Z"/>`,
-    };
+    if (limb) { const c = s[limb.on]; return limb.side.map((w) => muscle(outline(c[limb.bone], c[limb.bone + 1], w))).join(''); }
+    if (m === 'glutes' || m === 'abductors') return muscle(shape(at, [[-7.8, 4.6], [-8.2, -1], [-5.6, -6], [-0.6, -5], [1, 0.5], [-2.6, 6]]));
+    return (SIDE[m] ?? []).map((p) => muscle(shape(at, p))).join('');
   }
-  const c = add(s.head, hf, -2);
-  const q = (x: number, y: number) => P(add(c, s.h, y, hf, x));
-  const skin = [capsule(add(c, s.h, 1.5), 8.6, add(c, s.h, -3), 7.2)];
-  if (view === 'rear') return { skin, hair: `<path class="hair" d="M${q(-8.6, 1)}A8.7 8.7 0 0 1 ${q(8.6, 1)}Q${q(8, -6)} ${q(5, -7)}L${q(-5, -7)}Q${q(-8, -6)} ${q(-8.6, 1)}Z"/>` };
-  return { skin, hair: `<path class="hair" d="M${q(-8.8, 0)}A8.8 8.8 0 0 1 ${q(8.8, 0)}Q${q(7, 5)} ${q(1, 5)}Q${q(-6, 5.5)} ${q(-8.8, 0)}Z"/>` };
+  const half = (k: 1 | -1) => {
+    if (limb) { const c = s[`${limb.on}${k === 1 ? '' : '2'}` as 'arm' | 'arm2' | 'leg' | 'leg2']; return limb.front.map((w) => muscle(outline(c[limb.bone], c[limb.bone + 1], w, k))).join(''); }
+    return ((view === 'rear' ? REAR : FRONT)[m] ?? []).map((p) => muscle(shape(at, p, k))).join('');
+  };
+  return half(1) + (oneSide ? '' : half(-1));
 }
+
+function headShape(s: Solved, side: boolean): string {
+  const hf: Pt = [-s.h[1], s.h[0]], at = (x: number, y: number) => add(s.head, s.h, y * 0.94 - 1.6, hf, side ? x * 0.94 - 1 : x * 0.94 - 2);
+  return smooth(side
+    ? [at(0.6, 9.4), at(5, 7.4), at(6.5, 3.2), at(6.7, 0.4), at(7.4, -1.8), at(6.6, -3.4), at(6, -6), at(3.8, -8.2), at(-0.6, -6.4), at(-4.4, -4.4), at(-6.8, 0), at(-6.6, 5), at(-3.6, 8.6)]
+    : [at(0, 9.4), at(4.6, 7.4), at(6.3, 2.6), at(5.9, -2.6), at(3.6, -7), at(0, -8.8), at(-3.6, -7), at(-5.9, -2.6), at(-6.3, 2.6), at(-4.6, 7.4)]);
+}
+
+const ON_ARM: Muscle[] = ['delts', 'rear-delts', 'biceps', 'triceps', 'forearms'];
+/** These sit under the near leg in a side view. The rest of the lower body is drawn over it. */
+const ON_LEG: Muscle[] = ['quads', 'hams', 'glutes', 'calves', 'adductors', 'abductors'];
 
 /** Returns the body in two layers so held weights can sit between the torso and the near arm. */
 export function drawBody(s: Solved, { view, oneSide }: Drawing, muscles: Muscle[]): { body: string; arms: string } {
-  const pick = (list: Muscle[], keep: boolean) => muscles.filter((m) => list.includes(m) === keep);
   if (view === 'end') return endBody(s, muscles);
-  const { u, u2, h, hip, sh, waist } = s;
-  const head = headShape(s, view);
-  const neck = capsule(sh, 4.6, add(sh, h, 11), 4.2);
+  const hit = (keep: (m: Muscle) => boolean) => muscles.filter(keep).map((m) => drawMuscle(m, s, view, oneSide)).join('');
+  const onArm = (m: Muscle) => ON_ARM.includes(m), onLeg = (m: Muscle) => ON_LEG.includes(m), onTrunk = (m: Muscle) => !onArm(m) && !onLeg(m);
+  const at = onTorso(s), head = headShape(s, view === 'side'), neck = capsule(at(0, 47), 4.9, add(s.sh, s.h, 12), 4.3);
 
   if (view === 'side') {
-    const hit = (list: Muscle[]) => muscles.filter((m) => list.includes(m)).map((m) => sideMuscle(m, s)).join('');
-    const torso = pick([...ON_ARM, ...ON_LEG], false).map((m) => sideMuscle(m, s)).join('');
     return {
       body:
-        group(armParts(s.arm2), 'far') + group(legParts(s.leg2, s.toe2), 'far') +
-        `<g class="short2"><path d="${shorts(s.leg2)}"/></g>` +
-        group([neck, capsule(add(sh, u2, -7), 9.6, waist, 8.3), capsule(waist, 8.3, add(hip, u, 14), 7.7), capsule(add(hip, u, 14), 7.7, hip, 8.6), ...head.skin], 'near') +
-        head.hair + torso +
-        group(legParts(s.leg, s.toe), 'near') +
-        `<g class="short"><path d="${shorts(s.leg)}"/><path d="${capsule(add(hip, u, 7), 7.6, hip, 8.6)}"/></g>` +
-        hit(ON_LEG),
-      arms: group(armParts(s.arm), 'near') + hit(ON_ARM),
+        group(arm(s.arm2), 'far') + group(leg(s.leg2, s.toe2), 'far') + `<g class="short2"><path d="${shorts(s.leg2)}"/></g>` +
+        group([neck, shape(at, TORSO_SIDE), head], 'near') + hit(onTrunk) +
+        group(leg(s.leg, s.toe), 'near') +
+        `<g class="short"><path d="${shape(at, [[7.8, 8.4], [7.6, 3], [7, -1], [2, -6.5], [-5, -7], [-9.1, -2], [-9.2, 4], [-7.8, 9.4]])}"/><path d="${shorts(s.leg)}"/></g>` + hit(onLeg),
+      arms: group(arm(s.arm), 'near') + hit(onArm),
     };
   }
-
-  const { f, f2 } = s, hit = (list: Muscle[]) => muscles.filter((m) => list.includes(m)).map((m) => frontMuscle(m, s, oneSide)).join('');
-  const top = add(sh, u2, -4), torso = [
-    neck,
-    capsule(add(top, f2, -13), 6.4, add(top, f2, 13), 6.4),
-    `M${[add(top, f2, -18.5), add(top, f2, 18.5), add(waist, f, 13), add(hip, f, 14), add(hip, f, -14), add(waist, f, -13)].map(P).join('L')}Z`,
-    capsule(add(hip, f, -7), 8.4, add(hip, f, 7), 8.4),
-    ...head.skin,
-  ];
-  // Feet point out a little in the front view.
-  const legs = [...legParts(s.leg, 58, 8), ...legParts(s.leg2, 122, 8)];
+  const trunk = shape(at, [...HALF_TORSO, ...[...HALF_TORSO].reverse().map(([x, y]): Spot => [-x, y])]);
   return {
     body:
-      group(legs, 'near') + group(torso, 'near') + head.hair +
-      `<g class="short"><path d="${shorts(s.leg)}"/><path d="${shorts(s.leg2)}"/><path d="${capsule(add(hip, f, -7, u, 2), 8, add(hip, f, 7, u, 2), 8)}"/></g>` +
-      pick([...ON_ARM, ...ON_LEG], false).map((m) => frontMuscle(m, s, oneSide)).join('') + hit(ON_LEG),
-    arms: group([...armParts(s.arm), ...armParts(s.arm2)], 'near') + hit(ON_ARM),
+      group([...leg(s.leg, 62, true), ...leg(s.leg2, 118, true, -1)], 'near') + group([neck, trunk, head], 'near') +
+      `<g class="short"><path d="${shape(at, [[11.9, 10], [13.4, 4], [14.6, -2], [9, -8], [0, -7], [-9, -8], [-14.6, -2], [-13.4, 4], [-11.9, 10], [0, 8.6]])}"/><path d="${shorts(s.leg, true)}"/><path d="${shorts(s.leg2, true, -1)}"/></g>` +
+      hit(onTrunk) + hit(onLeg),
+    arms: group([...arm(s.arm), ...arm(s.arm2)], 'near') + hit(onArm),
   };
 }
 
 /** Seen from behind the head of someone lying on a bench. `sh` is the middle of the chest. */
 function endBody(s: Solved, muscles: Muscle[]) {
-  const c = s.sh, leg = (k: number): Chain => [[c[0] + 9 * k, c[1] + 5], [c[0] + 25 * k, c[1] + 7], [c[0] + 28 * k, 175]];
-  const chest = muscles.includes('chest')
-    ? blob([c[0] + 9, c[1] - 6], [1, 0.25], 7.5, 3.6) + blob([c[0] - 9, c[1] - 6], [1, -0.25], 7.5, 3.6) : '';
-  const arms = muscles.filter((m) => ON_ARM.includes(m)).map((m) => frontMuscle(m, s)).join('');
+  const [x, y] = s.sh, thigh = (k: number): Chain => [[x + 9 * k, y + 5], [x + 25 * k, y + 7], [x + 28 * k, 175]];
+  const pec = (k: number) => smooth([[x + 1 * k, y - 7], [x + 8 * k, y - 9.6], [x + 15 * k, y - 6], [x + 13 * k, y - 2.4], [x + 6 * k, y - 3], [x + 1 * k, y - 3.4]]);
   return {
     body:
-      group([...legParts(leg(1), 60, 8), ...legParts(leg(-1), 120, 8)], 'far') +
-      `<g class="short2"><path d="${shorts(leg(1))}"/><path d="${shorts(leg(-1))}"/></g>` +
-      group([capsule([c[0] - 13, c[1] + 1], 9.5, [c[0] + 13, c[1] + 1], 9.5)], 'near') + chest,
+      group([...leg(thigh(1), 60, true), ...leg(thigh(-1), 120, true, -1)], 'far') +
+      group([smooth([[x - 20, y], [x - 14, y - 8], [x - 6, y - 9], [x, y - 7.4], [x + 6, y - 9], [x + 14, y - 8], [x + 20, y], [x + 14, y + 8.4], [x, y + 9.4], [x - 14, y + 8.4]])], 'near') +
+      (muscles.includes('chest') ? muscle(pec(1)) + muscle(pec(-1)) : ''),
     arms:
-      group([...armParts(s.arm), ...armParts(s.arm2)], 'near') + arms +
-      group([capsule([c[0], c[1] + 3], 9, [c[0], c[1] + 5], 8.4)], 'near') +
-      `<path class="hair" d="M${P([c[0] - 9, c[1] + 6])}A9 9 0 1 1 ${P([c[0] + 9, c[1] + 6])}Q${P([c[0], c[1] + 11])} ${P([c[0] - 9, c[1] + 6])}Z"/>`,
+      group([...arm(s.arm), ...arm(s.arm2)], 'near') + muscles.filter((m) => ON_ARM.includes(m)).map((m) => drawMuscle(m, s, 'front')).join('') +
+      group([`M${num(x - 6.6)} ${num(y + 4)}a6.6 7.6 0 1 0 13.2 0a6.6 7.6 0 1 0 -13.2 0Z`], 'near'),
   };
 }

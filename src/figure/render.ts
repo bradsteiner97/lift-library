@@ -34,12 +34,12 @@ export function motionPath({ drawing: d }: Subject): string {
     off = [v[0] * side, v[1] * side];
   }
   const q = pts.map((p) => add(p, off, 1)), end = q[24], u = unit(q[21], end), v: Pt = [-u[1], u[0]];
-  return `<path class="way" d="M${q.map(P).join('L')}"/><path class="tip" d="M${P(add(end, u, 7))}L${P(add(end, u, -3, v, 5))}L${P(add(end, u, -3, v, -5))}Z"/>`;
+  return `<path class="way" d="M${q.map(P).join('L')}"/><path class="tip" d="M${P(add(end, u, -4.5, v, 4))}L${P(end)}L${P(add(end, u, -4.5, v, -4))}"/>`;
 }
 
 const escape = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 export const wrap = (inner: string, label: string, style = '') =>
-  `<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 -8 200 202" role="img" aria-label="${escape(label)}">${style && `<style>${style}</style>`}${inner}</svg>`;
+  `<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 -8 200 202" role="img" aria-label="${escape(label)}">${style && `<style>${style}</style>`}<defs><linearGradient id="skin" gradientUnits="userSpaceOnUse" x1="70" y1="20" x2="110" y2="180"><stop class="s1"/><stop class="s2" offset="1"/></linearGradient></defs>${inner}</svg>`;
 
 /** Start faded, finish solid, dotted path between them. Used on the cards. */
 export function motionFigure(l: Subject, style = ''): string {

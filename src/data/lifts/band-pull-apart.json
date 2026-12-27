@@ -1,0 +1,44 @@
+{
+  "name": "Band pull-apart",
+  "group": "Shoulders",
+  "equipment": "Bands",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Light band",
+  "steps": [
+    "Hold a band in front of your chest with straight arms.",
+    "Pull your hands apart until the band touches your chest.",
+    "Return slowly."
+  ],
+  "cue": "Keep your shoulders down, away from your ears.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [20, 165],
+        "scale": [0.7, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-2, -2] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "hand2",
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, 18]
+  }
+}

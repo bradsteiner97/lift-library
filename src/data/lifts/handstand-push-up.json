@@ -1,0 +1,54 @@
+{
+  "name": "Handstand push-up",
+  "group": "Shoulders",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "delts",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Upper chest",
+    "Abs"
+  ],
+  "setup": "Against a wall",
+  "steps": [
+    "Kick up into a handstand with your heels on the wall.",
+    "Lower slowly until your head is just above the floor.",
+    "Push up until your arms are straight."
+  ],
+  "cue": "Put a folded mat under your head while you learn this.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 82],
+      "lean": 178,
+      "arm": { "to": [118, 177] },
+      "leg": {
+        "to": [126, 10],
+        "mid": [120, 46]
+      },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [118, 110],
+      "lean": 180,
+      "arm": { "to": [118, 177] },
+      "leg": {
+        "to": [126, 38],
+        "mid": [122, 74]
+      },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [142, 180],
+          [142, -4]
+        ]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-26, 0]
+  }
+}

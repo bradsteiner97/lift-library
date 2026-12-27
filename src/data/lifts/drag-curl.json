@@ -1,0 +1,41 @@
+{
+  "name": "Drag curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold a bar against your thighs with your palms facing forward.",
+    "Pull your elbows back as you slide the bar up the front of your body.",
+    "Stop at the bottom of your chest, then lower along the same path."
+  ],
+  "cue": "The bar stays in contact with your body the whole way.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [148, -14] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

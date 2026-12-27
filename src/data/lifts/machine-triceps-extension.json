@@ -1,0 +1,71 @@
+{
+  "name": "Machine triceps extension",
+  "group": "Triceps",
+  "equipment": "Machine",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated extension machine",
+  "steps": [
+    "Sit with your upper arms flat on the pad and grip the handles.",
+    "Push the handles down until your arms are straight.",
+    "Return slowly."
+  ],
+  "cue": "Line your elbows up with the pivot of the machine.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 10,
+      "arm": { "swing": [30, -80] },
+      "leg": { "to": [104, 174] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 10,
+      "arm": { "swing": [30, 28] },
+      "leg": { "to": [104, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [88, 106],
+        "to": [112, 118]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [108, 120],
+          [108, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [101, 100],
+        "to": "hand",
+        "layer": "front"
+      }
+    ],
+    "pathOffset": [15, -4]
+  }
+}

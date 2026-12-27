@@ -1,0 +1,58 @@
+{
+  "name": "Bayesian cable curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Low pulley behind you",
+  "steps": [
+    "Face away from a low pulley with the handle in one hand and step forward.",
+    "Let your arm sit slightly behind your body.",
+    "Curl the handle up without moving your upper arm.",
+    "Lower until your arm is straight."
+  ],
+  "cue": "Step far enough forward to feel a stretch in the front of your arm.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 103],
+      "lean": 6,
+      "arm": { "swing": [116, 112] },
+      "arm2": { "swing": [84, 80] },
+      "leg": { "to": [92, 174] },
+      "leg2": { "to": [128, 173] }
+    },
+    "finish": {
+      "hip": [104, 103],
+      "lean": 6,
+      "arm": { "swing": [106, -30] },
+      "arm2": { "swing": [84, 80] },
+      "leg": { "to": [92, 174] },
+      "leg2": { "to": [128, 173] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [40, 166],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [13, 6]
+  }
+}

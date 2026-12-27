@@ -1,0 +1,79 @@
+{
+  "name": "Barbell bench press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Flat bench with rack",
+  "steps": [
+    "Lie with your eyes under the bar and your feet flat on the floor.",
+    "Grip a little wider than your shoulders and lift the bar out of the rack.",
+    "Lower the bar to the middle of your chest.",
+    "Press up until your arms are straight above your shoulders."
+  ],
+  "cue": "Keep your shoulder blades squeezed together the whole time.",
+  "variations": [
+    "Close grip, which works the triceps more",
+    "Wide grip",
+    "Pause for two seconds on the chest"
+  ],
+  "aka": [
+    "Flat bench press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [32, -90],
+        "scale": [0.8, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      }
+    ]
+  }
+}

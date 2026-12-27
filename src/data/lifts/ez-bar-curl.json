@@ -1,0 +1,41 @@
+{
+  "name": "EZ bar curl",
+  "group": "Biceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold the angled parts of the bar so your palms tilt slightly inward.",
+    "Curl the bar up to your chest with your elbows by your sides.",
+    "Lower slowly until your arms are straight."
+  ],
+  "cue": "The angled grip is easier on sore wrists than a straight bar.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

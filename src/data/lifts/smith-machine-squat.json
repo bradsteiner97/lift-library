@@ -1,0 +1,57 @@
+{
+  "name": "Smith machine squat",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Set the bar on your upper back and place your feet slightly in front of you.",
+    "Twist the bar to unhook it.",
+    "Squat until your thighs are level with the floor.",
+    "Push back up."
+  ],
+  "cue": "Set the safety stops just below your lowest position.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 102],
+      "lean": 1,
+      "leg": { "to": [98, 174] },
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [76, 142],
+      "lean": 20,
+      "leg": { "to": [98, 174] },
+      "arm": {
+        "swing": [130, -68],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [82, 180],
+          [82, 6]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-31, 0]
+  }
+}

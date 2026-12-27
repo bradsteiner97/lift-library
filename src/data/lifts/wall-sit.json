@@ -1,0 +1,36 @@
+{
+  "name": "Wall sit",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Back against a wall",
+  "steps": [
+    "Lean your back flat against a wall and slide down.",
+    "Stop when your thighs are level with the floor and your knees are over your ankles.",
+    "Hold for the set time."
+  ],
+  "cue": "Keep your hands off your legs.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 136],
+      "lean": 0,
+      "arm": { "swing": [88, 86] },
+      "leg": { "to": [108, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 20]
+        ]
+      }
+    ]
+  }
+}

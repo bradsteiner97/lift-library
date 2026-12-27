@@ -1,0 +1,65 @@
+{
+  "name": "Bulgarian split squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Back foot on a bench",
+  "steps": [
+    "Stand a long step in front of a bench and put the top of one foot on it.",
+    "Lower until your front thigh is about level with the floor.",
+    "Push through your front foot to stand up."
+  ],
+  "cue": "If your front heel lifts, move that foot farther forward.",
+  "aka": [
+    "Rear-foot-elevated split squat"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 106],
+      "lean": 4,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [40, 137] },
+      "toe2": 175
+    },
+    "finish": {
+      "hip": [86, 134],
+      "lean": 14,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [40, 137] },
+      "toe2": 175
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 8,
+        "y": 146,
+        "w": 44,
+        "h": 34
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [28, 0]
+  }
+}

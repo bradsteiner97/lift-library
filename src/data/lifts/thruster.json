@@ -1,0 +1,49 @@
+{
+  "name": "Thruster",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Barbell or dumbbells",
+  "steps": [
+    "Hold the bar on the front of your shoulders and squat down.",
+    "Drive up fast.",
+    "Use that speed to press the bar overhead in one motion.",
+    "Lower it to your shoulders and go straight into the next squat."
+  ],
+  "cue": "Keep your elbows high at the bottom.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 142],
+      "lean": 24,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [30, -120],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [96, 101.8],
+      "lean": 0,
+      "leg": { "to": [96, 175] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Cable curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Low pulley, straight bar",
+  "steps": [
+    "Stand facing a low pulley and hold the bar with your palms up.",
+    "Curl the bar to your chest with your elbows at your sides.",
+    "Lower slowly and keep the cable tight."
+  ],
+  "cue": "Take a small step back so the weight never rests at the bottom.",
+  "variations": [
+    "One arm at a time",
+    "EZ bar handle"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [76, 62] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [82, -48] },
+      "leg": { "to": [80, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [152, 168],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Barbell deadlift",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "glutes",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Traps",
+    "Forearms"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Stand with the bar over the middle of your feet and grip it just outside your legs.",
+    "Lower your hips, lift your chest and flatten your back.",
+    "Push the floor away and keep the bar against your legs.",
+    "Stand tall, then lower it by pushing your hips back."
+  ],
+  "cue": "If your back rounds, lower the weight.",
+  "aka": [
+    "Conventional deadlift"
+  ],
+  "variations": [
+    "Standing on a low block",
+    "Pausing just off the floor"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 130],
+      "lean": 61,
+      "arm": { "to": [103, 157] },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

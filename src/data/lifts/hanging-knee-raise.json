@@ -1,0 +1,63 @@
+{
+  "name": "Hanging knee raise",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar with straight arms and your legs together.",
+    "Tighten your stomach and lift your knees toward your chest.",
+    "Tilt your hips up slightly at the top.",
+    "Lower your legs slowly until they are straight."
+  ],
+  "cue": "If you start to swing, stop and reset before the next rep.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [93.4, 101.6],
+      "lean": 2,
+      "arm": { "to": [95, 6] },
+      "arm2": { "to": [97, 6] },
+      "leg": { "swing": [92, 92] },
+      "toe": 55
+    },
+    "finish": {
+      "hip": [98.6, 101.4],
+      "lean": -4,
+      "arm": { "to": [95, 6] },
+      "arm2": { "to": [97, 6] },
+      "leg": { "swing": [-28, 94] },
+      "toe": 25
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [95, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 1],
+          [150, 1],
+          [150, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [128, 190],
+          [172, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "knee",
+    "pathOffset": [9, 6]
+  }
+}

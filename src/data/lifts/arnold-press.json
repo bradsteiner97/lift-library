@@ -1,0 +1,83 @@
+{
+  "name": "Arnold press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper chest"
+  ],
+  "setup": "Upright bench",
+  "steps": [
+    "Hold the dumbbells in front of your shoulders with your palms facing you.",
+    "Open your elbows out to the sides as you begin to press.",
+    "Finish overhead with your palms facing forward.",
+    "Reverse the turn on the way down."
+  ],
+  "cue": "Make the turn smooth and continuous rather than doing it all at the bottom.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [70, -96],
+        "scale": [0.7, 1]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [-68, -98] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [100, 136],
+        "to": [100, 80],
+        "thick": 32,
+        "layer": "back"
+      },
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

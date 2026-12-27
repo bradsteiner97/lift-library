@@ -1,0 +1,79 @@
+{
+  "name": "Standing leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Standing leg curl machine",
+  "steps": [
+    "Stand with your thigh against the pad and the roller above your heel.",
+    "Curl your heel toward your glutes.",
+    "Lower slowly, then switch legs."
+  ],
+  "cue": "Stand tall and keep your thigh still against the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 10,
+      "arm": { "swing": [50, -10] },
+      "leg": { "swing": [92, 94] },
+      "leg2": { "to": [98, 174] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 10,
+      "arm": { "swing": [50, -10] },
+      "leg": { "swing": [92, 196] },
+      "toe": 100,
+      "toe2": 0,
+      "leg2": { "to": [98, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [142, 180],
+          [142, 66]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [142, 78],
+          [132, 78]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [106, 112],
+        "to": [106, 132]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 122],
+          [142, 122]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [160, 180]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 2]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-10, 10]
+  }
+}

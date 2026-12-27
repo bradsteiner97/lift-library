@@ -1,0 +1,68 @@
+{
+  "name": "Sled push",
+  "group": "Legs",
+  "equipment": "Other",
+  "muscles": [
+    "quads",
+    "glutes",
+    "calves"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Shoulders",
+    "Abs"
+  ],
+  "setup": "Weighted sled",
+  "steps": [
+    "Hold the posts with straight arms and lean your body into the sled.",
+    "Drive one knee up, then push the floor away behind you.",
+    "Take short, strong steps for the set distance."
+  ],
+  "cue": "Keep your back flat and your hips low.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 116],
+      "lean": 58,
+      "arm": { "to": [150, 104] },
+      "leg": { "to": [20, 166] },
+      "toe": 60,
+      "leg2": { "to": [82, 174] },
+      "toe2": 20
+    },
+    "finish": {
+      "hip": [74, 116],
+      "lean": 58,
+      "arm": { "to": [150, 104] },
+      "leg": { "to": [88, 174] },
+      "toe": 20,
+      "leg2": { "to": [24, 166] },
+      "toe2": 60
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [156, 176],
+          [156, 70]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [136, 177],
+          [194, 177]
+        ]
+      },
+      {
+        "type": "box",
+        "x": 164,
+        "y": 150,
+        "w": 24,
+        "h": 24
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [0, -22]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Overhead dumbbell triceps extension",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing or seated, one dumbbell",
+  "steps": [
+    "Hold one dumbbell overhead with both hands under the top plate.",
+    "Bend your elbows to lower it behind your head.",
+    "Straighten your arms to lift it back up."
+  ],
+  "cue": "Keep your elbows pointing forward, close to your head.",
+  "variations": [
+    "One arm at a time",
+    "EZ bar"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-80, 122] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-84, -92] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      }
+    ],
+    "pathOffset": [-15, 0]
+  }
+}

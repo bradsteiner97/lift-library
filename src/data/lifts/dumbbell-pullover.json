@@ -1,0 +1,62 @@
+{
+  "name": "Dumbbell pullover",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "chest",
+    "back"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Flat bench, one dumbbell",
+  "steps": [
+    "Lie on the bench and hold one dumbbell above your chest with both hands.",
+    "Keep a slight bend in your elbows and lower the dumbbell back behind your head.",
+    "Stop when you feel a stretch in your chest and sides.",
+    "Pull it back over your chest along the same path."
+  ],
+  "cue": "Keep your lower ribs down so your back does not arch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-86, -98] }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-168, -182] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      }
+    ]
+  }
+}

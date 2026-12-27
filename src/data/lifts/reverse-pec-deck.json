@@ -1,0 +1,92 @@
+{
+  "name": "Reverse pec deck",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Fly machine, facing the pad, seen from behind",
+  "steps": [
+    "Sit facing the pad with the handles at shoulder height.",
+    "Open your arms out to the sides with a slight bend in your elbows.",
+    "Stop when your hands are level with your shoulders, then return slowly."
+  ],
+  "cue": "Keep your chest on the pad and your shoulders down.",
+  "aka": [
+    "Rear delt machine"
+  ],
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [30, 150],
+        "scale": [0.7, 0.7]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [2, -4] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 60],
+          [100, 18]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [48, 18],
+          [152, 18]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [152, 18],
+        "to": "hand"
+      },
+      {
+        "type": "lever",
+        "pivot": [48, 18],
+        "to": "hand2"
+      }
+    ],
+    "pathOffset": [0, 18]
+  }
+}

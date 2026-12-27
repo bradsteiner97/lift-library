@@ -1,0 +1,51 @@
+{
+  "name": "Hammer curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing",
+  "steps": [
+    "Hold the dumbbells at your sides with your palms facing each other.",
+    "Curl them up and keep your palms facing in.",
+    "Lower slowly until your arms are straight."
+  ],
+  "cue": "Keep your thumbs pointing up the whole way.",
+  "variations": [
+    "Across your body",
+    "Cable with a rope"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

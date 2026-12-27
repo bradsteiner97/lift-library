@@ -1,0 +1,47 @@
+{
+  "name": "Dumbbell shrug",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall with a dumbbell in each hand at your sides.",
+    "Lift your shoulders straight up toward your ears.",
+    "Pause for a second, then lower slowly."
+  ],
+  "cue": "Keep your arms straight. They only hold the weight.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [76, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [76, 86] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

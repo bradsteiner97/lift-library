@@ -1,0 +1,56 @@
+{
+  "name": "Dumbbell floor press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on the floor with your knees bent and a dumbbell in each hand.",
+    "Rest the backs of your upper arms on the floor with your forearms upright.",
+    "Press up until your arms are straight.",
+    "Lower until your upper arms touch the floor."
+  ],
+  "cue": "Pause when your arms touch the floor. Do not bounce them.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": {
+        "swing": [12, -90],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 168],
+      "lean": -90,
+      "leg": {
+        "to": [158, 175],
+        "mid": [142, 142]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

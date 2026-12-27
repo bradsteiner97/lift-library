@@ -1,0 +1,47 @@
+{
+  "name": "Band pushdown",
+  "group": "Triceps",
+  "equipment": "Bands",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Band over a high bar",
+  "steps": [
+    "Loop a band over a high bar and hold the ends with your elbows at your sides.",
+    "Push down until your arms are straight.",
+    "Return slowly."
+  ],
+  "cue": "A good warm-up for pressing. Aim for 20 smooth reps.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 101.8],
+      "lean": 8,
+      "arm": { "swing": [86, -28] },
+      "leg": { "to": [82, 175] }
+    },
+    "finish": {
+      "hip": [82, 101.8],
+      "lean": 8,
+      "arm": { "swing": [84, 74] },
+      "leg": { "to": [82, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 8],
+          [112, 8]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [118, 10],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [15, 4]
+  }
+}

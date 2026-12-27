@@ -1,0 +1,84 @@
+{
+  "name": "Single-arm dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Flat bench, one dumbbell",
+  "steps": [
+    "Put one hand and one knee on the bench and hold a dumbbell in the other hand.",
+    "Let your arm hang straight and keep your back flat.",
+    "Pull the dumbbell toward your hip.",
+    "Lower until your arm is straight."
+  ],
+  "cue": "Pull toward your hip, not your armpit, and do not twist.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 108],
+      "lean": 74,
+      "arm": { "swing": [92, 90] },
+      "arm2": { "to": [136, 139] },
+      "leg": {
+        "to": [74, 175],
+        "mid": [84, 142]
+      },
+      "leg2": {
+        "to": [36, 140],
+        "mid": [72, 142]
+      },
+      "toe2": 180
+    },
+    "finish": {
+      "hip": [70, 108],
+      "lean": 74,
+      "arm": {
+        "swing": [200, 90],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [136, 139] },
+      "leg": {
+        "to": [74, 175],
+        "mid": [84, 142]
+      },
+      "leg2": {
+        "to": [36, 140],
+        "mid": [72, 142]
+      },
+      "toe2": 180
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [40, 150],
+        "to": [146, 150]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [52, 154],
+          [52, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [134, 154],
+          [134, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

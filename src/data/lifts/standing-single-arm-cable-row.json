@@ -1,0 +1,59 @@
+{
+  "name": "Standing single-arm cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Pulley at waist height",
+  "steps": [
+    "Stand facing the pulley with one foot back and the handle in one hand.",
+    "Start with your arm straight.",
+    "Pull your elbow back past your side.",
+    "Return slowly without twisting."
+  ],
+  "cue": "Keep your hips and shoulders facing the machine.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 105],
+      "lean": 10,
+      "arm": { "swing": [28, 12] },
+      "arm2": { "swing": [80, 88] },
+      "leg": { "to": [56, 174] },
+      "leg2": { "to": [94, 174] }
+    },
+    "finish": {
+      "hip": [70, 105],
+      "lean": 6,
+      "arm": { "swing": [140, 0] },
+      "arm2": { "swing": [80, 88] },
+      "leg": { "to": [56, 174] },
+      "leg2": { "to": [94, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [176, 180],
+          [176, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 176
+      },
+      {
+        "type": "cable",
+        "from": [166, 84],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [0, -14]
+  }
+}

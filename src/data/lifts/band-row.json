@@ -1,0 +1,48 @@
+{
+  "name": "Band row",
+  "group": "Back",
+  "equipment": "Bands",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Band around your feet or a post",
+  "steps": [
+    "Sit with your legs out and loop the band around your feet.",
+    "Start with your arms straight and the band tight.",
+    "Pull your hands to your stomach.",
+    "Return slowly."
+  ],
+  "cue": "Sit tall. Do not lean back to finish the pull.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 170],
+      "lean": 2,
+      "arm": { "swing": [34, 20] },
+      "leg": { "to": [138, 172] },
+      "toe": -80
+    },
+    "finish": {
+      "hip": [66, 170],
+      "lean": -3,
+      "arm": {
+        "swing": [140, 14],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [138, 172] },
+      "toe": -80
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": [142, 168],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

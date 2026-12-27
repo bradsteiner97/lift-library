@@ -1,0 +1,47 @@
+{
+  "name": "Donkey kick",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "On your hands and knees",
+  "steps": [
+    "Get on your hands and knees with your hands under your shoulders.",
+    "Keep your knee bent and push one heel up toward the ceiling.",
+    "Squeeze your glute, then lower."
+  ],
+  "cue": "Stop before your lower back starts to arch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 136],
+      "lean": 82,
+      "arm": { "to": [124, 176] },
+      "leg": {
+        "to": [42, 172],
+        "mid": [78, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [78, 136],
+      "lean": 82,
+      "arm": { "to": [124, 176] },
+      "leg": { "swing": [176, -86] },
+      "toe": -176,
+      "leg2": {
+        "to": [46, 171],
+        "mid": [82, 172]
+      },
+      "toe2": 90
+    },
+    "gear": [],
+    "track": "knee",
+    "pathOffset": [-18, -4]
+  }
+}

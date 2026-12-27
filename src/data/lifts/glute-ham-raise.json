@@ -1,0 +1,88 @@
+{
+  "name": "Glute-ham raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Calves"
+  ],
+  "setup": "Glute-ham bench",
+  "steps": [
+    "Set your feet between the rollers and your knees just behind the pad.",
+    "Start upright, then lower your body until it is level with the floor.",
+    "Pull yourself up with your hamstrings."
+  ],
+  "cue": "Keep your hips straight. Do not fold at the waist.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [128, 118],
+      "lean": 88,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": {
+        "to": [56, 120],
+        "mid": [92, 121]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [96, 84],
+      "lean": 4,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": {
+        "to": [56, 120],
+        "mid": [92, 121]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [92, 136],
+        "to": [108, 134],
+        "thick": 14
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 142],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [40, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [50, 112]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [60, 110]
+      },
+      {
+        "type": "roller",
+        "at": [60, 132]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [12, -14]
+  }
+}

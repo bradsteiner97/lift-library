@@ -1,0 +1,75 @@
+{
+  "name": "Machine shoulder press",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Seated press machine",
+  "steps": [
+    "Set the seat so the handles start at shoulder height.",
+    "Press up until your arms are straight.",
+    "Lower slowly and stop just before the weights touch."
+  ],
+  "cue": "Keep your back and head against the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": -6,
+      "arm": {
+        "swing": [60, -80],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": -6,
+      "arm": { "swing": [-72, -84] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [84, 148],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [98, 144]
+      },
+      {
+        "type": "pad",
+        "from": [66, 132],
+        "to": [60, 72]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 180],
+          [54, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [36, 180],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [54, 30],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [16, 0]
+  }
+}

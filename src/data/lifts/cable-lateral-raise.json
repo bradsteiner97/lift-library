@@ -1,0 +1,51 @@
+{
+  "name": "Cable lateral raise",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Low pulley",
+  "steps": [
+    "Stand sideways to a low pulley and hold the handle in your far hand.",
+    "Raise your arm out to the side until it is level with your shoulder.",
+    "Lower slowly and keep the cable tight."
+  ],
+  "cue": "Let the cable cross in front of you. Hold the post with your other hand if you need balance.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [96, 98] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [150, 125] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-3, 3] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [150, 125] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [26, 168],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "oneSide": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Single-leg Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "One or two dumbbells",
+  "steps": [
+    "Stand on one leg with a slight bend in that knee.",
+    "Tip forward as your other leg goes straight back.",
+    "Stop when your body is close to level with the floor.",
+    "Pull yourself back up to standing."
+  ],
+  "cue": "Keep both hip bones facing the floor. Touch a rack for balance if you need to.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [94, 102],
+      "lean": 0,
+      "arm": { "to": [101, 105] },
+      "leg": { "to": [94, 175] },
+      "leg2": { "to": [88, 170] }
+    },
+    "finish": {
+      "hip": [82, 106],
+      "lean": 80,
+      "arm": { "swing": [94, 92] },
+      "leg": { "to": [96, 175] },
+      "leg2": { "swing": [188, 186] },
+      "toe2": 96
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

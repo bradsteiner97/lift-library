@@ -1,0 +1,47 @@
+{
+  "name": "Box jump",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes",
+    "calves"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Sturdy box",
+  "steps": [
+    "Stand a short step from the box and dip into a quarter squat.",
+    "Swing your arms and jump.",
+    "Land softly on the whole of both feet with bent knees.",
+    "Stand up, then step down."
+  ],
+  "cue": "Step down every time. Do not jump down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [44, 122],
+      "lean": 38,
+      "arm": { "swing": [140, 140] },
+      "leg": { "to": [62, 175] }
+    },
+    "finish": {
+      "hip": [124, 96],
+      "lean": 34,
+      "arm": { "swing": [70, 30] },
+      "leg": { "to": [146, 140] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 120,
+        "y": 146,
+        "w": 62,
+        "h": 34
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-12, -24]
+  }
+}

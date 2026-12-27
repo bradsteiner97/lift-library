@@ -1,0 +1,54 @@
+{
+  "name": "Turkish get-up",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "abs",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Obliques"
+  ],
+  "setup": "One kettlebell",
+  "steps": [
+    "Lie on your back and press the kettlebell straight up with one arm.",
+    "Roll up onto your other elbow, then onto your hand.",
+    "Lift your hips, sweep your leg under you and kneel.",
+    "Stand up, then reverse every step."
+  ],
+  "cue": "Learn it with no weight first, or with a shoe balanced on your fist.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [-90, -90] },
+      "arm2": { "swing": [8, 4] },
+      "leg": { "to": [142, 175] },
+      "leg2": { "to": [172, 174] },
+      "toe2": -60
+    },
+    "finish": {
+      "hip": [96, 132],
+      "lean": 2,
+      "arm": { "swing": [-90, -90] },
+      "arm2": { "swing": [70, 60] },
+      "leg": { "to": [124, 175] },
+      "leg2": {
+        "to": [56, 170],
+        "mid": [92, 167]
+      },
+      "toe2": 60
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 160
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [-22, 0]
+  }
+}

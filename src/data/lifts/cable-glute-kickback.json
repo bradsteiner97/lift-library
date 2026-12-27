@@ -1,0 +1,55 @@
+{
+  "name": "Cable glute kickback",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Low pulley, ankle cuff",
+  "steps": [
+    "Face a low pulley with the cuff on one ankle and hold the post.",
+    "Keep a slight bend in your standing knee.",
+    "Drive your leg back and squeeze your glute.",
+    "Return slowly."
+  ],
+  "cue": "Do not arch your back to lift your leg higher.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 103],
+      "lean": 20,
+      "arm": { "to": [150, 72] },
+      "leg": { "swing": [82, 90] },
+      "leg2": { "to": [90, 174] }
+    },
+    "finish": {
+      "hip": [88, 103],
+      "lean": 26,
+      "arm": { "to": [150, 76] },
+      "leg": { "swing": [142, 146] },
+      "toe": 60,
+      "toe2": 0,
+      "leg2": { "to": [90, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [150, 168],
+        "to": "foot",
+        "end": "cuff"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-4, 14]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Pallof press",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Pulley at chest height to your side, seen from the front",
+  "steps": [
+    "Stand sideways to the pulley and hold the handle at your chest with both hands.",
+    "Press it straight out in front of you.",
+    "Hold for two seconds without letting it turn you.",
+    "Bring it back to your chest."
+  ],
+  "cue": "The point is to not move. Step farther out to make it harder.",
+  "variations": [
+    "With a band",
+    "Half kneeling"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [103, 68],
+        "mid": [131, 74]
+      },
+      "leg": { "to": [120, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [103, 60],
+        "mid": [112, 63]
+      },
+      "leg": { "to": [120, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [22, 64],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [42, 2]
+  }
+}

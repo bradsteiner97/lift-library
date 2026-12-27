@@ -1,0 +1,49 @@
+{
+  "name": "Dumbbell kickback",
+  "group": "Triceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Rear shoulders"
+  ],
+  "setup": "Standing, bent over",
+  "steps": [
+    "Hinge forward and lift your upper arms until they are level with your back.",
+    "Straighten your arms behind you.",
+    "Pause, then bend only your elbows to return."
+  ],
+  "cue": "If your elbows drop, the weight is too heavy.",
+  "variations": [
+    "Cable, one arm at a time"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [188, 84] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 62,
+      "arm": { "swing": [188, 178] },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [-6, 14]
+  }
+}

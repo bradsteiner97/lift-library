@@ -1,0 +1,83 @@
+{
+  "name": "Barbell back squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "Squat rack",
+  "steps": [
+    "Set the bar on your upper back, step out of the rack and stand with your feet shoulder width apart.",
+    "Take a breath and brace your stomach.",
+    "Sit down and back until your thighs are level with the floor.",
+    "Drive through your whole foot to stand back up."
+  ],
+  "cue": "Keep your knees in line with your toes and your heels down.",
+  "variations": [
+    "Pause at the bottom",
+    "Heels on small plates",
+    "Bar lower on your back"
+  ],
+  "aka": [
+    "Squat"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [68, 141],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 43,
+      "arm": {
+        "swing": [156, -47],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-31, 0]
+  }
+}

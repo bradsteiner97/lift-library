@@ -1,0 +1,67 @@
+{
+  "name": "Spider curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Chest on an incline bench",
+  "steps": [
+    "Lie face down on an incline bench with your arms hanging straight.",
+    "Curl the dumbbells up without moving your upper arms.",
+    "Squeeze at the top, then lower slowly."
+  ],
+  "cue": "Your upper arms stay straight up and down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 124],
+      "lean": 48,
+      "leg": { "to": [42, 172] },
+      "toe": 50,
+      "arm": { "swing": [90, 86] }
+    },
+    "finish": {
+      "hip": [78, 124],
+      "lean": 48,
+      "leg": { "to": [42, 172] },
+      "toe": 50,
+      "arm": { "swing": [88, -38] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [80, 140],
+        "to": [128, 98]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 128],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [16, 4]
+  }
+}

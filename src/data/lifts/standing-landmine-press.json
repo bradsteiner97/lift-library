@@ -1,0 +1,52 @@
+{
+  "name": "Standing landmine press",
+  "group": "Shoulders",
+  "equipment": "Landmine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest",
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Barbell in a landmine base",
+  "steps": [
+    "Stand facing the base with one foot forward and hold the end of the bar at your shoulder.",
+    "Brace your stomach and lean slightly into the bar.",
+    "Press up and forward until your arm is straight.",
+    "Bring it back to your shoulder under control."
+  ],
+  "cue": "Do not arch your lower back to finish the press.",
+  "variations": [
+    "Both hands",
+    "Half kneeling"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [50, 104],
+      "lean": 7,
+      "arm": {
+        "swing": [76, -10],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [66, 174] },
+      "leg2": { "to": [26, 172] }
+    },
+    "finish": {
+      "hip": [52, 104],
+      "lean": 12,
+      "arm": { "swing": [-10, -18] },
+      "leg": { "to": [66, 174] },
+      "leg2": { "to": [26, 172] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 175]
+      }
+    ],
+    "pathOffset": [-2, -16]
+  }
+}

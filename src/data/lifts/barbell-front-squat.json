@@ -1,0 +1,73 @@
+{
+  "name": "Barbell front squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Squat rack",
+  "steps": [
+    "Rest the bar on the front of your shoulders with your elbows high.",
+    "Stand with your feet shoulder width apart and brace.",
+    "Sit straight down between your hips.",
+    "Drive up and keep your elbows high."
+  ],
+  "cue": "If your elbows drop, the bar will roll forward. Cross your arms if your wrists are stiff.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": {
+        "swing": [12, 188],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [72, 142],
+      "lean": 26,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [4, 178],
+        "scale": [0.9, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [158, 180],
+          [158, 10]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [172, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [158, 62],
+          [148, 62],
+          [148, 55]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "front"
+      }
+    ],
+    "track": "front",
+    "pathOffset": [32, 0]
+  }
+}

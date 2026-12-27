@@ -1,0 +1,51 @@
+{
+  "name": "Barbell upright row",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Hold the bar in front of your thighs with your hands about shoulder width apart.",
+    "Pull your elbows up and out, keeping the bar close to your body.",
+    "Stop when your elbows reach shoulder height.",
+    "Lower slowly."
+  ],
+  "cue": "Do not go higher than your shoulders. A wider grip is easier on them.",
+  "variations": [
+    "Dumbbells",
+    "Cable with a straight bar",
+    "Kettlebell"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [86, 92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [-4, 118],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 16
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Lateral lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "adductors",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing, seen from the front",
+  "steps": [
+    "Stand tall with your feet together.",
+    "Take a big step to one side.",
+    "Sit back onto that leg and keep the other leg straight.",
+    "Push off to return to standing."
+  ],
+  "cue": "Point both feet forward and keep your heel down.",
+  "aka": [
+    "Side lunge"
+  ],
+  "variations": [
+    "Cossack squat",
+    "Goblet hold"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, 92] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [122, 132],
+      "lean": 8,
+      "arm": {
+        "swing": [100, 120],
+        "scale": [0.8, 0.8]
+      },
+      "arm2": {
+        "swing": [70, 55],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [150, 175],
+        "mid": [156, 140]
+      },
+      "leg2": { "to": [54, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [0, -60]
+  }
+}

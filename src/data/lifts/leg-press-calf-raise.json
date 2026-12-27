@@ -1,0 +1,88 @@
+{
+  "name": "Leg press calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "45 degree leg press",
+  "steps": [
+    "Sit in the leg press with only the balls of your feet on the bottom edge of the platform.",
+    "Straighten your legs but keep your knees soft.",
+    "Push the platform away with your toes.",
+    "Let your heels drop back slowly."
+  ],
+  "cue": "Leave the safety handles in place in case your feet slip.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 142],
+      "lean": -52,
+      "arm": {
+        "swing": [48, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [124, 98] },
+      "toe": -142
+    },
+    "finish": {
+      "hip": [70, 142],
+      "lean": -52,
+      "arm": {
+        "swing": [48, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [126, 97] },
+      "toe": -88
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 152],
+        "to": [26, 124]
+      },
+      {
+        "type": "pad",
+        "from": [66, 156],
+        "to": [84, 152]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [96, 170],
+          [186, 95]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [176, 180],
+          [176, 103]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [186, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [42, 144],
+          [42, 180]
+        ]
+      },
+      {
+        "type": "platform",
+        "angle": 50,
+        "at": "toe",
+        "len": 46
+      }
+    ],
+    "track": "toe",
+    "pathOffset": [14, 14]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your knees bent and your hands beside your head.",
+    "Curl your shoulders off the floor by pulling your ribs toward your hips.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Do not pull on your neck. Leave a fist of space under your chin.",
+  "variations": [
+    "Holding a weight plate",
+    "Feet up",
+    "On a stability ball"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": {
+        "swing": [-60, -190],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -88,
+      "bend": 38,
+      "arm": {
+        "swing": [-24, -160],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-14, -12]
+  }
+}

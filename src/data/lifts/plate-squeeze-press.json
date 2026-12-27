@@ -1,0 +1,48 @@
+{
+  "name": "Plate squeeze press",
+  "group": "Chest",
+  "equipment": "Other",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "One or two light plates",
+  "steps": [
+    "Stand and hold a light plate between your palms at your chest.",
+    "Press your hands together hard.",
+    "Keep squeezing as you push the plate straight out in front of you.",
+    "Bring it back to your chest without easing off."
+  ],
+  "cue": "The squeeze is the exercise. Use a light plate.",
+  "aka": [
+    "Svend press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [80, -20],
+        "scale": [0.7, 1]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [8, 2] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 12
+      }
+    ],
+    "pathOffset": [0, -17]
+  }
+}

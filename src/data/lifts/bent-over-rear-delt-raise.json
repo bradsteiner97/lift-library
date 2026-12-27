@@ -1,0 +1,53 @@
+{
+  "name": "Bent-over rear delt raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Standing, bent over, seen from the front",
+  "steps": [
+    "Hinge forward until your chest is nearly level with the floor and let your arms hang.",
+    "With a slight bend in your elbows, raise your arms out to the sides.",
+    "Squeeze your shoulder blades, then lower slowly."
+  ],
+  "cue": "Think about pushing the dumbbells apart, not pulling them up.",
+  "aka": [
+    "Reverse fly",
+    "Rear delt fly"
+  ],
+  "variations": [
+    "Seated",
+    "Chest on an incline bench"
+  ],
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 120],
+      "lean": 0,
+      "arm": { "swing": [82, 94] },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [100, 120],
+      "lean": 0,
+      "arm": { "swing": [6, 0] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

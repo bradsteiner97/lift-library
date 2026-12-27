@@ -1,0 +1,39 @@
+{
+  "name": "V-up",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie flat with your arms stretched overhead.",
+    "Lift your arms and legs together and reach for your toes.",
+    "Lower slowly until your hands and feet are just above the floor."
+  ],
+  "cue": "Bend your knees to make it easier.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 169],
+      "lean": -90,
+      "arm": { "swing": [182, 180] },
+      "leg": { "swing": [-2, -2] },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [112, 169],
+      "lean": -46,
+      "bend": 12,
+      "arm": { "swing": [-22, -20] },
+      "leg": { "swing": [-52, -52] },
+      "toe": -120
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [-10, -14]
+  }
+}

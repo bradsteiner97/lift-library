@@ -1,0 +1,77 @@
+{
+  "name": "Incline dumbbell curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Bench at 45 to 60 degrees",
+  "steps": [
+    "Sit back on an incline bench and let your arms hang straight down behind your body.",
+    "Curl the dumbbells up without moving your upper arms.",
+    "Lower all the way until your arms are straight."
+  ],
+  "cue": "You will feel a strong stretch at the bottom. Start lighter than usual.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 130],
+      "lean": -32,
+      "leg": { "to": [130, 174] },
+      "arm": { "swing": [98, 92] }
+    },
+    "finish": {
+      "hip": [96, 130],
+      "lean": -32,
+      "leg": { "to": [130, 174] },
+      "arm": { "swing": [92, -52] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [84, 137],
+        "to": [52, 86]
+      },
+      {
+        "type": "pad",
+        "from": [94, 144],
+        "to": [118, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 118],
+          [66, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [106, 148],
+          [106, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [54, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

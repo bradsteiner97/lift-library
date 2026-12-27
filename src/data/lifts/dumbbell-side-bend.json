@@ -1,0 +1,53 @@
+{
+  "name": "Dumbbell side bend",
+  "group": "Abs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Standing, one dumbbell",
+  "steps": [
+    "Stand tall with a dumbbell in one hand.",
+    "Bend sideways toward the weight.",
+    "Pull yourself back up until you are upright.",
+    "Finish the set, then switch sides."
+  ],
+  "cue": "Bend straight to the side, as if between two walls.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 16,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [113, 175] },
+      "bend": 10,
+      "arm2": {
+        "swing": [205, -20],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": -3,
+      "arm": { "swing": [84, 90] },
+      "leg": { "to": [113, 175] },
+      "arm2": {
+        "swing": [190, -38],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [18, 0],
+    "oneSide": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Standing dumbbell curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall with your arms straight and your palms facing forward.",
+    "Curl the dumbbells up while your upper arms stay still.",
+    "Pause at the top and squeeze.",
+    "Lower until your arms are straight again."
+  ],
+  "cue": "Keep your elbows by your sides. They should not drift forward.",
+  "variations": [
+    "One arm at a time",
+    "Seated",
+    "Turning your palms up as you lift"
+  ],
+  "aka": [
+    "Bicep curl"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

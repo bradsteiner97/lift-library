@@ -1,0 +1,47 @@
+{
+  "name": "Barbell shrug",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "traps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Stand tall and hold the bar in front of your thighs with straight arms.",
+    "Lift your shoulders straight up toward your ears.",
+    "Pause for a second, then lower slowly."
+  ],
+  "cue": "Straight up and down. Do not roll your shoulders.",
+  "variations": [
+    "Smith machine",
+    "Trap bar",
+    "Cable"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [113, 175] },
+      "torso": 1.1
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

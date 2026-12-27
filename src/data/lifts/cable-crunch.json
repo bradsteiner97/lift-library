@@ -1,0 +1,74 @@
+{
+  "name": "Cable crunch",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "High pulley, rope",
+  "steps": [
+    "Kneel facing the machine and hold the rope beside your head.",
+    "Keep your hips still and curl your ribs down toward your hips.",
+    "Squeeze, then rise slowly until you feel a stretch."
+  ],
+  "cue": "Do not sit back on your heels. The movement is all in your spine.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 138],
+      "lean": 8,
+      "arm": {
+        "swing": [10, -130],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [40, 172],
+        "mid": [76, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [74, 138],
+      "lean": 26,
+      "bend": 56,
+      "arm": {
+        "swing": [100, -30],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [40, 172],
+        "mid": [76, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [150, 14],
+        "to": "hand",
+        "end": "rope"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 8],
+          [144, 8]
+        ]
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -6]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Reverse curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "forearms",
+    "biceps"
+  ],
+  "alsoWorks": [],
+  "setup": "Straight or EZ bar",
+  "steps": [
+    "Hold the bar with your palms facing down at shoulder width.",
+    "Curl it up with your elbows by your sides.",
+    "Lower slowly until your arms are straight."
+  ],
+  "cue": "Use about half of your normal curl weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [20, 0]
+  }
+}

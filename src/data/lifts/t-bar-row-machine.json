@@ -1,0 +1,65 @@
+{
+  "name": "T-bar row machine",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Chest-supported T-bar machine",
+  "steps": [
+    "Lie with your chest on the pad and grip the handles.",
+    "Start with your arms straight.",
+    "Pull the handles toward your chest and squeeze your shoulder blades.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your chest on the pad from start to finish.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 122],
+      "lean": 46,
+      "arm": { "swing": [82, 82] },
+      "leg": { "to": [46, 172] }
+    },
+    "finish": {
+      "hip": [74, 122],
+      "lean": 46,
+      "arm": {
+        "swing": [164, 80],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [46, 172] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [84, 136],
+        "to": [120, 104]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 124],
+          [98, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [36, 180],
+          [180, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [170, 172],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

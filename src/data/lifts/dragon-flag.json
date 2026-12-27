@@ -1,0 +1,68 @@
+{
+  "name": "Dragon flag",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Glutes"
+  ],
+  "setup": "Flat bench",
+  "steps": [
+    "Lie on a bench and hold the edge behind your head.",
+    "Lift your body until only your upper back touches the bench.",
+    "Lower your straight body slowly.",
+    "Stop just above the bench and lift again."
+  ],
+  "cue": "Very advanced. Lower only, one rep at a time, until you are strong enough.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 86],
+      "lean": -162,
+      "look": 70,
+      "arm": {
+        "swing": [-160, 170],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [-74, -74] },
+      "toe": -100
+    },
+    "finish": {
+      "hip": [92, 120],
+      "lean": -108,
+      "look": 20,
+      "arm": {
+        "swing": [-160, 170],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [-18, -18] },
+      "toe": -50
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [52, 142],
+          [52, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 142],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [36, 140],
+        "to": [126, 140]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [8, -10]
+  }
+}

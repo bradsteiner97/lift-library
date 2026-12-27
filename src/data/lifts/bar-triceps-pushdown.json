@@ -1,0 +1,58 @@
+{
+  "name": "Bar triceps pushdown",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "High pulley, straight or V bar",
+  "steps": [
+    "Hold the bar with your palms down and your elbows at your sides.",
+    "Push the bar down until your arms are straight.",
+    "Let it rise slowly until your forearms are just above level."
+  ],
+  "cue": "Stand close to the cable and do not lean your body weight on the bar.",
+  "variations": [
+    "Palms up",
+    "One arm at a time"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [86, -28] },
+      "leg": { "to": [82, 175] }
+    },
+    "finish": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [84, 74] },
+      "leg": { "to": [82, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 8],
+          [122, 8]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 168
+      },
+      {
+        "type": "cable",
+        "from": [126, 13],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 4]
+  }
+}

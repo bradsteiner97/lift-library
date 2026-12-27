@@ -1,0 +1,45 @@
+{
+  "name": "Sissy squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [],
+  "setup": "Holding a post",
+  "steps": [
+    "Hold a post with one hand and rise onto your toes.",
+    "Lean back and let your knees travel forward as you lower.",
+    "Keep your body straight from knees to shoulders.",
+    "Push through your toes to come up."
+  ],
+  "cue": "Skip this one if your knees are sore.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 95],
+      "lean": -2,
+      "arm": { "swing": [30, -10] },
+      "leg": { "to": [88, 168] },
+      "toe": 42
+    },
+    "finish": {
+      "hip": [76, 130],
+      "lean": -40,
+      "arm": { "swing": [0, -4] },
+      "leg": { "to": [88, 168] },
+      "toe": 46
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [136, 180],
+          [136, 30]
+        ]
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [8, 16]
+  }
+}

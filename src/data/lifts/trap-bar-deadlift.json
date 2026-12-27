@@ -1,0 +1,49 @@
+{
+  "name": "Trap bar deadlift",
+  "group": "Legs",
+  "equipment": "Trap bar",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Lower back",
+    "Traps"
+  ],
+  "setup": "Trap bar on the floor",
+  "steps": [
+    "Stand in the middle of the bar and grip the handles.",
+    "Lower your hips, lift your chest and flatten your back.",
+    "Push the floor away and stand tall.",
+    "Lower the bar under control."
+  ],
+  "cue": "This is often the easiest deadlift to learn, because the weight is beside you.",
+  "aka": [
+    "Hex bar deadlift"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 133],
+      "lean": 51,
+      "arm": { "to": [104, 156] },
+      "leg": { "to": [98, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": 0,
+      "arm": { "to": [98, 105] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 22
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [34, 0]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Walking lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Open floor space",
+  "steps": [
+    "Step forward into a lunge.",
+    "Push through your front foot and bring your back foot forward straight into the next step.",
+    "Keep walking for the set distance."
+  ],
+  "cue": "Take steps long enough that your front shin stays close to upright.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 126],
+      "lean": 4,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [100, 175] },
+      "leg2": { "to": [28, 168] },
+      "toe2": 55
+    },
+    "finish": {
+      "hip": [126, 126],
+      "lean": 4,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [88, 168] },
+      "toe": 55,
+      "leg2": { "to": [158, 175] },
+      "toe2": 0
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [0, -28]
+  }
+}

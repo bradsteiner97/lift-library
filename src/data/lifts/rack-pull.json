@@ -1,0 +1,60 @@
+{
+  "name": "Rack pull",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "back",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Hamstrings",
+    "Forearms"
+  ],
+  "setup": "Barbell on rack pins at knee height",
+  "steps": [
+    "Set the pins so the bar starts at about your knees.",
+    "Grip the bar, flatten your back and push your hips back.",
+    "Stand up tall.",
+    "Lower the bar back to the pins under control."
+  ],
+  "cue": "Do not bounce the bar off the pins.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [72, 112],
+      "lean": 50,
+      "arm": { "to": [105, 131] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [142, 180],
+          [142, 40]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 156],
+          [142, 156]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

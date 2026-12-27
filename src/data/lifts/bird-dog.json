@@ -1,0 +1,50 @@
+{
+  "name": "Bird dog",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Shoulders"
+  ],
+  "setup": "On your hands and knees",
+  "steps": [
+    "Get on your hands and knees with a flat back.",
+    "Reach one arm forward and the opposite leg straight back.",
+    "Pause for two seconds.",
+    "Return and switch sides."
+  ],
+  "cue": "Imagine a glass of water on your lower back.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 136],
+      "lean": 82,
+      "arm": { "to": [138, 176] },
+      "leg": {
+        "to": [56, 172],
+        "mid": [92, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [92, 136],
+      "lean": 82,
+      "arm": { "to": [138, 176] },
+      "arm2": { "swing": [-8, -6] },
+      "leg": { "swing": [184, 182] },
+      "toe": 100,
+      "leg2": {
+        "to": [60, 171],
+        "mid": [96, 172]
+      },
+      "toe2": 90
+    },
+    "gear": [],
+    "track": "foot",
+    "pathOffset": [-4, -16]
+  }
+}

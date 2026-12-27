@@ -1,0 +1,47 @@
+{
+  "name": "Kettlebell press",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "One kettlebell",
+  "steps": [
+    "Hold the kettlebell at your shoulder with your wrist straight and the bell resting on your forearm.",
+    "Brace and press straight up.",
+    "Lower it back to your shoulder slowly."
+  ],
+  "cue": "Squeeze your other fist to help you stay tight.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [75, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-80, -88] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [98, 95] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 20
+      }
+    ],
+    "oneSide": true
+  }
+}

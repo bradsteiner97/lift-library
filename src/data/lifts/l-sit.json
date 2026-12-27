@@ -1,0 +1,56 @@
+{
+  "name": "L-sit",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Hip flexors"
+  ],
+  "setup": "Parallel bars or two blocks",
+  "steps": [
+    "Hold yourself up on the bars with straight arms.",
+    "Lift your legs until they are level with the floor.",
+    "Hold for the set time."
+  ],
+  "cue": "Push down hard so your shoulders stay away from your ears.",
+  "variations": [
+    "Knees bent, which is easier"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 122],
+      "lean": 0,
+      "arm": { "to": [82, 125] },
+      "leg": { "swing": [-2, -2] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [50, 129],
+          [112, 129]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [60, 129],
+          [60, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [102, 129],
+          [102, 180]
+        ]
+      }
+    ]
+  }
+}

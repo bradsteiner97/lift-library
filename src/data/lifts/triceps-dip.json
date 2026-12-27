@@ -1,0 +1,54 @@
+{
+  "name": "Triceps dip",
+  "group": "Triceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest",
+    "Front shoulders"
+  ],
+  "setup": "Parallel bars",
+  "steps": [
+    "Hold yourself up on the bars with straight arms and an upright body.",
+    "Bend your elbows straight back and lower yourself.",
+    "Stop when your upper arms are level with the floor.",
+    "Push back up."
+  ],
+  "cue": "Stay upright. Leaning forward moves the work to your chest.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101],
+      "lean": 3,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [86, 135] }
+    },
+    "finish": {
+      "hip": [88, 122],
+      "lean": 8,
+      "arm": { "to": [98, 105] },
+      "leg": { "swing": [86, 135] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [60, 109],
+          [150, 109]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [142, 109],
+          [142, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [24, 0]
+  }
+}

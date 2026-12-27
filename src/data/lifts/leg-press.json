@@ -1,0 +1,109 @@
+{
+  "name": "Leg press",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "45 degree leg press",
+  "steps": [
+    "Sit back and place your feet shoulder width apart on the platform.",
+    "Push up and release the safety handles.",
+    "Lower the platform until your knees are bent to about 90 degrees.",
+    "Push back up without locking your knees hard."
+  ],
+  "cue": "Stop before your hips curl off the seat.",
+  "variations": [
+    "Feet high on the platform for glutes",
+    "Feet low for quads",
+    "One leg at a time",
+    "Seated horizontal version"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 142],
+      "lean": -52,
+      "arm": {
+        "swing": [48, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [126, 97] },
+      "toe": -130
+    },
+    "finish": {
+      "hip": [70, 142],
+      "lean": -52,
+      "arm": {
+        "swing": [48, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [102, 117] },
+      "toe": -130
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 152],
+        "to": [26, 124]
+      },
+      {
+        "type": "pad",
+        "from": [66, 156],
+        "to": [84, 152]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [96, 170],
+          [186, 95]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [176, 180],
+          [176, 103]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [186, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [42, 144],
+          [42, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [74, 158],
+          [74, 180]
+        ]
+      },
+      {
+        "type": "plate",
+        "at": "sole",
+        "r": 15,
+        "layer": "back"
+      },
+      {
+        "type": "platform",
+        "angle": 50,
+        "len": 46
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [-12, -16]
+  }
+}

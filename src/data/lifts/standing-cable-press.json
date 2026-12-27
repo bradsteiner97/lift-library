@@ -1,0 +1,60 @@
+{
+  "name": "Standing cable press",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Two pulleys at chest height, behind you",
+  "steps": [
+    "Stand facing away from the pulleys with a handle in each hand at your chest.",
+    "Take one step forward and brace your stomach.",
+    "Press both handles forward until your arms are straight.",
+    "Bring them back slowly."
+  ],
+  "cue": "Do not let the cables pull you backward. If they do, use less weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 103],
+      "lean": 8,
+      "arm": {
+        "swing": [130, -6],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [106, 174] },
+      "leg2": { "to": [66, 173] }
+    },
+    "finish": {
+      "hip": [90, 103],
+      "lean": 10,
+      "arm": { "swing": [6, -2] },
+      "leg": { "to": [106, 174] },
+      "leg2": { "to": [66, 173] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [22, 180],
+          [22, 8]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 22
+      },
+      {
+        "type": "cable",
+        "from": [30, 64],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

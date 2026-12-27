@@ -1,0 +1,84 @@
+{
+  "name": "Machine row",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Chest-supported row machine",
+  "steps": [
+    "Set the seat so the handles line up with your lower chest.",
+    "Keep your chest on the pad and your arms straight.",
+    "Pull the handles back until your elbows pass your sides.",
+    "Return slowly."
+  ],
+  "cue": "Do not let your chest come off the pad.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": { "swing": [22, 8] },
+      "leg": { "to": [102, 174] }
+    },
+    "finish": {
+      "hip": [68, 131],
+      "lean": 3,
+      "arm": {
+        "swing": [142, 4],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [102, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "pad",
+        "from": [88, 122],
+        "to": [88, 92]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [90, 108],
+          [150, 108]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [150, 180],
+          [150, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [168, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 60],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

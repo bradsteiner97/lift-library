@@ -1,0 +1,54 @@
+{
+  "name": "Reverse lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall with a dumbbell in each hand.",
+    "Step one foot straight back.",
+    "Lower until your back knee is just above the floor.",
+    "Push through your front foot to stand up."
+  ],
+  "cue": "Easier on the knees than a forward lunge.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [116, 102],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [120, 174] }
+    },
+    "finish": {
+      "hip": [92, 132],
+      "lean": 10,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [116, 175] },
+      "leg2": { "to": [46, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [28, -6]
+  }
+}

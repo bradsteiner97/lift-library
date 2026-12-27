@@ -1,0 +1,64 @@
+{
+  "name": "Neutral-grip pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Forearms"
+  ],
+  "setup": "Parallel handles on a pull-up bar, seen from behind",
+  "steps": [
+    "Hang from the parallel handles with your palms facing each other.",
+    "Pull up until your chin is above your hands.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "This grip is usually the easiest on the elbows and shoulders.",
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 100],
+      "lean": 0,
+      "arm": {
+        "to": [122, 5],
+        "flip": true
+      },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": {
+        "to": [122, 5],
+        "flip": true
+      },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

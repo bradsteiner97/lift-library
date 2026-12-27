@@ -1,0 +1,59 @@
+{
+  "name": "Suspension fly",
+  "group": "Chest",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "Straps or rings, seen from the front",
+  "steps": [
+    "Lean forward into the straps with your arms straight in front of you.",
+    "Open your arms out to the sides with a slight bend in your elbows.",
+    "Squeeze your chest to bring your hands back together."
+  ],
+  "cue": "Stand more upright to make it easier.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 112],
+      "lean": 0,
+      "arm": { "swing": [4, -8] },
+      "leg": { "to": [108, 174] }
+    },
+    "finish": {
+      "hip": [100, 104],
+      "lean": 0,
+      "arm": {
+        "swing": [48, 132],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [108, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [30, 0],
+          [170, 0]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [120, 2],
+        "to": "hand",
+        "end": "ring"
+      },
+      {
+        "type": "cable",
+        "from": [80, 2],
+        "to": "hand2",
+        "end": "ring"
+      }
+    ],
+    "pathOffset": [0, 16]
+  }
+}

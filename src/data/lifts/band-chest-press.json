@@ -1,0 +1,55 @@
+{
+  "name": "Band chest press",
+  "group": "Chest",
+  "equipment": "Bands",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Band anchored behind you",
+  "steps": [
+    "Fix the band to something solid at chest height and face away from it.",
+    "Hold the ends at your chest and step forward until the band is tight.",
+    "Press forward until your arms are straight.",
+    "Return slowly."
+  ],
+  "cue": "Tug on the band to check the anchor before you start.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 103],
+      "lean": 8,
+      "arm": {
+        "swing": [130, -6],
+        "scale": [0.8, 1]
+      },
+      "leg": { "to": [106, 174] },
+      "leg2": { "to": [66, 173] }
+    },
+    "finish": {
+      "hip": [90, 103],
+      "lean": 10,
+      "arm": { "swing": [6, -2] },
+      "leg": { "to": [106, 174] },
+      "leg2": { "to": [66, 173] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [22, 180],
+          [22, 20]
+        ]
+      },
+      {
+        "type": "band",
+        "from": [24, 66],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -15]
+  }
+}

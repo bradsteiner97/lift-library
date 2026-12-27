@@ -1,0 +1,55 @@
+{
+  "name": "Rope triceps pushdown",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "High pulley, rope",
+  "steps": [
+    "Set the pulley high and hold the rope with your elbows tucked at your sides.",
+    "Push down until your arms are straight.",
+    "Spread the ends of the rope apart at the bottom.",
+    "Let your forearms come back up to just above level."
+  ],
+  "cue": "Only your forearms move. Your upper arms stay pinned.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [86, -28] },
+      "leg": { "to": [82, 175] }
+    },
+    "finish": {
+      "hip": [82, 101.8],
+      "lean": 10,
+      "arm": { "swing": [84, 74] },
+      "leg": { "to": [82, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 8],
+          [122, 8]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 168
+      },
+      {
+        "type": "cable",
+        "from": [126, 13],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [15, 4]
+  }
+}

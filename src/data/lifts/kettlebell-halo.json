@@ -1,0 +1,47 @@
+{
+  "name": "Kettlebell halo",
+  "group": "Shoulders",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "One light kettlebell",
+  "steps": [
+    "Hold a kettlebell upside down in front of your chest.",
+    "Circle it slowly around your head, keeping it close.",
+    "Return to the front, then go the other way."
+  ],
+  "cue": "Only the arms move. Keep your ribs down and your head still.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [50, -60],
+        "scale": [0.7, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [-120, -170],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": -90
+      }
+    ]
+  }
+}

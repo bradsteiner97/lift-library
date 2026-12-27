@@ -1,0 +1,55 @@
+{
+  "name": "Ab wheel rollout",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Back"
+  ],
+  "setup": "On your knees",
+  "steps": [
+    "Kneel and hold the wheel under your shoulders.",
+    "Squeeze your glutes and roll forward slowly.",
+    "Go as far as you can without your lower back dropping.",
+    "Pull the wheel back to the start."
+  ],
+  "cue": "Tuck your hips under before you move. Stop if you feel it in your lower back.",
+  "variations": [
+    "Barbell with small plates",
+    "Stability ball"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 142],
+      "lean": 58,
+      "arm": { "to": [110, 165] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [86, 152],
+      "lean": 80,
+      "arm": { "to": [178, 167] },
+      "leg": {
+        "to": [26, 172],
+        "mid": [62, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "wheel",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, -22]
+  }
+}

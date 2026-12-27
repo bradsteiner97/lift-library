@@ -1,0 +1,75 @@
+{
+  "name": "Incline barbell bench press",
+  "group": "Chest",
+  "equipment": "Barbell",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Bench at 30 to 45 degrees",
+  "steps": [
+    "Set the bench to a low incline and sit back with your feet flat.",
+    "Lift the bar out of the rack and hold it above your upper chest.",
+    "Lower it to just below your collarbones.",
+    "Press straight up."
+  ],
+  "cue": "A steeper bench turns this into a shoulder press. Stay at 45 degrees or lower.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": {
+        "swing": [51.3, -90],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ]
+  }
+}

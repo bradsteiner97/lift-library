@@ -1,0 +1,95 @@
+{
+  "name": "Pec deck fly",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Fly machine",
+  "steps": [
+    "Set the seat so the handles are level with your chest.",
+    "Sit tall with your back on the pad and a slight bend in your elbows.",
+    "Bring the handles together in front of your chest.",
+    "Open slowly until you feel a stretch."
+  ],
+  "cue": "Stop when your hands are in line with your chest. Do not let the weight pull your arms behind you.",
+  "aka": [
+    "Machine fly",
+    "Butterfly machine"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 130],
+      "lean": 0,
+      "arm": { "swing": [4, -10] },
+      "leg": {
+        "to": [120, 174],
+        "mid": [118, 138]
+      }
+    },
+    "finish": {
+      "hip": [100, 130],
+      "lean": 0,
+      "arm": {
+        "swing": [38, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": {
+        "to": [120, 174],
+        "mid": [118, 138]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [100, 134],
+        "to": [100, 72],
+        "thick": 34,
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 60],
+          [100, 24]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [48, 24],
+          [152, 24]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [152, 24],
+        "to": "hand"
+      },
+      {
+        "type": "lever",
+        "pivot": [48, 24],
+        "to": "hand2"
+      }
+    ],
+    "pathOffset": [0, 16]
+  }
+}

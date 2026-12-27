@@ -1,0 +1,47 @@
+{
+  "name": "Push press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Glutes"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Hold the bar on the front of your shoulders.",
+    "Dip by bending your knees a few inches, keeping your chest up.",
+    "Drive up hard with your legs and press the bar overhead.",
+    "Lower it back to your shoulders with soft knees."
+  ],
+  "cue": "The dip is short and quick. Your legs start the lift and your arms finish it.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 2,
+      "arm": {
+        "swing": [56, -80],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

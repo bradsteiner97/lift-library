@@ -1,0 +1,46 @@
+{
+  "name": "Tibialis raise",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [
+    "Shins"
+  ],
+  "setup": "Back against a wall",
+  "steps": [
+    "Lean your back against a wall with your feet a step in front of you.",
+    "Keep your legs straight and lift your toes toward your shins.",
+    "Lower them slowly."
+  ],
+  "cue": "Step farther from the wall to make it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 106],
+      "lean": -6,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [104, 174] },
+      "toe": 4
+    },
+    "finish": {
+      "hip": [78, 106],
+      "lean": -6,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [104, 174] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [60, 180],
+          [60, 20]
+        ]
+      }
+    ],
+    "track": "toe",
+    "pathOffset": [14, 0]
+  }
+}

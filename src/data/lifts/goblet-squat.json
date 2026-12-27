@@ -1,0 +1,52 @@
+{
+  "name": "Goblet squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Upper back"
+  ],
+  "setup": "One dumbbell or kettlebell",
+  "steps": [
+    "Hold one dumbbell upright against your chest.",
+    "Stand with your feet a little wider than your shoulders.",
+    "Sit down between your knees.",
+    "Push the floor away to stand up."
+  ],
+  "cue": "Your elbows should slide just inside your knees at the bottom. A great first squat to learn.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": {
+        "swing": [72, -48],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "finish": {
+      "hip": [72, 144],
+      "lean": 20,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [74, -38],
+        "scale": [0.9, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

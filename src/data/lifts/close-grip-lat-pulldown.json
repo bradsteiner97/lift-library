@@ -1,0 +1,88 @@
+{
+  "name": "Close-grip lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Pulldown station, V handle",
+  "steps": [
+    "Attach the V handle and set the knee pad snug on your thighs.",
+    "Start with your arms straight and your palms facing each other.",
+    "Pull the handle to the top of your chest.",
+    "Return until your arms are straight."
+  ],
+  "cue": "Pull your elbows down to your sides, not behind you.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": -4,
+      "arm": { "to": [100, 38] }
+    },
+    "finish": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": -13,
+      "arm": {
+        "swing": [88, -54],
+        "scale": [0.9, 1]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 8],
+          [98, 8]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 148],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [104, 144],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 116],
+          [172, 116]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [112, 119]
+      },
+      {
+        "type": "cable",
+        "from": [104, 13],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

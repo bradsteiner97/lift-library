@@ -1,0 +1,66 @@
+{
+  "name": "Mid cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Two pulleys at chest height",
+  "steps": [
+    "Set both pulleys at chest height and stand between them.",
+    "Open your arms with a slight bend in your elbows.",
+    "Bring your hands together in front of your chest.",
+    "Open your arms slowly."
+  ],
+  "cue": "Think of bringing your elbows together, not only your hands.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [4, -4] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [40, 150],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [192, 180],
+          [192, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [8, 180],
+          [8, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [186, 62],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [14, 62],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [0, 16]
+  }
+}

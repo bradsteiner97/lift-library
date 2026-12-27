@@ -1,0 +1,51 @@
+{
+  "name": "Bicycle crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs",
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your hands beside your head and your legs off the floor.",
+    "Bring one elbow toward the opposite knee as you straighten the other leg.",
+    "Switch sides in a smooth, slow rhythm."
+  ],
+  "cue": "Turn your chest, not only your elbows.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 30,
+      "arm": {
+        "swing": [-30, -170],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [-20, -14] },
+      "toe": -60,
+      "leg2": { "swing": [-112, 20] },
+      "toe2": -40
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "bend": 36,
+      "arm": {
+        "swing": [-10, -170],
+        "scale": [0.8, 0.7]
+      },
+      "leg": { "swing": [-112, 20] },
+      "toe": -40,
+      "leg2": { "swing": [-20, -14] },
+      "toe2": -60
+    },
+    "gear": [],
+    "track": "knee",
+    "pathOffset": [8, -14]
+  }
+}

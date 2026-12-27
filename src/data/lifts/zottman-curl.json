@@ -1,0 +1,46 @@
+{
+  "name": "Zottman curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing",
+  "steps": [
+    "Curl the dumbbells up with your palms facing up.",
+    "At the top, turn your palms to face down.",
+    "Lower slowly with your palms down.",
+    "Turn them back up at the bottom."
+  ],
+  "cue": "Take about three seconds to lower each rep.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

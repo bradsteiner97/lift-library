@@ -1,0 +1,46 @@
+{
+  "name": "Suitcase carry",
+  "group": "Abs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "obliques",
+    "forearms"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Traps"
+  ],
+  "setup": "One heavy kettlebell or dumbbell",
+  "steps": [
+    "Hold one heavy weight at your side.",
+    "Stand perfectly upright and do not lean.",
+    "Walk a set distance, then switch hands."
+  ],
+  "cue": "Imagine an equal weight in your empty hand.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [114, 174] },
+      "arm2": { "swing": [98, 92] },
+      "leg2": { "to": [88, 168] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [82, 90] },
+      "leg": { "to": [112, 168] },
+      "arm2": { "swing": [98, 92] },
+      "leg2": { "to": [86, 174] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "oneSide": true
+  }
+}

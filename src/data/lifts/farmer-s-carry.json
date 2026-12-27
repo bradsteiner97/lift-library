@@ -1,0 +1,61 @@
+{
+  "name": "Farmer's carry",
+  "group": "Abs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "abs",
+    "forearms",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Legs"
+  ],
+  "setup": "Heavy dumbbells or kettlebells",
+  "steps": [
+    "Pick up a heavy weight in each hand and stand tall.",
+    "Walk with short, steady steps.",
+    "Keep your shoulders down and back.",
+    "Go for a set distance or time."
+  ],
+  "cue": "If you start to lean or shuffle, put the weights down.",
+  "aka": [
+    "Farmer's walk"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 103],
+      "lean": 2,
+      "leg": { "to": [114, 174] },
+      "leg2": { "to": [74, 170] },
+      "toe2": 35,
+      "arm": { "swing": [90, 90] }
+    },
+    "finish": {
+      "hip": [100, 103],
+      "lean": 2,
+      "leg": { "to": [78, 170] },
+      "toe": 35,
+      "leg2": { "to": [120, 174] },
+      "toe2": 0,
+      "arm": { "swing": [90, 90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -22]
+  }
+}

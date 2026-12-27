@@ -1,0 +1,64 @@
+{
+  "name": "Assisted pull-up",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps"
+  ],
+  "setup": "Assisted pull-up machine",
+  "steps": [
+    "Set the helper weight. More weight makes it easier.",
+    "Hold the handles and place your knees on the pad.",
+    "Pull up until your chin is over your hands.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Reduce the helper weight a little each week.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101],
+      "lean": 2,
+      "arm": { "to": [98, 6] },
+      "leg": { "swing": [88, 165] }
+    },
+    "finish": {
+      "hip": [82, 70],
+      "lean": 8,
+      "arm": { "to": [98, 6] },
+      "leg": { "swing": [82, 165] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [98, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 1],
+          [160, 1],
+          [160, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [140, 190],
+          [180, 190]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [160, 120],
+        "to": "knee",
+        "pad": true
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [-22, 0]
+  }
+}

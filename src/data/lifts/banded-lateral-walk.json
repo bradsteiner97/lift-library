@@ -1,0 +1,54 @@
+{
+  "name": "Banded lateral walk",
+  "group": "Legs",
+  "equipment": "Bands",
+  "muscles": [
+    "abductors"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Loop band around your knees or ankles",
+  "steps": [
+    "Put a loop band around your legs and sink into a shallow squat.",
+    "Step to the side and keep the band tight.",
+    "Follow slowly with the other foot.",
+    "Repeat, then go back the other way."
+  ],
+  "cue": "Do not let your knees cave in or your feet touch.",
+  "aka": [
+    "Monster walk"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [90, 112],
+      "lean": 0,
+      "arm": {
+        "swing": [60, 170],
+        "scale": [0.7, 0.8]
+      },
+      "leg": { "to": [108, 174] },
+      "leg2": { "to": [72, 174] }
+    },
+    "finish": {
+      "hip": [104, 112],
+      "lean": 0,
+      "arm": {
+        "swing": [60, 170],
+        "scale": [0.7, 0.8]
+      },
+      "leg": { "to": [140, 174] },
+      "leg2": { "to": [72, 174] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "shin2",
+        "to": "shin"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [4, -26]
+  }
+}

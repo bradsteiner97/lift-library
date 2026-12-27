@@ -1,0 +1,31 @@
+{
+  "name": "Hollow hold",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your arms overhead and your legs straight.",
+    "Press your lower back into the floor.",
+    "Lift your shoulders and legs a few inches off the floor.",
+    "Hold for the set time."
+  ],
+  "cue": "If your lower back lifts, raise your legs higher or bend your knees.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 169],
+      "lean": -86,
+      "bend": 18,
+      "arm": { "swing": [-160, -160] },
+      "leg": { "swing": [-16, -16] },
+      "toe": -50
+    },
+    "gear": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Bent-over dumbbell row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Standing, bent over",
+  "steps": [
+    "Hold a dumbbell in each hand and push your hips back until your torso is close to level.",
+    "Pull both dumbbells to the sides of your stomach.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your neck in line with your back by looking at the floor.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [94, 92] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [196, 92],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

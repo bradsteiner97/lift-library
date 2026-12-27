@@ -1,0 +1,61 @@
+{
+  "name": "Face pull",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Biceps"
+  ],
+  "setup": "High pulley, rope",
+  "steps": [
+    "Set the rope at face height and step back with straight arms.",
+    "Pull the rope toward your forehead and spread the ends apart.",
+    "Finish with your elbows high and your hands beside your ears.",
+    "Return slowly."
+  ],
+  "cue": "Finish with your hands above your elbows, as if showing off your biceps.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 102],
+      "lean": -3,
+      "arm": { "swing": [-10, -8] },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "finish": {
+      "hip": [70, 102],
+      "lean": -5,
+      "arm": {
+        "swing": [-4, -140],
+        "scale": [0.6, 0.9]
+      },
+      "leg": { "to": [84, 174] },
+      "leg2": { "to": [58, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "cable",
+        "from": [170, 38],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [0, -16]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Bodyweight squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand with your feet shoulder width apart and your arms in front of you.",
+    "Sit down and back until your thighs are level with the floor.",
+    "Stand up by pushing through your whole foot."
+  ],
+  "cue": "Keep your heels on the floor.",
+  "aka": [
+    "Air squat"
+  ],
+  "variations": [
+    "Jump at the top",
+    "Pause at the bottom"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 1,
+      "arm": { "swing": [60, 40] }
+    },
+    "finish": {
+      "hip": [68, 141],
+      "look": -14,
+      "leg": { "to": [98, 175] },
+      "lean": 36,
+      "arm": { "swing": [6, 0] }
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

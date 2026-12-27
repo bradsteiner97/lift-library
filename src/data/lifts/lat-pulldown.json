@@ -1,0 +1,94 @@
+{
+  "name": "Lat pulldown",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Pulldown station, wide bar",
+  "steps": [
+    "Set the knee pad snug on your thighs and grip the bar wider than your shoulders.",
+    "Start with your arms straight and your chest up.",
+    "Pull the bar to your upper chest by driving your elbows down.",
+    "Let the bar rise slowly until your arms are straight again."
+  ],
+  "cue": "Lean back only a little. If you have to swing, use less weight.",
+  "variations": [
+    "Palms facing you",
+    "One arm at a time",
+    "Kneeling at a cable tower"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": 0,
+      "arm": { "to": [100, 38] }
+    },
+    "finish": {
+      "hip": [88, 131],
+      "leg": { "to": [122, 174] },
+      "lean": -13,
+      "arm": {
+        "swing": [88, -54],
+        "scale": [0.9, 1]
+      }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "frame",
+        "points": [
+          [172, 8],
+          [98, 8]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 148],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [104, 144],
+        "thick": 7
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 116],
+          [172, 116]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [112, 119]
+      },
+      {
+        "type": "cable",
+        "from": [104, 13],
+        "to": "hand",
+        "end": "bar"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

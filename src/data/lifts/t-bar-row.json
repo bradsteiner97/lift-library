@@ -1,0 +1,44 @@
+{
+  "name": "T-bar row",
+  "group": "Back",
+  "equipment": "Landmine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders",
+    "Lower back"
+  ],
+  "setup": "Barbell in a landmine base, V handle",
+  "steps": [
+    "Stand over the bar with the plates in front of you and hook a V handle under it.",
+    "Push your hips back and keep your back flat.",
+    "Pull the plates to your chest.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Use small plates so they do not hit your chest early.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 112],
+      "lean": 60,
+      "arm": { "to": [124, 134] },
+      "leg": { "to": [104, 175] }
+    },
+    "finish": {
+      "hip": [88, 112],
+      "lean": 56,
+      "arm": { "to": [114, 112] },
+      "leg": { "to": [104, 175] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [12, 176],
+        "plates": 13
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

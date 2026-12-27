@@ -1,0 +1,56 @@
+{
+  "name": "Renegade row",
+  "group": "Back",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "back",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Chest"
+  ],
+  "setup": "Push-up position with two dumbbells",
+  "steps": [
+    "Get into a push-up position with a dumbbell under each hand and your feet wide.",
+    "Pull one dumbbell to your hip while you press the other into the floor.",
+    "Lower it and switch sides."
+  ],
+  "cue": "Keep your hips level. Widen your feet if you wobble.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 136],
+      "lean": 68,
+      "arm": { "to": [134, 170] },
+      "leg": { "to": [24, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [90, 136],
+      "lean": 68,
+      "arm": {
+        "swing": [186, 100],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [138, 168] },
+      "leg": { "to": [24, 170] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "pathOffset": [-14, -6]
+  }
+}

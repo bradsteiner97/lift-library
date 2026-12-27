@@ -1,0 +1,78 @@
+{
+  "name": "Ab crunch machine",
+  "group": "Abs",
+  "equipment": "Machine",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated crunch machine",
+  "steps": [
+    "Sit with your back on the pad and hold the handles beside your head.",
+    "Pull your ribs down toward your hips.",
+    "Return slowly and stop before the weights touch."
+  ],
+  "cue": "Curl with your stomach. Your arms only hold on.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 131],
+      "lean": -4,
+      "arm": {
+        "swing": [-20, -120],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [112, 174] }
+    },
+    "finish": {
+      "hip": [78, 131],
+      "lean": 8,
+      "bend": 42,
+      "arm": {
+        "swing": [26, -80],
+        "scale": [0.8, 0.8]
+      },
+      "leg": { "to": [112, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [66, 144],
+        "to": [94, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [62, 132],
+        "to": [60, 96]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [50, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [38, 180],
+          [104, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [50, 34],
+        "to": "hand"
+      }
+    ],
+    "track": "head",
+    "pathOffset": [14, -8]
+  }
+}

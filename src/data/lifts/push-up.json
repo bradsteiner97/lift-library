@@ -1,0 +1,47 @@
+{
+  "name": "Push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders",
+    "Abs"
+  ],
+  "setup": "On the floor",
+  "steps": [
+    "Start with straight arms, hands a little wider than your shoulders and your body in one straight line.",
+    "Lower your chest until it is just above the floor.",
+    "Push the floor away until your arms are straight."
+  ],
+  "cue": "Squeeze your glutes so your hips do not sag.",
+  "variations": [
+    "Hands wide",
+    "On your knees, which is easier",
+    "With a weight plate on your back"
+  ],
+  "aka": [
+    "Press-up"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 144],
+      "lean": 70,
+      "arm": { "to": [140, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [98, 161],
+      "lean": 84,
+      "arm": { "to": [140, 177] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": [],
+    "track": "shoulder"
+  }
+}

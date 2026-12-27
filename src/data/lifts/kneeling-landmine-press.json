@@ -1,0 +1,54 @@
+{
+  "name": "Kneeling landmine press",
+  "group": "Chest",
+  "equipment": "Landmine",
+  "muscles": [
+    "chest",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Barbell in a landmine base",
+  "steps": [
+    "Kneel facing the landmine base and hold the end of the bar at your chest with both hands.",
+    "Brace your stomach and lean in slightly.",
+    "Press up and forward until your arms are straight.",
+    "Return to your chest slowly."
+  ],
+  "cue": "Keep your hips straight. Do not sit back as you press.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [56, 138],
+      "lean": 8,
+      "arm": {
+        "swing": [70, -20],
+        "scale": [0.7, 1]
+      },
+      "leg": {
+        "to": [24, 172],
+        "mid": [60, 173]
+      },
+      "toe": 60
+    },
+    "finish": {
+      "hip": [58, 138],
+      "lean": 13,
+      "arm": { "swing": [-18, -24] },
+      "leg": {
+        "to": [24, 172],
+        "mid": [60, 173]
+      },
+      "toe": 60
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [190, 175]
+      }
+    ],
+    "pathOffset": [-2, -15]
+  }
+}

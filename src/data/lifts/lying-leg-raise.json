@@ -1,0 +1,42 @@
+{
+  "name": "Lying leg raise",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor or a bench",
+  "steps": [
+    "Lie on your back with your legs straight and your hands under your hips.",
+    "Raise your legs until they point at the ceiling.",
+    "Lower them slowly and stop just above the floor."
+  ],
+  "cue": "If your lower back lifts off the floor, bend your knees a little.",
+  "variations": [
+    "Flutter kicks",
+    "Hip lift at the top"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "swing": [-4, -4] },
+      "toe": -50
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "swing": [-86, -88] },
+      "toe": -140
+    },
+    "gear": [],
+    "track": "foot",
+    "pathOffset": [10, -8]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Pistol squat",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Abs",
+    "Hamstrings"
+  ],
+  "setup": "One leg",
+  "steps": [
+    "Stand on one leg with the other held out in front.",
+    "Sit down slowly on the standing leg.",
+    "Go as low as you can control.",
+    "Push back up without putting the other foot down."
+  ],
+  "cue": "Hold a post or sit to a box while you build strength.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 102],
+      "lean": 4,
+      "arm": { "swing": [30, 20] },
+      "leg": { "to": [96, 175] },
+      "leg2": { "swing": [40, 30] }
+    },
+    "finish": {
+      "hip": [74, 146],
+      "lean": 38,
+      "look": -14,
+      "arm": { "swing": [4, 0] },
+      "leg": { "to": [98, 175] },
+      "leg2": { "swing": [-6, 0] },
+      "toe2": -60
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-26, 0]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Captain's chair knee raise",
+  "group": "Abs",
+  "equipment": "Machine",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Captain's chair station",
+  "steps": [
+    "Rest your forearms on the pads and press your back against the backrest.",
+    "Let your legs hang straight.",
+    "Lift your knees toward your chest.",
+    "Lower slowly."
+  ],
+  "cue": "Curl your hips up at the top to work your abs more than your hip flexors.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [92, 2],
+        "scale": [0.9, 1]
+      },
+      "leg": { "swing": [90, 92] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [74, 102],
+      "lean": 0,
+      "arm": {
+        "swing": [92, 2],
+        "scale": [0.9, 1]
+      },
+      "leg": { "swing": [-24, 94] },
+      "toe": 20
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [60, 108],
+        "to": [60, 56]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [52, 190],
+          [52, 50]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [70, 88],
+        "to": [106, 88],
+        "thick": 6
+      },
+      {
+        "type": "frame",
+        "points": [
+          [36, 190],
+          [92, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "knee",
+    "pathOffset": [9, 6]
+  }
+}

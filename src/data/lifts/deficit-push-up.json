@@ -1,0 +1,46 @@
+{
+  "name": "Deficit push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Hands on two plates or blocks",
+  "steps": [
+    "Put each hand on a raised plate, block or push-up handle.",
+    "Lower until your chest drops below your hands.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "Only go as deep as you can without your shoulders rolling forward.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [94, 138],
+      "lean": 69,
+      "arm": { "to": [140, 168] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [98, 161],
+      "lean": 84,
+      "arm": { "to": [140, 168] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 126,
+        "y": 171,
+        "w": 28,
+        "h": 9
+      }
+    ],
+    "track": "shoulder"
+  }
+}

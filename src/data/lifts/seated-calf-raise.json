@@ -1,0 +1,80 @@
+{
+  "name": "Seated calf raise",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated calf machine",
+  "steps": [
+    "Sit with the pad on your lower thighs and the balls of your feet on the step.",
+    "Lower your heels until you feel a stretch.",
+    "Push up onto your toes.",
+    "Lower slowly."
+  ],
+  "cue": "Bent knees shift the work to the deeper calf muscle, so use this along with the standing version.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 128],
+      "lean": 4,
+      "arm": {
+        "swing": [56, 6],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [106, 166] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [70, 128],
+      "lean": 4,
+      "arm": {
+        "swing": [48, -4],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [107, 157] },
+      "toe": 40
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 142],
+        "to": [84, 142]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 146],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "box",
+        "x": 111,
+        "y": 167,
+        "w": 30,
+        "h": 13
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [150, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 130],
+        "to": "knee"
+      },
+      {
+        "type": "roller",
+        "at": "knee",
+        "offset": [-6, -12]
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [14, -10]
+  }
+}

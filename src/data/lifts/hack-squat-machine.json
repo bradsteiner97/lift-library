@@ -1,0 +1,77 @@
+{
+  "name": "Hack squat machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Hack squat machine",
+  "steps": [
+    "Place your back and shoulders against the pads and your feet in the middle of the platform.",
+    "Release the safety handles.",
+    "Lower until your knees are bent to at least 90 degrees.",
+    "Push back up without locking your knees hard."
+  ],
+  "cue": "Keep your lower back on the pad the whole time.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [101, 104],
+      "lean": -30,
+      "arm": {
+        "swing": [100, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [136, 167] },
+      "toe": -18
+    },
+    "finish": {
+      "hip": [116, 131],
+      "lean": -30,
+      "arm": {
+        "swing": [100, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [136, 167] },
+      "toe": -18
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [30, 20],
+          [118, 176]
+        ],
+        "thin": true
+      },
+      {
+        "type": "frame",
+        "points": [
+          [30, 180],
+          [30, 20]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [170, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [128, 176],
+        "to": [164, 160],
+        "thick": 6
+      },
+      {
+        "type": "sled"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [24, -14]
+  }
+}

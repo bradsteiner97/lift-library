@@ -1,0 +1,47 @@
+{
+  "name": "Bench dip",
+  "group": "Triceps",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Chest"
+  ],
+  "setup": "Hands on a bench behind you",
+  "steps": [
+    "Sit on the edge of a bench, put your hands beside your hips and slide forward off it.",
+    "Bend your elbows and lower your hips toward the floor.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "Keep your back close to the bench and stop if your shoulders hurt.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 140],
+      "lean": 2,
+      "arm": { "to": [76, 142] },
+      "leg": { "to": [152, 174] },
+      "toe": -40
+    },
+    "finish": {
+      "hip": [90, 162],
+      "lean": 2,
+      "arm": { "to": [76, 142] },
+      "leg": { "to": [152, 174] },
+      "toe": -40
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 26,
+        "y": 146,
+        "w": 54,
+        "h": 34
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [26, 0]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Chest dip",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest",
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Parallel bars",
+  "steps": [
+    "Hold yourself up on the bars with straight arms.",
+    "Lean forward about 30 degrees and bend your knees behind you.",
+    "Lower until your upper arms are level with the floor.",
+    "Push back up."
+  ],
+  "cue": "Leaning forward is what makes this a chest exercise. Staying upright works the triceps more.",
+  "variations": [
+    "Machine or band assistance, which is easier",
+    "A weight on a belt"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 101],
+      "lean": 18,
+      "arm": { "to": [100, 107] },
+      "leg": { "swing": [82, 165] }
+    },
+    "finish": {
+      "hip": [74, 122],
+      "lean": 34,
+      "arm": { "to": [100, 107] },
+      "leg": { "swing": [82, 165] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [60, 111],
+          [150, 111]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [142, 111],
+          [142, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder"
+  }
+}

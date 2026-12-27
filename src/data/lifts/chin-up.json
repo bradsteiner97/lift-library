@@ -1,0 +1,58 @@
+{
+  "name": "Chin-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back",
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar with your palms facing you and your hands shoulder width apart.",
+    "Pull your chest up toward the bar.",
+    "Get your chin over the bar, then lower until your arms are straight."
+  ],
+  "cue": "Keep your elbows in front of you rather than out to the sides.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101],
+      "lean": 2,
+      "arm": { "to": [98, 6] },
+      "leg": { "swing": [82, 112] }
+    },
+    "finish": {
+      "hip": [80, 70],
+      "lean": 10,
+      "arm": { "to": [98, 6] },
+      "leg": { "swing": [74, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [98, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [98, 1],
+          [156, 1],
+          [156, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [136, 190],
+          [176, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "shoulder",
+    "pathOffset": [-22, 0]
+  }
+}

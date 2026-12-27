@@ -1,0 +1,48 @@
+{
+  "name": "Kettlebell sumo deadlift",
+  "group": "Legs",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "glutes",
+    "adductors"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Lower back"
+  ],
+  "setup": "One kettlebell on the floor, wide stance",
+  "steps": [
+    "Stand over the kettlebell with your feet wide and your toes out.",
+    "Push your hips back and grip the handle with both hands.",
+    "Push the floor away and stand tall.",
+    "Lower it back to the same spot."
+  ],
+  "cue": "A good way to learn how to deadlift.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 130],
+      "torso": 0.6,
+      "lean": 0,
+      "arm": { "to": [104, 152] },
+      "leg": {
+        "to": [148, 174],
+        "mid": [140, 135]
+      }
+    },
+    "finish": {
+      "hip": [100, 107],
+      "lean": 0,
+      "arm": { "to": [104, 110] },
+      "leg": { "to": [144, 174] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [52, 0]
+  }
+}

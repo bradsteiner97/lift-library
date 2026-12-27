@@ -1,0 +1,85 @@
+{
+  "name": "Machine chest press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Seated press machine",
+  "steps": [
+    "Set the seat so the handles line up with the middle of your chest.",
+    "Press your back into the pad and grip the handles.",
+    "Push forward until your arms are straight.",
+    "Return slowly without letting the weights touch."
+  ],
+  "cue": "If your shoulders lift toward your ears, lower the weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": {
+        "swing": [88, -4],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [110, 174] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": -4,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [110, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [68, 144],
+        "to": [94, 144]
+      },
+      {
+        "type": "pad",
+        "from": [62, 132],
+        "to": [58, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [56, 60]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [96, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 60],
+          [56, 30],
+          [128, 30]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [128, 30],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [0, -14]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Overhead cable triceps extension",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Rope, facing away from the pulley",
+  "steps": [
+    "Face away from the pulley and hold the rope behind your head.",
+    "Step forward and lean slightly.",
+    "Straighten your arms up and forward.",
+    "Bend your elbows slowly to feel a stretch."
+  ],
+  "cue": "Keep your upper arms beside your head. Do not let your elbows drop.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 104],
+      "lean": 28,
+      "arm": { "swing": [-42, -170] },
+      "leg": { "to": [124, 174] },
+      "leg2": { "to": [79, 173] }
+    },
+    "finish": {
+      "hip": [104, 104],
+      "lean": 28,
+      "arm": { "swing": [-42, -36] },
+      "leg": { "to": [124, 174] },
+      "leg2": { "to": [79, 173] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 20
+      },
+      {
+        "type": "cable",
+        "from": [30, 40],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [-4, -14]
+  }
+}

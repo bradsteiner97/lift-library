@@ -1,0 +1,50 @@
+{
+  "name": "Kettlebell gorilla row",
+  "group": "Back",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back",
+    "Abs"
+  ],
+  "setup": "Two kettlebells on the floor",
+  "steps": [
+    "Stand over two kettlebells and hinge down to hold both handles.",
+    "Push one into the floor as you pull the other to your hip.",
+    "Lower it and switch sides."
+  ],
+  "cue": "Stay low the whole time and keep your back flat.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [64, 114],
+      "lean": 78,
+      "arm": { "to": [108, 154] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [64, 114],
+      "lean": 78,
+      "arm": {
+        "swing": [192, 94],
+        "scale": [0.9, 1]
+      },
+      "arm2": { "to": [112, 152] },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand"
+      },
+      {
+        "type": "kettlebell",
+        "at": "hand2"
+      }
+    ],
+    "pathOffset": [30, 0]
+  }
+}

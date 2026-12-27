@@ -1,0 +1,89 @@
+{
+  "name": "Machine lateral raise",
+  "group": "Shoulders",
+  "equipment": "Machine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [],
+  "setup": "Lateral raise machine",
+  "steps": [
+    "Sit with your elbows under the pads and your upper arms at your sides.",
+    "Push the pads up with your elbows until your arms are level.",
+    "Lower slowly."
+  ],
+  "cue": "Push through your elbows, not your hands.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [72, 20],
+        "scale": [1, 0.7]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": {
+        "swing": [0, 10],
+        "scale": [1, 0.7]
+      },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [100, 136],
+        "to": [100, 80],
+        "thick": 32,
+        "layer": "back"
+      },
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": "elbow"
+      },
+      {
+        "type": "lever",
+        "pivot": [122, 58],
+        "to": "elbow",
+        "pad": true
+      },
+      {
+        "type": "lever",
+        "pivot": [78, 58],
+        "to": "elbow2",
+        "pad": true
+      }
+    ],
+    "track": "elbow"
+  }
+}

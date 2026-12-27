@@ -1,0 +1,64 @@
+{
+  "name": "Standing calf raise machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Standing calf machine",
+  "steps": [
+    "Place your shoulders under the pads and the balls of your feet on the step.",
+    "Lower your heels until you feel a stretch.",
+    "Push up onto your toes as high as you can.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your knees almost straight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 95],
+      "lean": 0,
+      "arm": {
+        "swing": [60, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [90, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [92, 83],
+      "lean": 0,
+      "arm": {
+        "swing": [60, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [93, 156] },
+      "toe": 44
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 34,
+        "h": 13
+      },
+      {
+        "type": "frame",
+        "points": [
+          [150, 180],
+          [150, 30]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 40],
+        "to": "shoulder",
+        "pad": true
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-24, 0]
+  }
+}

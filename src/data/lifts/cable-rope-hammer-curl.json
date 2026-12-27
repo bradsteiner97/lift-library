@@ -1,0 +1,52 @@
+{
+  "name": "Cable rope hammer curl",
+  "group": "Biceps",
+  "equipment": "Cable",
+  "muscles": [
+    "biceps",
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, rope",
+  "steps": [
+    "Hold the rope with your palms facing each other.",
+    "Curl it up and pull the ends slightly apart at the top.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Keep your wrists straight from start to finish.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [76, 62] },
+      "leg": { "to": [80, 175] }
+    },
+    "finish": {
+      "hip": [80, 101.8],
+      "lean": 0,
+      "arm": { "swing": [82, -48] },
+      "leg": { "to": [80, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [172, 180],
+          [172, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 172
+      },
+      {
+        "type": "cable",
+        "from": [152, 168],
+        "to": "hand",
+        "end": "rope"
+      }
+    ],
+    "pathOffset": [15, 0]
+  }
+}

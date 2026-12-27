@@ -1,0 +1,55 @@
+{
+  "name": "Suspension triceps extension",
+  "group": "Triceps",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Abs"
+  ],
+  "setup": "Straps or rings",
+  "steps": [
+    "Hold the handles in front of you with straight arms and lean forward.",
+    "Bend your elbows so your head moves between your hands.",
+    "Straighten your arms to push yourself back."
+  ],
+  "cue": "Keep your body in one straight line from head to heels.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 116],
+      "lean": 34,
+      "arm": { "to": [158, 64] },
+      "leg": { "to": [48, 172] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [94, 122],
+      "lean": 46,
+      "arm": {
+        "to": [158, 70],
+        "mid": [146, 92]
+      },
+      "leg": { "to": [48, 172] },
+      "toe": 50
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [110, -2],
+          [186, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [166, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-12, -16]
+  }
+}

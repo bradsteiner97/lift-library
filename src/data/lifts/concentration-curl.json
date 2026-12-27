@@ -1,0 +1,56 @@
+{
+  "name": "Concentration curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Seated on a bench",
+  "steps": [
+    "Sit with your feet wide and lean forward.",
+    "Rest the back of your upper arm against the inside of your thigh.",
+    "Curl the dumbbell toward your shoulder.",
+    "Lower until your arm is straight."
+  ],
+  "cue": "Do not lean back as you lift. Only your forearm moves.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 42,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [82, 88] },
+      "arm2": { "to": [118, 126] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 42,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [82, -62] },
+      "arm2": { "to": [118, 126] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [17, 0]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Barbell hip thrust",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Quads"
+  ],
+  "setup": "Upper back on a bench",
+  "steps": [
+    "Sit on the floor with your upper back against a bench and a padded bar across your hips.",
+    "Plant your feet so your shins will be upright at the top.",
+    "Drive your hips up until your body is level from shoulders to knees.",
+    "Squeeze your glutes, then lower."
+  ],
+  "cue": "Keep your chin tucked and your ribs down at the top.",
+  "variations": [
+    "Machine",
+    "One leg",
+    "Dumbbell on your hips"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 154],
+      "lean": -56,
+      "arm": {
+        "swing": [48, 16],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "finish": {
+      "hip": [108, 128],
+      "lean": -90,
+      "arm": {
+        "swing": [14, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [144, 175] }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 18,
+        "y": 138,
+        "w": 46,
+        "h": 42
+      },
+      {
+        "type": "barbell",
+        "at": "hips",
+        "plate": 20
+      }
+    ],
+    "track": "hips",
+    "pathOffset": [32, 0]
+  }
+}

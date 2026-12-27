@@ -1,0 +1,50 @@
+{
+  "name": "Dumbbell front raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand with the dumbbells in front of your thighs.",
+    "Raise one or both arms straight in front of you to shoulder height.",
+    "Lower slowly."
+  ],
+  "cue": "If you have to lean back, the weight is too heavy.",
+  "variations": [
+    "With a weight plate",
+    "With a barbell",
+    "With a cable between your legs"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [80, 78] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [2, -4] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

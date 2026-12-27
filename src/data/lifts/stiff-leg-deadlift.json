@@ -1,0 +1,44 @@
+{
+  "name": "Stiff-leg deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "hams",
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Forearms"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Stand with your legs almost straight and the bar close to your shins.",
+    "Bend at the hips with a flat back to grip the bar.",
+    "Stand up by driving your hips forward.",
+    "Lower the bar back to the floor with straight legs."
+  ],
+  "cue": "Go lighter than your normal deadlift.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 106],
+      "lean": 94,
+      "arm": { "to": [110, 157] },
+      "leg": { "to": [94, 175] }
+    },
+    "finish": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [36, 0]
+  }
+}

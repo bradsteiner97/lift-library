@@ -1,0 +1,86 @@
+{
+  "name": "Seated leg curl",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Calves"
+  ],
+  "setup": "Seated leg curl machine",
+  "steps": [
+    "Sit with your knees lined up with the pivot and lower the thigh pad.",
+    "Start with your legs straight on the roller.",
+    "Curl your heels down and back under the seat.",
+    "Return slowly."
+  ],
+  "cue": "Lean forward slightly to feel this more in your hamstrings.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 126],
+      "lean": -6,
+      "arm": {
+        "swing": [70, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 8] },
+      "toe": -60
+    },
+    "finish": {
+      "hip": [70, 126],
+      "lean": -6,
+      "arm": {
+        "swing": [70, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 112] },
+      "toe": 20
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [58, 139],
+        "to": [96, 140]
+      },
+      {
+        "type": "pad",
+        "from": [56, 126],
+        "to": [50, 72]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [78, 144],
+          [78, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [46, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [88, 115],
+        "to": [102, 116],
+        "thick": 7
+      },
+      {
+        "type": "lever",
+        "pivot": [107, 131],
+        "to": "shin"
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-1, 8]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [15, 4]
+  }
+}

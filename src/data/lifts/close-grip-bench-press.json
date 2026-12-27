@@ -1,0 +1,70 @@
+{
+  "name": "Close-grip bench press",
+  "group": "Triceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "triceps",
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Flat bench with rack",
+  "steps": [
+    "Lie on the bench and grip the bar at shoulder width.",
+    "Lower it to the bottom of your chest with your elbows close to your sides.",
+    "Press up until your arms are straight."
+  ],
+  "cue": "Hands closer than shoulder width only strains your wrists.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [24, -92],
+        "scale": [0.9, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-86, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [58, 180],
+          [58, 66]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ]
+  }
+}

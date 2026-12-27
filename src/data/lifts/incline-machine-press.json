@@ -1,0 +1,82 @@
+{
+  "name": "Incline machine press",
+  "group": "Chest",
+  "equipment": "Machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Seated incline press machine",
+  "steps": [
+    "Set the seat so the handles start level with your upper chest.",
+    "Keep your back on the pad and push up and forward until your arms are straight.",
+    "Lower slowly until you feel a stretch in your upper chest."
+  ],
+  "cue": "Drive with your upper chest and keep your wrists straight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": -22,
+      "arm": {
+        "swing": [80, -40],
+        "scale": [0.6, 1]
+      },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": -22,
+      "arm": { "swing": [-38, -42] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [84, 148],
+          [84, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [98, 144]
+      },
+      {
+        "type": "pad",
+        "from": [66, 136],
+        "to": [43, 78]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [36, 180],
+          [50, 96]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [26, 180],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [160, 180],
+          [160, 110]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [160, 110],
+        "to": "hand"
+      }
+    ]
+  }
+}

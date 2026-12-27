@@ -1,0 +1,36 @@
+{
+  "name": "Plank",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "On your forearms",
+  "steps": [
+    "Rest on your forearms with your elbows under your shoulders.",
+    "Lift your hips so your body makes a straight line.",
+    "Squeeze your glutes and breathe.",
+    "Hold for the set time."
+  ],
+  "cue": "Stop when your hips start to sag.",
+  "variations": [
+    "Hands on the floor with straight arms",
+    "Shoulder taps",
+    "Weight plate on your back"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [96, 152],
+      "lean": 80,
+      "arm": { "swing": [88, 3] },
+      "leg": { "to": [26, 170] },
+      "toe": 80
+    },
+    "gear": []
+  }
+}

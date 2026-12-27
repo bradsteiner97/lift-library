@@ -1,0 +1,62 @@
+{
+  "name": "Standing calf raise",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "calves"
+  ],
+  "alsoWorks": [],
+  "setup": "Balls of your feet on a step",
+  "steps": [
+    "Stand with the balls of your feet on a step and your heels hanging off.",
+    "Let your heels drop until you feel a stretch.",
+    "Rise as high as you can onto your toes.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Pause at the top and the bottom. Bouncing takes the work away from the muscle.",
+  "variations": [
+    "One leg at a time",
+    "Smith machine",
+    "Barbell on your back"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 95],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [90, 168] },
+      "toe": -14
+    },
+    "finish": {
+      "hip": [92, 83],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [93, 156] },
+      "toe": 44
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 95,
+        "y": 167,
+        "w": 34,
+        "h": 13
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-24, 0]
+  }
+}

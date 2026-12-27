@@ -1,0 +1,39 @@
+{
+  "name": "Kettlebell overhead extension",
+  "group": "Triceps",
+  "equipment": "Kettlebell",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "One kettlebell",
+  "steps": [
+    "Hold a kettlebell by the sides of the handle above your head.",
+    "Bend your elbows to lower it behind your head.",
+    "Straighten your arms."
+  ],
+  "cue": "Squeeze your stomach so your lower back does not arch.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-80, 122] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-84, -92] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "kettlebell",
+        "at": "hand",
+        "angle": 90
+      }
+    ],
+    "pathOffset": [-15, 0]
+  }
+}

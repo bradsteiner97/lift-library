@@ -1,0 +1,66 @@
+{
+  "name": "Hanging leg raise",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar",
+  "steps": [
+    "Hang from the bar with straight arms and straight legs.",
+    "Lift your legs in front of you until they are at least level with the floor.",
+    "Lower them slowly without swinging."
+  ],
+  "cue": "Start with knee raises if you cannot keep your legs straight.",
+  "variations": [
+    "Toes all the way to the bar",
+    "Twist to each side"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [73.4, 101.6],
+      "lean": 2,
+      "arm": { "to": [75, 6] },
+      "arm2": { "to": [77, 6] },
+      "leg": { "swing": [92, 92] },
+      "toe": 55
+    },
+    "finish": {
+      "hip": [78, 101.4],
+      "lean": -4,
+      "arm": { "to": [75, 6] },
+      "arm2": { "to": [77, 6] },
+      "leg": { "swing": [-8, -6] },
+      "toe": -30
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [75, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [75, 1],
+          [20, 1],
+          [20, 190]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [6, 190],
+          [42, 190]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "foot",
+    "pathOffset": [8, 8]
+  }
+}

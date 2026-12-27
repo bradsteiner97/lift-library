@@ -1,0 +1,67 @@
+{
+  "name": "Y raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts",
+    "traps"
+  ],
+  "alsoWorks": [
+    "Lower traps"
+  ],
+  "setup": "Chest on an incline bench",
+  "steps": [
+    "Lie face down on a bench set to about 30 degrees with your arms hanging.",
+    "With your thumbs up, raise your arms up and out into a Y shape.",
+    "Pause at the top, then lower slowly."
+  ],
+  "cue": "Use very light weights. Even 5 pounds is hard here.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 132],
+      "lean": 58,
+      "arm": { "swing": [88, 90] },
+      "leg": { "to": [38, 172] },
+      "toe": 50
+    },
+    "finish": {
+      "hip": [78, 132],
+      "lean": 58,
+      "arm": { "swing": [-28, -32] },
+      "leg": { "to": [38, 172] },
+      "toe": 50
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [76, 147],
+        "to": [128, 114]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 136],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [118, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Hip adduction machine",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "adductors"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated inner thigh machine",
+  "steps": [
+    "Sit with the pads on the insides of your knees.",
+    "Squeeze your legs together.",
+    "Pause, then open slowly until you feel a stretch."
+  ],
+  "cue": "Move slowly in both directions.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 130],
+      "lean": 0,
+      "arm": { "swing": [70, 110] },
+      "leg": {
+        "to": [146, 170],
+        "mid": [138, 138]
+      }
+    },
+    "finish": {
+      "hip": [100, 130],
+      "lean": 0,
+      "arm": { "swing": [70, 110] },
+      "leg": {
+        "to": [116, 170],
+        "mid": [114, 138]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [100, 132],
+        "to": [100, 76],
+        "thick": 32,
+        "layer": "back"
+      },
+      {
+        "type": "pad",
+        "from": [84, 142],
+        "to": [116, 142],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 146],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [60, 180],
+          [140, 180]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": "knee",
+        "offset": [-9, 0]
+      },
+      {
+        "type": "roller",
+        "at": "knee2",
+        "offset": [9, 0]
+      }
+    ],
+    "track": "knee",
+    "pathOffset": [0, -14]
+  }
+}

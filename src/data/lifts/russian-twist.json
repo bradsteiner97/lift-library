@@ -1,0 +1,74 @@
+{
+  "name": "Russian twist",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Seated on the floor, seen from the front",
+  "steps": [
+    "Sit with your knees bent, lean back a little and lift your chest.",
+    "Hold a weight in front of you.",
+    "Turn your upper body to touch the weight beside one hip, then the other."
+  ],
+  "cue": "Turn your shoulders, not only your arms.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 150],
+      "lean": 0,
+      "torso": 0.8,
+      "arm": {
+        "to": [76, 140],
+        "mid": [102, 134]
+      },
+      "arm2": {
+        "to": [68, 140],
+        "mid": [72, 126]
+      },
+      "leg": {
+        "to": [116, 172],
+        "mid": [122, 146]
+      },
+      "leg2": {
+        "to": [84, 172],
+        "mid": [78, 146]
+      }
+    },
+    "finish": {
+      "hip": [100, 150],
+      "lean": 0,
+      "torso": 0.8,
+      "arm": {
+        "to": [132, 140],
+        "mid": [128, 126]
+      },
+      "arm2": {
+        "to": [124, 140],
+        "mid": [98, 134]
+      },
+      "leg": {
+        "to": [116, 172],
+        "mid": [122, 146]
+      },
+      "leg2": {
+        "to": [84, 172],
+        "mid": [78, 146]
+      }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 9,
+        "layer": "front"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, -22]
+  }
+}

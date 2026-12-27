@@ -1,0 +1,51 @@
+{
+  "name": "Sumo deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "adductors",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Lower back",
+    "Forearms"
+  ],
+  "setup": "Barbell on the floor, wide stance",
+  "steps": [
+    "Stand with your feet wide and your toes pointed out.",
+    "Grip the bar with straight arms inside your knees.",
+    "Lift your chest and push your knees out.",
+    "Push the floor apart and stand up tall."
+  ],
+  "cue": "Your hips and shoulders should rise at the same speed.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 128],
+      "torso": 0.5,
+      "lean": 0,
+      "arm": { "to": [112, 156] },
+      "leg": {
+        "to": [152, 174],
+        "mid": [143, 134]
+      }
+    },
+    "finish": {
+      "hip": [100, 108],
+      "lean": 0,
+      "arm": { "to": [112, 112] },
+      "leg": { "to": [146, 174] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 22
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [58, 0]
+  }
+}

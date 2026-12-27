@@ -1,0 +1,82 @@
+{
+  "name": "Smith machine incline press",
+  "group": "Chest",
+  "equipment": "Smith machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Incline bench in a Smith machine",
+  "steps": [
+    "Place the incline bench so the bar comes down to your upper chest.",
+    "Unhook the bar and lower it under control.",
+    "Press up until your arms are straight."
+  ],
+  "cue": "Check the bar path with an empty bar before you add weight.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": {
+        "swing": [70, -90],
+        "scale": [0.6, 1]
+      }
+    },
+    "finish": {
+      "hip": [112, 126],
+      "lean": -55,
+      "leg": { "to": [145, 174] },
+      "arm": { "swing": [-76, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79.3, 123.9],
+          [75.3, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [120, 142],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [65.3, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [104.5, 136.6],
+        "to": [48.8, 97.6]
+      },
+      {
+        "type": "pad",
+        "from": [113, 139],
+        "to": [134, 139]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [83, 180],
+          [83, 6]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ]
+  }
+}

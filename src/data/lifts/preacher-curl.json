@@ -1,0 +1,76 @@
+{
+  "name": "Preacher curl",
+  "group": "Biceps",
+  "equipment": "EZ bar",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Preacher bench",
+  "steps": [
+    "Sit with your armpits at the top of the pad and your upper arms flat against it.",
+    "Curl the bar up until your forearms are almost upright.",
+    "Lower slowly until your arms are nearly straight."
+  ],
+  "cue": "Do not drop fast into the bottom. That is where this lift strains the elbow.",
+  "variations": [
+    "One dumbbell",
+    "Cable"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 12
+      }
+    ],
+    "pathOffset": [17, -4]
+  }
+}

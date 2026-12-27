@@ -1,0 +1,52 @@
+{
+  "name": "Dumbbell sumo squat",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "adductors",
+    "glutes",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "One dumbbell, wide stance",
+  "steps": [
+    "Stand with your feet wide and your toes pointed out.",
+    "Hold one dumbbell with both hands between your legs.",
+    "Lower until your thighs are close to level with the floor.",
+    "Squeeze your glutes to stand up."
+  ],
+  "cue": "Push your knees out over your toes.",
+  "aka": [
+    "Plie squat"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 108],
+      "lean": 0,
+      "arm": { "to": [104, 112] },
+      "leg": { "to": [146, 174] }
+    },
+    "finish": {
+      "hip": [100, 130],
+      "lean": 0,
+      "arm": { "to": [104, 136] },
+      "leg": {
+        "to": [150, 174],
+        "mid": [139, 134]
+      }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 90
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [52, 0]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Barbell curl",
+  "group": "Biceps",
+  "equipment": "Barbell",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall and hold the bar at shoulder width with your palms facing forward.",
+    "Curl the bar up without moving your upper arms.",
+    "Squeeze at the top, then lower until your arms are straight."
+  ],
+  "cue": "If you have to swing your hips, take some weight off.",
+  "variations": [
+    "Wide or narrow grip",
+    "Seated half reps from your lap"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 18
+      }
+    ],
+    "pathOffset": [24, 0]
+  }
+}

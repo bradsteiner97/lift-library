@@ -1,0 +1,41 @@
+{
+  "name": "Band curl",
+  "group": "Biceps",
+  "equipment": "Bands",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Standing on a band",
+  "steps": [
+    "Stand on the band and hold an end in each hand with your palms up.",
+    "Curl your hands to your shoulders.",
+    "Lower slowly against the pull."
+  ],
+  "cue": "Stand with both feet on the band to make it harder.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [86, 80] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [84, -45] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "band",
+        "from": "foot",
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [14, 0]
+  }
+}

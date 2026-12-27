@@ -1,0 +1,85 @@
+{
+  "name": "Decline dumbbell press",
+  "group": "Chest",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Decline bench",
+  "steps": [
+    "Hook your legs under the pads and lie back with the dumbbells at your chest.",
+    "Press up until your arms are straight.",
+    "Lower until the dumbbells are beside your lower chest."
+  ],
+  "cue": "Have someone pass you the dumbbells, or start with light ones.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": {
+        "swing": [18, -95],
+        "scale": [0.7, 1]
+      }
+    },
+    "finish": {
+      "hip": [118, 112],
+      "lean": -108,
+      "leg": {
+        "to": [170, 121],
+        "mid": [151, 97]
+      },
+      "arm": { "swing": [-88, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [85.2, 140.5],
+          [85.2, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 128.8],
+          [121.4, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [121.4, 150],
+          [166, 130]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [127.7, 122.5],
+        "to": [57.3, 145.4]
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [-7, 6]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

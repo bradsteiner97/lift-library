@@ -1,0 +1,46 @@
+{
+  "name": "Decline push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Feet on a bench",
+  "steps": [
+    "Put your feet on a bench and your hands on the floor.",
+    "Hold your body in a straight line.",
+    "Lower your head and chest toward the floor, then push back up."
+  ],
+  "cue": "Do not let your lower back drop as you get tired.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [102, 130],
+      "lean": 90,
+      "arm": { "to": [150, 177] },
+      "leg": { "to": [29, 130] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [102, 142],
+      "lean": 103,
+      "arm": { "to": [150, 177] },
+      "leg": { "to": [29, 130] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 8,
+        "y": 140,
+        "w": 38,
+        "h": 40
+      }
+    ],
+    "track": "shoulder"
+  }
+}

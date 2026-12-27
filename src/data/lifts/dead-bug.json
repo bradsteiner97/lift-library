@@ -1,0 +1,42 @@
+{
+  "name": "Dead bug",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your arms straight up and your knees bent over your hips.",
+    "Press your lower back into the floor.",
+    "Slowly lower one arm behind you and straighten the opposite leg.",
+    "Return and switch sides."
+  ],
+  "cue": "Only go as low as you can while your back stays flat on the floor.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [112, 169],
+      "lean": -90,
+      "arm": { "swing": [-90, -90] },
+      "arm2": { "swing": [-90, -90] },
+      "leg": { "swing": [-88, 2] },
+      "leg2": { "swing": [-88, 2] }
+    },
+    "finish": {
+      "hip": [112, 169],
+      "lean": -90,
+      "arm": { "swing": [-166, -168] },
+      "arm2": { "swing": [-90, -90] },
+      "leg": { "swing": [-88, 2] },
+      "leg2": { "swing": [-10, -8] },
+      "toe2": -60
+    },
+    "gear": [],
+    "track": "hand",
+    "pathOffset": [-10, -10]
+  }
+}

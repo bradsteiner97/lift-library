@@ -1,0 +1,65 @@
+{
+  "name": "Pull-up",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders",
+    "Forearms"
+  ],
+  "setup": "Pull-up bar, seen from behind",
+  "steps": [
+    "Hang from the bar with your palms facing away and your hands wider than your shoulders.",
+    "Pull your shoulder blades down, then drive your elbows toward your ribs.",
+    "Bring your chin over the bar.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Start every rep from a full hang and do not swing.",
+  "variations": [
+    "Band or machine assistance, which is easier",
+    "Weight on a belt",
+    "Slow lowering only"
+  ],
+  "drawing": {
+    "view": "rear",
+    "start": {
+      "hip": [100, 95],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "finish": {
+      "hip": [100, 72],
+      "lean": 0,
+      "arm": { "to": [133, 5] },
+      "leg": { "swing": [86, 112] }
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "from": [20, 3],
+        "to": [180, 3]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [20, 190],
+          [20, 0]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [180, 190],
+          [180, 0]
+        ]
+      }
+    ],
+    "floor": 190,
+    "track": "hip",
+    "pathOffset": [54, -6]
+  }
+}

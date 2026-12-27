@@ -1,0 +1,61 @@
+{
+  "name": "Smith machine split squat",
+  "group": "Legs",
+  "equipment": "Smith machine",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Set the bar on your upper back and take a staggered stance.",
+    "Lower straight down until your back knee is just above the floor.",
+    "Push through your front foot to rise."
+  ],
+  "cue": "The fixed bar takes care of balance, so focus on depth.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 110],
+      "lean": 2,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [112, 175] },
+      "leg2": { "to": [52, 168] },
+      "toe2": 55
+    },
+    "finish": {
+      "hip": [86, 134],
+      "lean": 2,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      },
+      "leg": { "to": [112, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [79, 180],
+          [79, 6]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "back",
+        "plate": 18
+      }
+    ],
+    "track": "back",
+    "pathOffset": [-28, 0]
+  }
+}

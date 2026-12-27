@@ -1,0 +1,64 @@
+{
+  "name": "Inverted row",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders",
+    "Abs"
+  ],
+  "setup": "Bar in a rack at waist height",
+  "steps": [
+    "Set a bar at about waist height and hang under it with straight arms.",
+    "Keep your body in a straight line from head to heels.",
+    "Pull your chest to the bar.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Bend your knees to make it easier or raise your feet to make it harder.",
+  "aka": [
+    "Bodyweight row"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [105, 146],
+      "lean": -66,
+      "arm": { "to": [62, 78] },
+      "leg": { "to": [176, 172] },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [112, 134],
+      "lean": -58,
+      "arm": { "to": [62, 78] },
+      "leg": { "to": [176, 172] },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "bar",
+        "at": [62, 76]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [50, 20]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 76],
+          [60, 76]
+        ],
+        "thin": true
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [-24, 0]
+  }
+}

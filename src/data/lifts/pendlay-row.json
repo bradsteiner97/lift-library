@@ -1,0 +1,46 @@
+{
+  "name": "Pendlay row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders",
+    "Lower back"
+  ],
+  "setup": "Barbell on the floor",
+  "steps": [
+    "Bend over until your back is level with the floor and grip the bar.",
+    "Pull the bar quickly to your lower chest.",
+    "Lower it all the way to the floor and let it stop.",
+    "Reset your back and repeat."
+  ],
+  "cue": "Your back stays level the whole time. Only the bar moves.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [60, 112],
+      "lean": 84,
+      "arm": { "to": [106, 158] },
+      "leg": { "to": [84, 175] }
+    },
+    "finish": {
+      "hip": [60, 112],
+      "lean": 84,
+      "arm": {
+        "swing": [186, 90],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [84, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

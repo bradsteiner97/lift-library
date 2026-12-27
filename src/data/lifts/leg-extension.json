@@ -1,0 +1,77 @@
+{
+  "name": "Leg extension",
+  "group": "Legs",
+  "equipment": "Machine",
+  "muscles": [
+    "quads"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated leg extension machine",
+  "steps": [
+    "Set the back pad so your knees line up with the pivot of the machine.",
+    "Place the roller just above your feet.",
+    "Straighten your legs until they are level.",
+    "Lower slowly."
+  ],
+  "cue": "Pause for a second at the top instead of kicking the weight up.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [74, 126],
+      "lean": -8,
+      "arm": {
+        "swing": [96, 60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 98] }
+    },
+    "finish": {
+      "hip": [74, 126],
+      "lean": -8,
+      "arm": {
+        "swing": [96, 60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [4, 6] },
+      "toe": -50
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [62, 139],
+        "to": [102, 140]
+      },
+      {
+        "type": "pad",
+        "from": [60, 126],
+        "to": [52, 72]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [82, 144],
+          [82, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [50, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [111, 132],
+        "to": "shin"
+      },
+      {
+        "type": "roller",
+        "at": "shin",
+        "offset": [5, -5]
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [15, 6]
+  }
+}

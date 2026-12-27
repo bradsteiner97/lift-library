@@ -1,0 +1,40 @@
+{
+  "name": "Plate front raise",
+  "group": "Shoulders",
+  "equipment": "Other",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper chest"
+  ],
+  "setup": "One weight plate",
+  "steps": [
+    "Hold a plate at the sides in front of your thighs.",
+    "Raise it straight in front of you to eye level.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your ribs down and your knees soft.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [78, 72] },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-4, -14] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "plate",
+        "at": "hand",
+        "r": 15
+      }
+    ]
+  }
+}

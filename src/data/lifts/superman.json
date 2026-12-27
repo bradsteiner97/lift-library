@@ -1,0 +1,39 @@
+{
+  "name": "Superman",
+  "group": "Back",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "lower-back"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back"
+  ],
+  "setup": "Lying face down on the floor",
+  "steps": [
+    "Lie face down with your arms stretched out in front.",
+    "Lift your chest, arms and legs off the floor together.",
+    "Hold for two seconds, then lower."
+  ],
+  "cue": "Look at the floor so your neck stays relaxed.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 170],
+      "lean": 91,
+      "arm": { "swing": [-2, 2] },
+      "leg": { "swing": [179, 179] },
+      "toe": 170
+    },
+    "finish": {
+      "hip": [90, 170],
+      "lean": 80,
+      "bend": -14,
+      "arm": { "swing": [-26, -24] },
+      "leg": { "swing": [190, 192] },
+      "toe": 180
+    },
+    "gear": [],
+    "pathOffset": [-14, -14]
+  }
+}

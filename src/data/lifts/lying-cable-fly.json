@@ -1,0 +1,82 @@
+{
+  "name": "Lying cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders"
+  ],
+  "setup": "Flat bench between two low pulleys, seen from behind your head",
+  "steps": [
+    "Lie on a bench set halfway between two low pulleys, holding a handle in each hand.",
+    "Start with your arms open and your elbows slightly bent.",
+    "Bring your hands together above your chest.",
+    "Open your arms slowly."
+  ],
+  "cue": "Move only at the shoulder. Do not turn it into a press.",
+  "drawing": {
+    "view": "end",
+    "start": {
+      "hip": [100, 164],
+      "lean": 0,
+      "leg": { "to": [130, 175] },
+      "arm": { "swing": [4, -14] }
+    },
+    "finish": {
+      "hip": [100, 164],
+      "lean": 0,
+      "leg": { "to": [130, 175] },
+      "arm": { "swing": [-78, -104] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [100, 138],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [84, 180],
+          [116, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [84, 134],
+        "to": [116, 134],
+        "thick": 9
+      },
+      {
+        "type": "frame",
+        "points": [
+          [190, 180],
+          [190, 30]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [10, 180],
+          [10, 30]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [186, 160],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [14, 160],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ]
+  }
+}

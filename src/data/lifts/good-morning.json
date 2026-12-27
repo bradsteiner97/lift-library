@@ -1,0 +1,49 @@
+{
+  "name": "Good morning",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "lower-back",
+    "hams"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Barbell on your upper back",
+  "steps": [
+    "Set the bar on your upper back as you would for a squat.",
+    "With soft knees, push your hips back and lower your chest.",
+    "Stop when you feel a stretch in the backs of your legs.",
+    "Drive your hips forward to stand up."
+  ],
+  "cue": "Start with an empty bar. This is much harder on the lower back than it looks.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 4,
+      "arm": {
+        "swing": [100, -105],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [96, 175] }
+    },
+    "finish": {
+      "hip": [70, 110],
+      "lean": 70,
+      "arm": {
+        "swing": [165, -40],
+        "scale": [0.9, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [22, -20]
+  }
+}

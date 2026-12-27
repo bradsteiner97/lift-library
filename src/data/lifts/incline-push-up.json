@@ -1,0 +1,46 @@
+{
+  "name": "Incline push-up",
+  "group": "Chest",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Hands on a bench",
+  "steps": [
+    "Put your hands on the edge of a bench and walk your feet back.",
+    "Keep your body straight and lower your chest to the bench.",
+    "Push back up until your arms are straight."
+  ],
+  "cue": "The higher the surface, the easier it gets. This is a good place to start.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 129],
+      "lean": 48,
+      "arm": { "to": [134, 146] },
+      "leg": { "to": [36, 172] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [90, 141],
+      "lean": 61,
+      "arm": { "to": [134, 146] },
+      "leg": { "to": [36, 172] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 122,
+        "y": 150,
+        "w": 46,
+        "h": 30
+      }
+    ],
+    "track": "shoulder"
+  }
+}

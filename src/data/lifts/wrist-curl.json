@@ -1,0 +1,59 @@
+{
+  "name": "Wrist curl",
+  "group": "Biceps",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "forearms"
+  ],
+  "alsoWorks": [],
+  "setup": "Seated, forearms on your thighs",
+  "steps": [
+    "Sit and rest your forearms on your thighs with your palms up and your wrists past your knees.",
+    "Let the weight pull your hands down.",
+    "Curl your wrists up as far as you can."
+  ],
+  "cue": "Move only your wrists. Your forearms stay on your legs.",
+  "variations": [
+    "Palms down, which works the top of the forearm"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 30] }
+    },
+    "finish": {
+      "hip": [76, 131],
+      "lean": 30,
+      "leg": { "to": [112, 174] },
+      "arm": { "swing": [76, 4] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [92, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [72, 148],
+          [72, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "pathOffset": [15, 2]
+  }
+}

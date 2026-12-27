@@ -1,0 +1,45 @@
+{
+  "name": "Medicine ball slam",
+  "group": "Abs",
+  "equipment": "Other",
+  "muscles": [
+    "abs",
+    "back"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "Slam ball that does not bounce",
+  "steps": [
+    "Stand with your feet shoulder width apart and lift the ball overhead.",
+    "Brace and throw it down hard in front of your feet.",
+    "Squat to pick it up and repeat."
+  ],
+  "cue": "Use a ball made for slamming. A bouncy one can come back at your face.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 101],
+      "lean": -4,
+      "arm": { "swing": [-84, -96] },
+      "leg": { "to": [90, 175] }
+    },
+    "finish": {
+      "hip": [68, 120],
+      "lean": 58,
+      "arm": { "swing": [66, 70] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "ball",
+        "at": "hand",
+        "r": 12,
+        "layer": "front"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [16, -6]
+  }
+}

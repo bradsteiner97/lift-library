@@ -1,0 +1,56 @@
+{
+  "name": "Nordic hamstring curl",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "hams"
+  ],
+  "alsoWorks": [
+    "Glutes"
+  ],
+  "setup": "Ankles held down",
+  "steps": [
+    "Kneel on a pad with your ankles held down.",
+    "Keep your body straight from knees to head and lower yourself forward as slowly as you can.",
+    "Catch yourself with your hands.",
+    "Push off the floor to come back up."
+  ],
+  "cue": "This is very hard. Slow lowering alone is a full workout at first.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 136],
+      "lean": 0,
+      "arm": { "swing": [60, -50] },
+      "leg": {
+        "to": [42, 172],
+        "mid": [78, 173]
+      },
+      "toe": 90
+    },
+    "finish": {
+      "hip": [110, 155],
+      "lean": 60,
+      "arm": { "swing": [56, -20] },
+      "leg": {
+        "to": [42, 172],
+        "mid": [78, 173]
+      },
+      "toe": 90
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [62, 181],
+        "to": [92, 181],
+        "thick": 5
+      },
+      {
+        "type": "roller",
+        "at": [46, 163]
+      }
+    ],
+    "track": "shoulder",
+    "pathOffset": [10, -16]
+  }
+}

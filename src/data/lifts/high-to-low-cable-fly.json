@@ -1,0 +1,69 @@
+{
+  "name": "High-to-low cable fly",
+  "group": "Chest",
+  "equipment": "Cable",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Front shoulders",
+    "Triceps"
+  ],
+  "setup": "Two high pulleys",
+  "steps": [
+    "Set both pulleys above your head and stand between them with one foot forward.",
+    "Start with your arms open and your elbows slightly bent.",
+    "Pull your hands down and together in front of your hips.",
+    "Let your arms open slowly."
+  ],
+  "cue": "Lean forward a little from the hips and keep that angle.",
+  "aka": [
+    "Cable crossover"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-12, -32] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [76, 104],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [192, 180],
+          [192, 6]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [8, 180],
+          [8, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [186, 16],
+        "to": "hand",
+        "end": "handle"
+      },
+      {
+        "type": "cable",
+        "from": [14, 16],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Cable hip abduction",
+  "group": "Legs",
+  "equipment": "Cable",
+  "muscles": [
+    "abductors"
+  ],
+  "alsoWorks": [],
+  "setup": "Low pulley, ankle cuff",
+  "steps": [
+    "Stand sideways to a low pulley with the cuff on your far ankle.",
+    "Hold the post for balance.",
+    "Lift your leg out to the side.",
+    "Lower slowly."
+  ],
+  "cue": "Keep your body upright. Only your leg moves.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [80, 120],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [114, 174] },
+      "arm2": { "swing": [150, 170] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [80, 120],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "swing": [50, 52] },
+      "arm2": { "swing": [150, 170] },
+      "leg2": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [22, 170],
+        "to": "foot",
+        "end": "cuff"
+      }
+    ],
+    "track": "foot",
+    "pathOffset": [8, 12],
+    "oneSide": true
+  }
+}

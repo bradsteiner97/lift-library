@@ -1,0 +1,67 @@
+{
+  "name": "Cable woodchop",
+  "group": "Abs",
+  "equipment": "Cable",
+  "muscles": [
+    "obliques"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "setup": "High pulley to your side, seen from the front",
+  "steps": [
+    "Stand sideways to a high pulley and hold the handle with both hands.",
+    "Pull the handle down and across your body to the opposite hip.",
+    "Let your hips and back foot turn with you.",
+    "Return slowly."
+  ],
+  "cue": "Turn your whole upper body. Keep your arms long.",
+  "variations": [
+    "Low to high",
+    "Level across",
+    "With a band or medicine ball"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "to": [72, 40],
+        "mid": [96, 48]
+      },
+      "leg": { "to": [122, 174] },
+      "arm2": { "to": [68, 42] },
+      "leg2": { "to": [78, 174] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 3,
+      "arm": { "to": [125, 94] },
+      "leg": { "to": [122, 174] },
+      "arm2": {
+        "to": [120, 95],
+        "mid": [103, 76]
+      },
+      "leg2": { "to": [78, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [14, 180],
+          [14, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [22, 14],
+        "to": "hand2",
+        "end": "handle"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [14, -14]
+  }
+}

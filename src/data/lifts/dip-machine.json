@@ -1,0 +1,79 @@
+{
+  "name": "Dip machine",
+  "group": "Triceps",
+  "equipment": "Machine",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [
+    "Chest"
+  ],
+  "setup": "Seated dip machine",
+  "steps": [
+    "Sit with your back on the pad and hold the handles beside you.",
+    "Push down until your arms are straight.",
+    "Let the handles rise slowly until your elbows are at 90 degrees."
+  ],
+  "cue": "Lean forward very slightly and keep your shoulders down.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [78, 131],
+      "lean": 4,
+      "arm": { "swing": [148, 8] },
+      "leg": { "to": [112, 174] }
+    },
+    "finish": {
+      "hip": [78, 131],
+      "lean": 4,
+      "arm": { "swing": [92, 72] },
+      "leg": { "to": [112, 174] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [66, 144],
+        "to": [96, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 148],
+          [80, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [60, 132],
+        "to": [62, 80]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [52, 180],
+          [52, 70]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [40, 180],
+          [160, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [150, 180],
+          [150, 112]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [150, 112],
+        "to": "hand"
+      }
+    ],
+    "pathOffset": [17, 0]
+  }
+}

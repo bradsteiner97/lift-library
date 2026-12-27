@@ -1,0 +1,52 @@
+{
+  "name": "Barbell bent-over row",
+  "group": "Back",
+  "equipment": "Barbell",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders",
+    "Lower back"
+  ],
+  "setup": "Barbell from the floor or rack",
+  "steps": [
+    "Hold the bar with your hands just outside your knees.",
+    "Push your hips back until your torso is close to level with the floor.",
+    "Pull the bar to your lower ribs.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "If you have to stand up to finish the rep, the bar is too heavy.",
+  "variations": [
+    "Palms facing forward"
+  ],
+  "aka": [
+    "Bent-over row"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "swing": [98, 96] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": {
+        "swing": [192, 86],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

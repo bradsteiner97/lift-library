@@ -1,0 +1,42 @@
+{
+  "name": "Glute bridge",
+  "group": "Legs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your knees bent and your feet flat.",
+    "Push through your heels and lift your hips until your body is straight from knees to shoulders.",
+    "Squeeze for a second, then lower."
+  ],
+  "cue": "Do not arch your lower back to get higher.",
+  "variations": [
+    "One leg at a time",
+    "Band around your knees",
+    "Dumbbell on your hips"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 168],
+      "lean": -90,
+      "arm": { "swing": [6, 4] },
+      "leg": { "to": [136, 175] }
+    },
+    "finish": {
+      "hip": [99, 146],
+      "lean": -118,
+      "look": 26,
+      "arm": { "swing": [12, 2] },
+      "leg": { "to": [136, 175] }
+    },
+    "gear": [],
+    "track": "hip",
+    "pathOffset": [0, -24]
+  }
+}

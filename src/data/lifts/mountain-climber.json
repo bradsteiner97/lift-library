@@ -1,0 +1,43 @@
+{
+  "name": "Mountain climber",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders",
+    "Hip flexors"
+  ],
+  "setup": "Push-up position",
+  "steps": [
+    "Start in a push-up position with straight arms.",
+    "Drive one knee toward your chest.",
+    "Switch legs quickly and keep your hips low."
+  ],
+  "cue": "Keep your shoulders over your hands.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [94, 140],
+      "lean": 70,
+      "arm": { "to": [139, 175] },
+      "leg": { "to": [26, 170] },
+      "toe": 80,
+      "leg2": { "to": [30, 169] },
+      "toe2": 80
+    },
+    "finish": {
+      "hip": [94, 140],
+      "lean": 70,
+      "arm": { "to": [139, 175] },
+      "leg": { "to": [106, 166] },
+      "toe": 70,
+      "leg2": { "to": [30, 169] },
+      "toe2": 80
+    },
+    "gear": [],
+    "track": "knee",
+    "pathOffset": [2, 2]
+  }
+}

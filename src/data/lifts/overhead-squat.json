@@ -1,0 +1,52 @@
+{
+  "name": "Overhead squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Glutes",
+    "Upper back",
+    "Abs"
+  ],
+  "setup": "Barbell held overhead",
+  "steps": [
+    "Hold the bar overhead with a wide grip and straight arms.",
+    "Push up into the bar as you sit down.",
+    "Keep the bar over the middle of your feet.",
+    "Stand back up."
+  ],
+  "cue": "Learn this with a broomstick before you load the bar.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [98, 102],
+      "lean": 2,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [-90, -90],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "finish": {
+      "hip": [70, 142],
+      "lean": 32,
+      "leg": { "to": [98, 175] },
+      "arm": {
+        "swing": [-90, -90],
+        "scale": [0.8, 0.8]
+      }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 14
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

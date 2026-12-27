@@ -1,0 +1,51 @@
+{
+  "name": "Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Forearms"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Stand tall with the bar against your thighs and a soft bend in your knees.",
+    "Push your hips straight back and slide the bar down your legs.",
+    "Stop when you feel a strong stretch, usually just below the knees.",
+    "Drive your hips forward to stand up."
+  ],
+  "cue": "The bar stays touching your legs. Bend at the hips, not the back.",
+  "aka": [
+    "RDL"
+  ],
+  "variations": [
+    "Standing on a low block",
+    "Snatch grip"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "swing": [100, 97] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [32, 0]
+  }
+}

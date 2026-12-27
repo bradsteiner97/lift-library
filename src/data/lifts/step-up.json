@@ -1,0 +1,60 @@
+{
+  "name": "Step-up",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "Box or bench at knee height",
+  "steps": [
+    "Stand facing the box with one whole foot on top.",
+    "Push through that foot until you are standing on the box.",
+    "Lower yourself slowly with the same leg."
+  ],
+  "cue": "Do not push off the floor with your back foot.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [84, 104],
+      "lean": 10,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [118, 148] },
+      "leg2": { "to": [76, 174] }
+    },
+    "finish": {
+      "hip": [116, 76],
+      "lean": 0,
+      "arm": { "swing": [90, 90] },
+      "leg": { "to": [118, 149] },
+      "leg2": { "to": [108, 146] },
+      "toe2": 20
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 96,
+        "y": 154,
+        "w": 60,
+        "h": 26
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-32, 0]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Suspension push-up",
+  "group": "Chest",
+  "equipment": "Suspension straps",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Abs"
+  ],
+  "setup": "Straps or rings near the floor",
+  "steps": [
+    "Hold the handles and lean forward with straight arms and your body in a line.",
+    "Lower your chest between the handles.",
+    "Press back up and bring your hands slightly together."
+  ],
+  "cue": "Keep the straps off your arms by turning your hands out a little.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [90, 134],
+      "lean": 58,
+      "arm": { "to": [136, 152] },
+      "leg": { "to": [30, 172] },
+      "toe": 80
+    },
+    "finish": {
+      "hip": [92, 149],
+      "lean": 71,
+      "arm": { "to": [136, 152] },
+      "leg": { "to": [30, 172] },
+      "toe": 80
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [96, -2],
+          [176, -2]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [140, 2],
+        "to": "hand",
+        "end": "ring"
+      }
+    ],
+    "track": "shoulder"
+  }
+}

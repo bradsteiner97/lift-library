@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { EQUIPMENT, GROUPS } from '../data/schema.ts';
+
+const lifts = (await getCollection('lifts')).sort((a, b) =>
+  GROUPS.indexOf(a.data.group) - GROUPS.indexOf(b.data.group) || EQUIPMENT.indexOf(a.data.equipment) - EQUIPMENT.indexOf(b.data.equipment) || a.data.name.localeCompare(b.data.name));
+const words = (d: (typeof lifts)[number]['data']) =>
+  [d.name, ...(d.aka ?? []), d.group, d.equipment, d.setup, ...d.alsoWorks, ...(d.variations ?? [])].join(' ').toLowerCase();
+---
+<Base title="Lift Library" description={`How to do ${lifts.length} gym lifts, with a drawing of each one. Filter by muscle group and equipment.`}>
+  <header>
+    <div class="in">
+      <h1>Lift Library</h1>
+      <div class="find">
+        <input id="q" type="search" placeholder="Search lifts" aria-label="Search lifts" autocomplete="off" />
+        <select id="eq" aria-label="Equipment">
+          <option value="">All equipment</option>
+          {EQUIPMENT.map((e) => <option>{e}</option>)}
+        </select>
+      </div>
+      <div class="chips" role="group" aria-label="Muscle group">
+        <button data-group="" aria-pressed="true">All</button>
+        {GROUPS.map((g) => <button data-group={g} aria-pressed="false">{g}</button>)}
+      </div>
+    </div>
+  </header>
+  <main class="in">
+    <p class="count" id="count" aria-live="polite">{lifts.length} lifts</p>
+    <ul class="grid">
+      {lifts.map((l, i) => <li data-group={l.data.group} data-eq={l.data.equipment} data-words={words(l.data)}><Card lift={l} eager={i < 6} /></li>)}
+    </ul>
+  </main>
+</Base>
+<script src="../scripts/filter.ts"></script>

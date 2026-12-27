@@ -1,0 +1,37 @@
+{
+  "name": "Reverse crunch",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor or a bench",
+  "steps": [
+    "Lie on your back with your knees bent over your hips and your arms at your sides.",
+    "Curl your hips off the floor and bring your knees toward your chest.",
+    "Lower slowly without swinging your legs."
+  ],
+  "cue": "Think of rolling your tailbone up, not kicking your feet.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": { "swing": [8, 4] },
+      "leg": { "swing": [-88, 2] }
+    },
+    "finish": {
+      "hip": [96, 158],
+      "lean": -108,
+      "look": 14,
+      "arm": { "swing": [12, 2] },
+      "leg": { "swing": [-132, -40] }
+    },
+    "gear": [],
+    "track": "knee",
+    "pathOffset": [2, -16]
+  }
+}

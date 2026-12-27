@@ -1,0 +1,73 @@
+{
+  "name": "Machine preacher curl",
+  "group": "Biceps",
+  "equipment": "Machine",
+  "muscles": [
+    "biceps"
+  ],
+  "alsoWorks": [
+    "Forearms"
+  ],
+  "setup": "Preacher curl machine",
+  "steps": [
+    "Set the seat so your upper arms rest flat on the pad.",
+    "Grip the handles and curl them up.",
+    "Lower slowly until your arms are nearly straight."
+  ],
+  "cue": "Line your elbows up with the pivot of the machine.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, 42] }
+    },
+    "finish": {
+      "hip": [70, 131],
+      "lean": 22,
+      "leg": { "to": [100, 174] },
+      "arm": { "swing": [48, -68] }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [56, 144],
+        "to": [84, 144]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [96, 96],
+        "to": [118, 124]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [110, 120],
+          [110, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [56, 180],
+          [130, 180]
+        ]
+      },
+      {
+        "type": "lever",
+        "pivot": [106, 110],
+        "to": "hand",
+        "layer": "front"
+      }
+    ],
+    "pathOffset": [15, -4]
+  }
+}

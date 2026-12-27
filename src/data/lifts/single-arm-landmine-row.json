@@ -1,0 +1,50 @@
+{
+  "name": "Single-arm landmine row",
+  "group": "Back",
+  "equipment": "Landmine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Abs"
+  ],
+  "setup": "Barbell in a landmine base",
+  "steps": [
+    "Stand beside the loaded end of the bar with your feet staggered.",
+    "Hinge forward and hold the end of the bar in one hand.",
+    "Pull your elbow up and back.",
+    "Lower until your arm is straight."
+  ],
+  "cue": "Rest your free arm on your front thigh for support.",
+  "aka": [
+    "Meadows row"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [88, 110],
+      "lean": 62,
+      "arm": { "to": [124, 136] },
+      "arm2": { "to": [118, 120] },
+      "leg": { "to": [78, 175] },
+      "leg2": { "to": [116, 174] }
+    },
+    "finish": {
+      "hip": [88, 110],
+      "lean": 58,
+      "arm": { "to": [112, 112] },
+      "arm2": { "to": [116, 118] },
+      "leg": { "to": [78, 175] },
+      "leg2": { "to": [116, 174] }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [12, 176],
+        "plates": 13
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

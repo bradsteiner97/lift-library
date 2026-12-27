@@ -1,0 +1,83 @@
+{
+  "name": "Seated cable row",
+  "group": "Back",
+  "equipment": "Cable",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Rear shoulders"
+  ],
+  "setup": "Low row station, V handle",
+  "steps": [
+    "Sit with your feet on the plates and a slight bend in your knees.",
+    "Start with your arms straight and your chest up.",
+    "Pull the handle to your stomach and squeeze your shoulder blades together.",
+    "Return until your arms are straight."
+  ],
+  "cue": "Keep your torso nearly still. The movement comes from your arms and shoulder blades.",
+  "variations": [
+    "Wide bar",
+    "One arm at a time"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [70, 141],
+      "lean": 6,
+      "arm": { "swing": [18, 12] },
+      "leg": { "to": [132, 156] },
+      "toe": -70
+    },
+    "finish": {
+      "hip": [70, 141],
+      "lean": -6,
+      "arm": {
+        "swing": [142, 8],
+        "scale": [0.9, 1]
+      },
+      "leg": { "to": [132, 156] },
+      "toe": -70
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [178, 180],
+          [178, 6]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 178
+      },
+      {
+        "type": "pad",
+        "from": [52, 154],
+        "to": [86, 154]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [68, 158],
+          [68, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [134, 180],
+          [142, 132]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [166, 118],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [0, -14]
+  }
+}

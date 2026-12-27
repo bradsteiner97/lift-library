@@ -1,0 +1,69 @@
+{
+  "name": "Smith machine shoulder press",
+  "group": "Shoulders",
+  "equipment": "Smith machine",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Upright bench in a Smith machine",
+  "steps": [
+    "Place the bench so the bar passes just in front of your face.",
+    "Unhook the bar and lower it to chin height.",
+    "Press up until your arms are straight."
+  ],
+  "cue": "Set the safety stops before you begin.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [80, 131],
+      "lean": -10,
+      "arm": {
+        "swing": [48, -90],
+        "scale": [0.7, 1]
+      },
+      "leg": { "to": [114, 174] }
+    },
+    "finish": {
+      "hip": [80, 131],
+      "lean": -10,
+      "arm": { "swing": [-61, -90] },
+      "leg": { "to": [114, 174] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [85, 180],
+          [85, 0]
+        ],
+        "thin": true
+      },
+      {
+        "type": "pad",
+        "from": [72, 144],
+        "to": [98, 144]
+      },
+      {
+        "type": "pad",
+        "from": [66, 132],
+        "to": [56, 72]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [70, 148],
+          [70, 180]
+        ]
+      },
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 20
+      }
+    ],
+    "pathOffset": [28, 0]
+  }
+}

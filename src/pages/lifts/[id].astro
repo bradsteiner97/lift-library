@@ -1,0 +1,62 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { frame, motionFigure } from '../../figure/render.ts';
+import { FIGURE_CSS } from '../../figure/style.ts';
+
+export async function getStaticPaths() {
+  const all = await getCollection('lifts');
+  return all.map((lift) => {
+    const same = all.filter((l) => l.id !== lift.id && l.data.group === lift.data.group);
+    const shares = (l: CollectionEntry<'lifts'>) => l.data.muscles.filter((m) => lift.data.muscles.includes(m)).length + (l.data.equipment === lift.data.equipment ? 0.5 : 0);
+    return { params: { id: lift.id }, props: { lift, more: same.sort((a, b) => shares(b) - shares(a) || a.id.localeCompare(b.id)).slice(0, 4) } };
+  });
+}
+interface Props { lift: CollectionEntry<'lifts'>; more: CollectionEntry<'lifts'>[] }
+const { lift: { data: d }, more } = Astro.props;
+const moves = Boolean(d.drawing.finish);
+---
+<Base title={`${d.name} | Lift Library`} description={`How to do the ${d.name.toLowerCase()}: ${d.steps[0]}`}>
+  <style is:global is:inline set:html={FIGURE_CSS}></style>
+  <header class="slim"><div class="in"><p><a href="/">Lift Library</a></p></div></header>
+  <main class="in">
+    <a class="back" id="back" href={`/?group=${d.group}`}>All {d.group.toLowerCase()} lifts</a>
+    <div class="lift">
+      <div>
+        <div class="tile" id="stage" set:html={motionFigure(d)} />
+        {moves && (
+          <div class="play">
+            <button id="play">Play rep</button>
+            <input id="scrub" type="range" min="0" max="100" value="100" aria-label="Move through the rep" />
+          </div>
+          <div class="pair">
+            <figure><div class="tile" set:html={frame(d, 0)} />Start</figure>
+            <figure><div class="tile" set:html={frame(d, 1)} />Finish</figure>
+          </div>
+        )}
+      </div>
+      <div>
+        <h1>{d.name}</h1>
+        <dl>
+          <dt>Works</dt><dd>{d.group}</dd>
+          {d.alsoWorks.length > 0 && <Fragment><dt>Also works</dt><dd>{d.alsoWorks.join(', ')}</dd></Fragment>}
+          <dt>Equipment</dt><dd>{d.equipment}</dd>
+          <dt>Setup</dt><dd>{d.setup}</dd>
+          {d.aka && <Fragment><dt>Also called</dt><dd>{d.aka.join(', ')}</dd></Fragment>}
+        </dl>
+        <h2>How to do it</h2>
+        <ol>{d.steps.map((s) => <li>{s}</li>)}</ol>
+        <h2>Watch for</h2>
+        <p style="margin:0">{d.cue}</p>
+        {d.variations && <Fragment><h2>Variations</h2><ul class="plain">{d.variations.map((v) => <li>{v}</li>)}</ul></Fragment>}
+      </div>
+    </div>
+    <section class="more">
+      <h2>More {d.group.toLowerCase()} lifts</h2>
+      <ul class="grid">{more.map((l) => <li><Card lift={l} /></li>)}</ul>
+    </section>
+  </main>
+  <script type="application/json" id="lift" set:html={JSON.stringify({ name: d.name, muscles: d.muscles, drawing: d.drawing }).replace(/</g, '\\u003c')} />
+</Base>
+<script src="../../scripts/player.ts"></script>

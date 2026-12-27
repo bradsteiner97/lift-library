@@ -1,0 +1,49 @@
+{
+  "name": "Smith machine row",
+  "group": "Back",
+  "equipment": "Smith machine",
+  "muscles": [
+    "back"
+  ],
+  "alsoWorks": [
+    "Biceps",
+    "Lower back"
+  ],
+  "setup": "Smith machine",
+  "steps": [
+    "Stand close to the bar and push your hips back until your torso is nearly level.",
+    "Pull the bar to your lower ribs.",
+    "Lower until your arms are straight."
+  ],
+  "cue": "Stand so the bar travels straight into your lower ribs.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "to": [102, 142] },
+      "leg": { "to": [88, 175] }
+    },
+    "finish": {
+      "hip": [66, 112],
+      "lean": 66,
+      "arm": { "to": [102, 114] },
+      "leg": { "to": [88, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [102, 180],
+          [102, 8]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ],
+    "pathOffset": [34, 0]
+  }
+}

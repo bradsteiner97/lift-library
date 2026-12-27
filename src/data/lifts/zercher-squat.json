@@ -1,0 +1,45 @@
+{
+  "name": "Zercher squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Upper back",
+    "Abs",
+    "Biceps"
+  ],
+  "setup": "Bar in the crooks of your elbows",
+  "steps": [
+    "Hold the bar in the bends of your elbows with your hands together at your chest.",
+    "Sit down between your knees and keep your chest tall.",
+    "Stand back up."
+  ],
+  "cue": "Wrap the bar in a towel or pad to protect your arms.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 3,
+      "arm": { "swing": [72, -62] }
+    },
+    "finish": {
+      "hip": [70, 142],
+      "lean": 30,
+      "leg": { "to": [98, 175] },
+      "arm": { "swing": [74, -50] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "elbow",
+        "plate": 20
+      }
+    ],
+    "track": "elbow",
+    "pathOffset": [30, 0]
+  }
+}

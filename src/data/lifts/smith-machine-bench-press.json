@@ -1,0 +1,71 @@
+{
+  "name": "Smith machine bench press",
+  "group": "Chest",
+  "equipment": "Smith machine",
+  "muscles": [
+    "chest"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Front shoulders"
+  ],
+  "setup": "Flat bench in a Smith machine",
+  "steps": [
+    "Place the bench so the bar comes down to the middle of your chest.",
+    "Twist the bar to unhook it.",
+    "Lower it to your chest, then press up until your arms are straight.",
+    "Twist the bar back to rack it."
+  ],
+  "cue": "Set the safety stops just below chest height before you start.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": {
+        "swing": [72, -90],
+        "scale": [0.6, 1]
+      }
+    },
+    "finish": {
+      "hip": [121, 119],
+      "lean": -90,
+      "leg": { "to": [150, 174] },
+      "arm": { "swing": [-80, -90] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [62, 136],
+          [62, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [112, 136],
+          [112, 180]
+        ]
+      },
+      {
+        "type": "pad",
+        "from": [50, 132],
+        "to": [124, 132]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [80, 10]
+        ],
+        "thin": true
+      },
+      {
+        "type": "barbell",
+        "at": "hand"
+      }
+    ]
+  }
+}

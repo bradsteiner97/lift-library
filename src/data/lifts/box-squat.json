@@ -1,0 +1,58 @@
+{
+  "name": "Box squat",
+  "group": "Legs",
+  "equipment": "Barbell",
+  "muscles": [
+    "glutes",
+    "hams",
+    "quads"
+  ],
+  "alsoWorks": [
+    "Lower back"
+  ],
+  "setup": "Squat rack and a box",
+  "steps": [
+    "Set a box behind you at about knee height.",
+    "Push your hips back and lower yourself until you sit on the box.",
+    "Stay tight for a second.",
+    "Drive your feet into the floor and stand up."
+  ],
+  "cue": "Sit down with control. Do not drop onto the box.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [100, 102],
+      "leg": { "to": [98, 175] },
+      "lean": 4,
+      "arm": {
+        "swing": [106, -88],
+        "scale": [1, 1]
+      }
+    },
+    "finish": {
+      "hip": [66, 138],
+      "look": -22,
+      "leg": { "to": [98, 175] },
+      "lean": 42,
+      "arm": {
+        "swing": [156, -47],
+        "scale": [0.8, 0.9]
+      }
+    },
+    "gear": [
+      {
+        "type": "box",
+        "x": 34,
+        "y": 149,
+        "w": 44,
+        "h": 31
+      },
+      {
+        "type": "barbell",
+        "at": "back"
+      }
+    ],
+    "track": "back",
+    "pathOffset": [31, 0]
+  }
+}

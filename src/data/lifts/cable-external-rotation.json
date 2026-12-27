@@ -1,0 +1,60 @@
+{
+  "name": "Cable external rotation",
+  "group": "Shoulders",
+  "equipment": "Cable",
+  "muscles": [
+    "rear-delts"
+  ],
+  "alsoWorks": [
+    "Rotator cuff"
+  ],
+  "setup": "Pulley at elbow height",
+  "steps": [
+    "Stand sideways to the pulley and hold the handle in your far hand.",
+    "Tuck your elbow to your side and bend it 90 degrees.",
+    "Turn your forearm outward, away from the pulley.",
+    "Return slowly."
+  ],
+  "cue": "Pin a small towel between your elbow and your side to keep it still.",
+  "variations": [
+    "With a band",
+    "Lying on your side with a dumbbell"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": {
+        "swing": [84, 170],
+        "scale": [1, 0.8]
+      },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [84, 2] },
+      "leg": { "to": [113, 175] },
+      "arm2": { "swing": [94, 92] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [20, 180],
+          [20, 6]
+        ]
+      },
+      {
+        "type": "cable",
+        "from": [26, 86],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [0, 20],
+    "oneSide": true
+  }
+}

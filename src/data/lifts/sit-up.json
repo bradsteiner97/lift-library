@@ -1,0 +1,44 @@
+{
+  "name": "Sit-up",
+  "group": "Abs",
+  "equipment": "Bodyweight",
+  "muscles": [
+    "abs"
+  ],
+  "alsoWorks": [
+    "Hip flexors"
+  ],
+  "setup": "Lying on the floor",
+  "steps": [
+    "Lie on your back with your knees bent and your feet flat.",
+    "Cross your arms over your chest.",
+    "Curl up until your chest is close to your thighs.",
+    "Lower one part of your back at a time."
+  ],
+  "cue": "If your feet lift, tuck them under something solid.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [104, 169],
+      "lean": -90,
+      "arm": {
+        "swing": [-30, -120],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "finish": {
+      "hip": [104, 169],
+      "lean": -12,
+      "bend": 22,
+      "arm": {
+        "swing": [60, -50],
+        "scale": [0.7, 0.7]
+      },
+      "leg": { "to": [142, 175] }
+    },
+    "gear": [],
+    "track": "shoulder",
+    "pathOffset": [-10, -14]
+  }
+}

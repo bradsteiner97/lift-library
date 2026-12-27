@@ -1,0 +1,54 @@
+{
+  "name": "Dumbbell lateral raise",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Upper back"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand with the dumbbells at your sides and a slight bend in your elbows.",
+    "Raise your arms out to the sides until they are level with your shoulders.",
+    "Pause, then lower slowly."
+  ],
+  "cue": "Lead with your elbows and do not swing your body.",
+  "variations": [
+    "Seated",
+    "One arm, leaning away from a post",
+    "Partial reps at the bottom"
+  ],
+  "aka": [
+    "Side raise",
+    "Lateral raises"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [80, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-3, 3] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ]
+  }
+}

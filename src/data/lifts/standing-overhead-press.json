@@ -1,0 +1,52 @@
+{
+  "name": "Standing overhead press",
+  "group": "Shoulders",
+  "equipment": "Barbell",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps",
+    "Upper chest",
+    "Abs"
+  ],
+  "setup": "Barbell from a rack",
+  "steps": [
+    "Hold the bar at the top of your chest with your hands just outside your shoulders.",
+    "Squeeze your glutes and brace your stomach.",
+    "Press the bar up, moving your head back slightly to let it pass.",
+    "Finish with the bar over the middle of your feet."
+  ],
+  "cue": "Do not lean back to push the weight up.",
+  "aka": [
+    "Military press",
+    "OHP",
+    "Strict press"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": {
+        "swing": [62, -70],
+        "scale": [0.8, 0.9]
+      },
+      "leg": { "to": [92, 175] }
+    },
+    "finish": {
+      "hip": [92, 101.8],
+      "lean": 0,
+      "arm": { "swing": [-88, -90] },
+      "leg": { "to": [92, 175] }
+    },
+    "gear": [
+      {
+        "type": "barbell",
+        "at": "hand",
+        "plate": 13
+      }
+    ],
+    "pathOffset": [22, 0]
+  }
+}

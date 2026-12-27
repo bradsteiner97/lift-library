@@ -1,0 +1,54 @@
+{
+  "name": "Single-arm cable triceps extension",
+  "group": "Triceps",
+  "equipment": "Cable",
+  "muscles": [
+    "triceps"
+  ],
+  "alsoWorks": [],
+  "setup": "High pulley, one handle",
+  "steps": [
+    "Hold a single handle with your palm facing up and your elbow at your side.",
+    "Push the handle down until your arm is straight.",
+    "Return slowly until your forearm is just above level."
+  ],
+  "cue": "Hold your upper arm still with your other hand if it moves.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [82, 101.8],
+      "lean": 4,
+      "arm": { "swing": [88, -28] },
+      "arm2": { "swing": [88, 94] },
+      "leg": { "to": [82, 175] }
+    },
+    "finish": {
+      "hip": [82, 101.8],
+      "lean": 4,
+      "arm": { "swing": [88, 80] },
+      "arm2": { "swing": [88, 94] },
+      "leg": { "to": [82, 175] }
+    },
+    "gear": [
+      {
+        "type": "frame",
+        "points": [
+          [168, 180],
+          [168, 8],
+          [122, 8]
+        ]
+      },
+      {
+        "type": "stack",
+        "x": 168
+      },
+      {
+        "type": "cable",
+        "from": [126, 13],
+        "to": "hand",
+        "end": "handle"
+      }
+    ],
+    "pathOffset": [15, 4]
+  }
+}

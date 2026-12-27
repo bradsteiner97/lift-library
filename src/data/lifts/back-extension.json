@@ -1,0 +1,83 @@
+{
+  "name": "Back extension",
+  "group": "Back",
+  "equipment": "Machine",
+  "muscles": [
+    "lower-back",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings"
+  ],
+  "setup": "45 degree back extension bench",
+  "steps": [
+    "Set the pad just below your hip bones and hook your heels under the rollers.",
+    "Lower your upper body with a flat back.",
+    "Squeeze your glutes to come up until your body is in a straight line."
+  ],
+  "cue": "Stop when you are straight. Do not arch past that point.",
+  "aka": [
+    "Hyperextension"
+  ],
+  "variations": [
+    "Holding a weight plate",
+    "On a flat roman chair"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [94, 104],
+      "lean": 128,
+      "arm": {
+        "swing": [140, 20],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [44, 156] },
+      "toe": 40
+    },
+    "finish": {
+      "hip": [94, 104],
+      "lean": 42,
+      "arm": {
+        "swing": [60, -60],
+        "scale": [0.9, 0.8]
+      },
+      "leg": { "to": [44, 156] },
+      "toe": 40
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [84, 124],
+        "to": [101, 108],
+        "thick": 10
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 118],
+          [92, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [30, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [92, 150],
+          [40, 172]
+        ]
+      },
+      {
+        "type": "roller",
+        "at": [42, 148]
+      }
+    ],
+    "track": "shoulder"
+  }
+}

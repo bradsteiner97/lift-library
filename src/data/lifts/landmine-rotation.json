@@ -1,0 +1,55 @@
+{
+  "name": "Landmine rotation",
+  "group": "Abs",
+  "equipment": "Landmine",
+  "muscles": [
+    "obliques",
+    "abs"
+  ],
+  "alsoWorks": [
+    "Shoulders"
+  ],
+  "setup": "Barbell in a landmine base, seen from the front",
+  "steps": [
+    "Hold the end of the bar at chest height with straight arms.",
+    "Rotate the bar in an arc down to one hip.",
+    "Bring it back over the top and down to the other side."
+  ],
+  "cue": "Keep your arms long and turn from your middle.",
+  "aka": [
+    "Landmine 180"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": -3,
+      "arm": {
+        "to": [77, 92],
+        "mid": [97, 76]
+      },
+      "leg": { "to": [126, 174] },
+      "arm2": { "to": [72, 93] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 3,
+      "arm": { "to": [126, 93] },
+      "leg": { "to": [126, 174] },
+      "arm2": {
+        "to": [121, 92],
+        "mid": [103, 76]
+      }
+    },
+    "gear": [
+      {
+        "type": "landmine",
+        "pivot": [100, 178],
+        "plates": -20,
+        "layer": "front"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [0, -34]
+  }
+}

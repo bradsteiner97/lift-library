@@ -1,0 +1,62 @@
+{
+  "name": "Dumbbell lunge",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "quads",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand tall with a dumbbell in each hand.",
+    "Take a long step forward.",
+    "Lower until your back knee is just above the floor.",
+    "Push off your front foot to return to standing."
+  ],
+  "cue": "Keep your front heel down and your chest up.",
+  "aka": [
+    "Forward lunge"
+  ],
+  "variations": [
+    "Bodyweight",
+    "Barbell on your back"
+  ],
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [86, 102],
+      "lean": 0,
+      "leg": { "to": [86, 175] },
+      "leg2": { "to": [90, 174] },
+      "arm": { "swing": [90, 90] }
+    },
+    "finish": {
+      "hip": [92, 132],
+      "lean": 4,
+      "leg": { "to": [122, 175] },
+      "leg2": { "to": [48, 168] },
+      "toe2": 55,
+      "arm": { "swing": [90, 90] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side",
+        "turn": 0
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side",
+        "turn": 0
+      }
+    ],
+    "track": "hip",
+    "pathOffset": [-30, -6]
+  }
+}

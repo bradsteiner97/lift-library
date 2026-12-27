@@ -1,0 +1,83 @@
+{
+  "name": "Dumbbell shoulder press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "delts"
+  ],
+  "alsoWorks": [
+    "Triceps"
+  ],
+  "setup": "Upright bench or standing",
+  "steps": [
+    "Sit tall and hold the dumbbells beside your ears with your palms forward.",
+    "Press up until your arms are straight.",
+    "Lower until your upper arms are just below level."
+  ],
+  "cue": "Keep your forearms straight up and down through the whole press.",
+  "variations": [
+    "Standing",
+    "One arm at a time",
+    "Palms facing each other"
+  ],
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [18, -92] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "finish": {
+      "hip": [100, 131],
+      "lean": 0,
+      "arm": { "swing": [-68, -98] },
+      "leg": {
+        "to": [122, 174],
+        "mid": [120, 139]
+      }
+    },
+    "gear": [
+      {
+        "type": "pad",
+        "from": [100, 136],
+        "to": [100, 80],
+        "thick": 32,
+        "layer": "back"
+      },
+      {
+        "type": "pad",
+        "from": [86, 144],
+        "to": [114, 144],
+        "layer": "back"
+      },
+      {
+        "type": "frame",
+        "points": [
+          [100, 150],
+          [100, 180]
+        ]
+      },
+      {
+        "type": "frame",
+        "points": [
+          [80, 180],
+          [120, 180]
+        ]
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

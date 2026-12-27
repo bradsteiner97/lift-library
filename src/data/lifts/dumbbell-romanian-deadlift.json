@@ -1,0 +1,50 @@
+{
+  "name": "Dumbbell Romanian deadlift",
+  "group": "Legs",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "hams",
+    "glutes"
+  ],
+  "alsoWorks": [
+    "Lower back",
+    "Forearms"
+  ],
+  "setup": "Standing",
+  "steps": [
+    "Stand with the dumbbells in front of your thighs and soft knees.",
+    "Push your hips back and lower the dumbbells along your legs.",
+    "Stop when you feel a strong stretch in your hamstrings.",
+    "Squeeze your glutes to stand up."
+  ],
+  "cue": "Think of closing a car door with your hips.",
+  "drawing": {
+    "view": "side",
+    "start": {
+      "hip": [97, 101.8],
+      "lean": -1,
+      "arm": { "to": [104, 104] },
+      "leg": { "to": [97, 175] }
+    },
+    "finish": {
+      "hip": [64, 110],
+      "lean": 72,
+      "arm": { "swing": [100, 97] },
+      "leg": { "to": [90, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "end"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "end"
+      }
+    ],
+    "track": "hand",
+    "pathOffset": [24, 0]
+  }
+}

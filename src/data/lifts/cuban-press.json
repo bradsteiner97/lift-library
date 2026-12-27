@@ -1,0 +1,48 @@
+{
+  "name": "Cuban press",
+  "group": "Shoulders",
+  "equipment": "Dumbbells",
+  "muscles": [
+    "rear-delts",
+    "delts"
+  ],
+  "alsoWorks": [
+    "Rotator cuff",
+    "Triceps"
+  ],
+  "setup": "Light dumbbells, standing",
+  "steps": [
+    "Raise your elbows to shoulder height with your forearms hanging down.",
+    "Rotate your forearms up until your hands are above your elbows.",
+    "Press overhead.",
+    "Reverse each step on the way down."
+  ],
+  "cue": "Go very light and pause between each step.",
+  "drawing": {
+    "view": "front",
+    "start": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [2, 86] },
+      "leg": { "to": [113, 175] }
+    },
+    "finish": {
+      "hip": [100, 101.2],
+      "lean": 0,
+      "arm": { "swing": [-66, -92] },
+      "leg": { "to": [113, 175] }
+    },
+    "gear": [
+      {
+        "type": "dumbbell",
+        "at": "hand",
+        "view": "side"
+      },
+      {
+        "type": "dumbbell",
+        "at": "hand2",
+        "view": "side"
+      }
+    ]
+  }
+}

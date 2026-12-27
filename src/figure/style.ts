@@ -20,7 +20,7 @@ export const figureCss = (c: Palette) => `
 `.replace(/\n/g, '');
 
 /** The one accent on the site: `fill` for muscles and the chosen tab, `on` for text over it. */
-const TEST = { volt: '#d4f53a', gold: '#dcb36a', ice: '#6fd3f5' };
+const TEST = { volt: '#d4f53a', gold: '#dcb36a', ice: '#6fd3f5', red: '#d9706c' };
 export const ACCENT = { fill: TEST[(process.env.ACC ?? 'volt') as keyof typeof TEST], on: '#0b1b3f' };
 export const NAVY = '#0b1b3f';
 const LIGHT: Palette = {
